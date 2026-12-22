@@ -241,6 +241,17 @@ pub const LANGS: &[Lang] = &[
         text_locale: None,
         readme: false,
     },
+    Lang {
+        code: "fa",
+        native: "فارسی",
+        system: &["fa"],
+        system_scripts: &[],
+        // Persian letters join in words, so access keys follow the label as `(C)`.
+        keys: AccessKeys::AfterText,
+        plural: Plural::Single,
+        text_locale: None,
+        readme: false,
+    },
     // xtask i18n add inserts a new language above this line.
 ];
 
@@ -392,6 +403,8 @@ mod tests {
             ("it-CH", "it"),
             ("pl-PL", "pl"),
             ("uk-UA", "uk"),
+            ("fa-IR", "fa"),
+            ("fa-AF", "fa"),
         ] {
             assert_eq!(code(system), Some(own), "{system}");
         }
@@ -410,6 +423,6 @@ mod tests {
             .filter(|lang| lang.keys_after_text())
             .map(|lang| lang.code)
             .collect();
-        assert_eq!(after, ["zh-TW", "zh-CN", "ja", "ko", "th"]);
+        assert_eq!(after, ["zh-TW", "zh-CN", "ja", "ko", "th", "fa"]);
     }
 }

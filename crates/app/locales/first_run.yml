@@ -21,6 +21,7 @@ start.too_old:
   it: "Questa versione di Windows è troppo vecchia per Arke. Serve Windows 10 versione 1809, Windows Server 2019 o successiva."
   pl: "Ta wersja systemu Windows jest za stara dla Arke. Wymagany jest Windows 10 w wersji 1809, Windows Server 2019 lub nowszy."
   uk: "Ця версія Windows застаріла для Arke. Потрібна Windows 10 версії 1809, Windows Server 2019 або новіша."
+  fa: این نسخه از Windows برای Arke بیش از حد قدیمی است. Arke به Windows 10 نسخه 1809، Windows Server 2019 یا جدیدتر نیاز دارد.
 update.title:
   en: Updates
   zh-TW: 更新
@@ -37,6 +38,7 @@ update.title:
   it: Aggiornamenti
   pl: Aktualizacje
   uk: Оновлення
+  fa: به‌روزرسانی‌ها
 update.desc_short:
   en: "Release channel, automatic checks and installing new versions"
   zh-TW: "更新頻道、自動檢查與安裝新版本"
@@ -53,6 +55,7 @@ update.desc_short:
   it: Canale di rilascio, controlli automatici e installazione di nuove versioni
   pl: Kanał wydań, automatyczne sprawdzanie i instalowanie nowych wersji
   uk: Канал випуску, автоматична перевірка та встановлення нових версій
+  fa: کانال انتشار، بررسی خودکار و نصب نسخه‌های جدید
 update.desc:
   en: "Current version: Arke %{version}"
   zh-TW: "目前版本：Arke %{version}"
@@ -69,6 +72,7 @@ update.desc:
   it: "Versione corrente: Arke %{version}"
   pl: "Bieżąca wersja: Arke %{version}"
   uk: "Поточна версія: Arke %{version}"
+  fa: "نسخه فعلی: Arke %{version}"
 update.channel:
   en: Channel
   zh-TW: "更新通道"
@@ -85,6 +89,7 @@ update.channel:
   it: Canale
   pl: Kanał
   uk: Канал
+  fa: کانال
 update.channel_desc:
   en: "Stable is the safest; RC is the next release; Nightly updates daily"
   zh-TW: "正式版最穩定；RC 是下一版的候選；Nightly 每天更新"
@@ -101,6 +106,7 @@ update.channel_desc:
   it: Stabile è il più sicuro; RC è la prossima versione; Nightly si aggiorna ogni giorno
   pl: Stabilny jest najbezpieczniejszy; RC to następne wydanie; Nightly aktualizuje się codziennie
   uk: Стабільний — найнадійніший; RC — наступний випуск; Nightly оновлюється щодня
+  fa: پایدار امن‌ترین گزینه است؛ RC نسخه بعدی است؛ Nightly روزانه به‌روزرسانی می‌شود
 update.auto:
   en: Update automatically
   zh-TW: 自動更新
@@ -117,6 +123,7 @@ update.auto:
   it: Aggiorna automaticamente
   pl: Aktualizuj automatycznie
   uk: Оновлювати автоматично
+  fa: به‌روزرسانی خودکار
 update.auto_desc:
   en: "Checks about once an hour and downloads in the background; installs the next time Arke restarts"
   zh-TW: "大約每小時檢查一次並在背景下載，下次 Arke 重新啟動時安裝"
@@ -133,6 +140,7 @@ update.auto_desc:
   it: Controlla circa una volta all’ora e scarica in background; installa al prossimo riavvio di Arke
   pl: Sprawdza mniej więcej co godzinę i pobiera w tle; instaluje przy następnym uruchomieniu Arke
   uk: Перевіряє приблизно щогодини й завантажує у фоновому режимі; установлює під час наступного перезапуску Arke
+  fa: تقریباً هر ساعت بررسی می‌کند و در پس‌زمینه دانلود می‌شود؛ هنگام راه‌اندازی مجدد Arke نصب خواهد شد
 update.check:
   en: Check now
   zh-TW: "立即檢查"
@@ -149,6 +157,7 @@ update.check:
   it: Controlla ora
   pl: Sprawdź teraz
   uk: Перевірити зараз
+  fa: بررسی اکنون
 update.checking:
   en: Checking…
   zh-TW: 檢查中…
@@ -165,6 +174,7 @@ update.checking:
   it: Controllo in corso…
   pl: Sprawdzanie…
   uk: Перевірка…
+  fa: در حال بررسی…
 update.never_checked:
   en: Not checked yet
   zh-TW: 還沒檢查過
@@ -181,6 +191,7 @@ update.never_checked:
   it: Non ancora controllato
   pl: Jeszcze nie sprawdzano
   uk: Ще не перевірялося
+  fa: هنوز بررسی نشده است
 update.up_to_date:
   en: "You're up to date"
   zh-TW: 已經是最新版
@@ -197,6 +208,7 @@ update.up_to_date:
   it: Hai la versione più recente
   pl: Masz najnowszą wersję
   uk: У вас найновіша версія
+  fa: برنامه به‌روز است
 update.available:
   en: "Arke %{version} is available"
   zh-TW: 有新版：Arke %{version}
@@ -213,6 +225,7 @@ update.available:
   it: Arke %{version} è disponibile
   pl: Dostępna jest wersja Arke %{version}
   uk: "Доступна нова версія: Arke %{version}"
+  fa: Arke %{version} در دسترس است
 update.notes:
   en: What's new
   zh-TW: "查看更新內容"
@@ -229,6 +242,7 @@ update.notes:
   it: Novità
   pl: Co nowego
   uk: Що нового
+  fa: تازه‌ها
 update.install:
   en: Download and update
   zh-TW: 下載並更新
@@ -245,6 +259,7 @@ update.install:
   it: Scarica e aggiorna
   pl: Pobierz i zaktualizuj
   uk: Завантажити й оновити
+  fa: دانلود و به‌روزرسانی
 update.downloading:
   en: "Downloading %{version}: %{got} / %{total} MB"
   zh-TW: 下載 %{version} 中：%{got} / %{total} MB
@@ -261,6 +276,7 @@ update.downloading:
   it: "Download di %{version}: %{got} / %{total} MB"
   pl: "Pobieranie %{version}: %{got} / %{total} MB"
   uk: "Завантаження %{version}: %{got} / %{total} МБ"
+  fa: "در حال دانلود %{version}: %{got} / %{total} MB"
 update.downloading_short:
   en: Downloading…
   zh-TW: 下載中…
@@ -277,6 +293,7 @@ update.downloading_short:
   it: Download in corso…
   pl: Pobieranie…
   uk: Завантаження…
+  fa: در حال دانلود…
 update.ready:
   en: "%{version} downloaded; restart Arke to update"
   zh-TW: "%{version} 已下載，重新啟動 Arke 後套用"
@@ -293,6 +310,7 @@ update.ready:
   it: "%{version} scaricata: riavvia Arke per aggiornare"
   pl: Pobrano %{version}; uruchom ponownie Arke, aby zaktualizować
   uk: "%{version} завантажено; перезапустіть Arke, щоб оновити"
+  fa: "%{version} دانلود شد؛ برای به‌روزرسانی، Arke را مجدداً راه‌اندازی کنید"
 update.ready_short:
   en: Restart to update
   zh-TW: "重新啟動以更新"
@@ -309,6 +327,7 @@ update.ready_short:
   it: Riavvia per aggiornare
   pl: Uruchom ponownie, aby zaktualizować
   uk: Перезапустіть, щоб оновити
+  fa: راه‌اندازی مجدد برای به‌روزرسانی
 update.restart:
   en: Restart now
   zh-TW: "立即重新啟動"
@@ -325,6 +344,7 @@ update.restart:
   it: Riavvia ora
   pl: Uruchom ponownie teraz
   uk: Перезапустити зараз
+  fa: راه‌اندازی مجدد اکنون
 update.restart_after_ops:
   en: Restarts when file tasks finish
   zh-TW: 檔案作業完成後重新啟動
@@ -341,6 +361,7 @@ update.restart_after_ops:
   it: Riavvio al termine delle operazioni sui file
   pl: Uruchomi się ponownie po zakończeniu operacji na plikach
   uk: Перезапуститься після завершення файлових операцій
+  fa: پس از پایان کارهای فایل مجدداً راه‌اندازی می‌شود
 update.found_downloading:
   en: "Found %{version}, downloading in the background %{percent}%"
   zh-TW: 找到 %{version}，背景下載中 %{percent}%
@@ -357,6 +378,7 @@ update.found_downloading:
   it: Trovata %{version}, download in background %{percent}%
   pl: Znaleziono %{version}, pobieranie w tle %{percent}%
   uk: "Знайдено %{version}, фонове завантаження: %{percent}%"
+  fa: نسخه %{version} پیدا شد، در حال دانلود در پس‌زمینه %{percent}%
 update.found_downloading_start:
   en: "Found %{version}, downloading in the background"
   zh-TW: 找到 %{version}，背景下載中
@@ -373,6 +395,7 @@ update.found_downloading_start:
   it: Trovata %{version}, download in background
   pl: Znaleziono %{version}, pobieranie w tle
   uk: Знайдено %{version}, фонове завантаження
+  fa: نسخه %{version} پیدا شد، در حال دانلود در پس‌زمینه
 update.last_checked:
   en: "Last checked: %{when}"
   zh-TW: 上次檢查：%{when}
@@ -389,6 +412,7 @@ update.last_checked:
   it: "Ultimo controllo: %{when}"
   pl: "Ostatnie sprawdzenie: %{when}"
   uk: "Остання перевірка: %{when}"
+  fa: "آخرین بررسی: %{when}"
 update.ahead_of_stable:
   en: "This test version is newer than the stable release; Arke switches to the stable channel when %{version} is released"
   zh-TW: 這個測試版比正式版新；%{version} 正式版推出時，Arke 會自動換到正式版通道
@@ -405,6 +429,7 @@ update.ahead_of_stable:
   it: Questa versione di prova è più recente di quella stabile; Arke passa al canale stabile quando viene rilasciata la %{version}
   pl: Ta wersja testowa jest nowsza niż wydanie stabilne; Arke przełączy się na kanał stabilny, gdy zostanie wydana wersja %{version}
   uk: Ця тестова версія новіша за стабільну; коли вийде %{version}, Arke перейде на стабільний канал
+  fa: این نسخه آزمایشی جدیدتر از نسخه پایدار است؛ با انتشار %{version}، Arke به کانال پایدار منتقل می‌شود
 update.failed:
   en: "Couldn't update: %{error}"
   zh-TW: 無法更新：%{error}
@@ -421,6 +446,7 @@ update.failed:
   it: "Impossibile aggiornare: %{error}"
   pl: "Nie można zaktualizować: %{error}"
   uk: "Не вдалося оновити: %{error}"
+  fa: "به‌روزرسانی انجام نشد: %{error}"
 update.rolled_back:
   en: "the new version couldn't start (antivirus software may have blocked it), so Arke stays on this version. Allow arke.exe in your antivirus and update again. (%{error})"
   zh-TW: 新版本無法啟動（可能被防毒軟體擋下），Arke 維持在目前版本。請在防毒軟體中允許 arke.exe 後再更新一次。（%{error}）
@@ -437,6 +463,7 @@ update.rolled_back:
   it: la nuova versione non è riuscita ad avviarsi (forse un antivirus l’ha bloccata), quindi Arke resta su questa versione. Consenti arke.exe nell’antivirus e aggiorna di nuovo. (%{error})
   pl: nowa wersja nie mogła się uruchomić (mógł ją zablokować program antywirusowy), więc Arke pozostaje przy tej wersji. Zezwól na arke.exe w programie antywirusowym i zaktualizuj ponownie. (%{error})
   uk: нова версія не запустилася (можливо, її заблокувала антивірусна програма), тож Arke залишається на цій версії. Дозвольте arke.exe в антивірусі й оновіть ще раз. (%{error})
+  fa: نسخه جدید اجرا نشد (ممکن است آنتی‌ویروس آن را مسدود کرده باشد)، بنابراین Arke روی همین نسخه باقی می‌ماند. فایل arke.exe را در آنتی‌ویروس خود مجاز کنید و دوباره به‌روزرسانی کنید. (%{error})
 update.setup_canceled:
   en: "the installer stopped before installing (for example, the Windows approval prompt was declined), so Arke stays on this version. Update again to retry."
   zh-TW: 安裝程式在安裝前就結束了（例如在 Windows 的權限確認視窗按了「否」），Arke 維持在目前版本。再更新一次即可重試。
@@ -453,6 +480,7 @@ update.setup_canceled:
   it: il programma di installazione si è fermato prima di installare (ad esempio la richiesta di approvazione di Windows è stata rifiutata), quindi Arke resta su questa versione. Aggiorna di nuovo per riprovare.
   pl: instalator zakończył działanie przed instalacją (na przykład odrzucono monit systemu Windows o zgodę), więc Arke pozostaje przy tej wersji. Zaktualizuj ponownie, aby spróbować jeszcze raz.
   uk: інсталятор зупинився до встановлення (наприклад, ви відхилили запит Windows на підтвердження), тож Arke залишається на цій версії. Оновіть ще раз, щоб повторити спробу.
+  fa: نصب‌کننده پیش از نصب متوقف شد (برای مثال، پنجره تأیید Windows رد شد)، بنابراین Arke روی همین نسخه باقی می‌ماند. برای تلاش مجدد دوباره به‌روزرسانی کنید.
 update.canceled_short:
   en: Not updated
   zh-TW: 未更新
@@ -469,6 +497,7 @@ update.canceled_short:
   it: Non aggiornato
   pl: Nie zaktualizowano
   uk: Не оновлено
+  fa: به‌روزرسانی نشد
 update.canceled:
   en: "%{version} wasn't installed: the installer stopped before installing (for example, the Windows approval prompt was declined). Arke stays on this version."
   zh-TW: 沒有安裝 %{version}：安裝程式在安裝前就結束了（例如在 Windows 的權限確認視窗按了「否」）。Arke 維持在目前版本。
@@ -485,6 +514,7 @@ update.canceled:
   it: "%{version} non è stata installata: il programma di installazione si è fermato prima di installare (ad esempio la richiesta di approvazione di Windows è stata rifiutata). Arke resta su questa versione."
   pl: "Nie zainstalowano %{version}: instalator zakończył działanie przed instalacją (na przykład odrzucono monit systemu Windows o zgodę). Arke pozostaje przy tej wersji."
   uk: "Версію %{version} не встановлено: інсталятор зупинився до встановлення (наприклад, ви відхилили запит Windows на підтвердження). Arke залишається на цій версії."
+  fa: "نسخه %{version} نصب نشد: نصب‌کننده پیش از نصب متوقف شد (برای مثال، پنجره تأیید Windows رد شد). Arke روی همین نسخه باقی می‌ماند."
 update.retry:
   en: Try again
   zh-TW: 再試一次
@@ -501,6 +531,7 @@ update.retry:
   it: Riprova
   pl: Spróbuj ponownie
   uk: Спробувати ще раз
+  fa: تلاش مجدد
 update.failed_short:
   en: Couldn't check
   zh-TW: 無法檢查
@@ -517,6 +548,7 @@ update.failed_short:
   it: Impossibile controllare
   pl: Nie można sprawdzić
   uk: Не вдалося перевірити
+  fa: بررسی انجام نشد
 update.managed:
   en: "Updates come through %{manager}. Run `%{command}` to update."
   zh-TW: "更新由 %{manager} 管理，請執行「%{command}」更新。"
@@ -533,6 +565,7 @@ update.managed:
   it: Gli aggiornamenti arrivano tramite %{manager}. Esegui `%{command}` per aggiornare.
   pl: Aktualizacje są dostarczane przez %{manager}. Uruchom `%{command}`, aby zaktualizować.
   uk: Оновлення надходять через %{manager}. Щоб оновити, виконайте `%{command}`.
+  fa: به‌روزرسانی‌ها از طریق %{manager} انجام می‌شوند. برای به‌روزرسانی دستور `%{command}` را اجرا کنید.
 update.repository:
   en: "%{manager} sees new versions of Arke once Arke's package repository is added."
   zh-TW: "加入 Arke 的套件庫後，%{manager} 才會收到 Arke 的新版本。"
@@ -549,6 +582,7 @@ update.repository:
   it: "%{manager} vede le nuove versioni di Arke solo dopo aver aggiunto il repository dei pacchetti di Arke."
   pl: "%{manager} zobaczy nowe wersje Arke po dodaniu repozytorium pakietów Arke."
   uk: "%{manager} побачить нові версії Arke, щойно буде додано репозиторій пакетів Arke."
+  fa: پس از افزودن مخزن بسته Arke، %{manager} نسخه‌های جدید Arke را مشاهده می‌کند.
 update.repository_how:
   en: "How to add it"
   zh-TW: "如何加入"
@@ -565,6 +599,7 @@ update.repository_how:
   it: Come aggiungerlo
   pl: Jak je dodać
   uk: Як додати
+  fa: نحوه افزودن
 update.no_source:
   en: "This build has no update source"
   zh-TW: "這個版本沒有設定更新來源"
@@ -581,6 +616,7 @@ update.no_source:
   it: Questa build non ha un’origine per gli aggiornamenti
   pl: Ta kompilacja nie ma źródła aktualizacji
   uk: Для цієї збірки не вказано джерело оновлень
+  fa: این ساخت منبع به‌روزرسانی ندارد
 update.bad_hash:
   en: the download doesn't match its checksum
   zh-TW: "下載的檔案與檢查碼不符"
@@ -597,6 +633,7 @@ update.bad_hash:
   it: il file scaricato non corrisponde al suo checksum
   pl: pobrany plik nie zgadza się z sumą kontrolną
   uk: завантажений файл не збігається з контрольною сумою
+  fa: فایل دانلودشده با چک‌سام آن مطابقت ندارد
 update.bad_signature:
   en: the download isn't signed by Arke, so it wasn't installed
   zh-TW: "下載的檔案沒有 Arke 的簽章，所以沒有安裝"
@@ -613,6 +650,7 @@ update.bad_signature:
   it: il file scaricato non è firmato da Arke, quindi non è stato installato
   pl: pobrany plik nie jest podpisany przez Arke, więc nie został zainstalowany
   uk: завантажений файл не підписано Arke, тому його не встановлено
+  fa: فایل دانلودشده توسط Arke امضا نشده است، بنابراین نصب نشد
 update.route:
   en: Download route
   zh-TW: "下載線路"
@@ -629,6 +667,7 @@ update.route:
   it: Percorso di download
   pl: Trasa pobierania
   uk: Маршрут завантаження
+  fa: مسیر دانلود
 update.route_desc:
   en: Only for updates. Empty uses GitHub directly
   zh-TW: "只用在更新。留空就直接連 GitHub"
@@ -645,6 +684,7 @@ update.route_desc:
   it: Solo per gli aggiornamenti. Se vuoto, usa direttamente GitHub
   pl: Tylko dla aktualizacji. Puste pole oznacza bezpośrednie połączenie z GitHubem
   uk: Лише для оновлень. Якщо порожньо, використовується прямий доступ до GitHub
+  fa: فقط برای به‌روزرسانی‌ها. در صورت خالی بودن مستقیماً از GitHub استفاده می‌شود
 update.route_placeholder:
   en: "https://mirror/ or host:port"
   zh-TW: "https://鏡像/ 或 主機:埠"
@@ -661,6 +701,7 @@ update.route_placeholder:
   it: https://mirror/ oppure host:porta
   pl: https://mirror/ lub host:port
   uk: https://дзеркало/ або хост:порт
+  fa: https://mirror/ یا host:port
 update.route_not_https:
   en: "Use an https:// address, or a proxy as host:port"
   zh-TW: "請用 https:// 開頭的網址，或「主機:埠」格式的代理"
@@ -677,6 +718,7 @@ update.route_not_https:
   it: Usa un indirizzo https:// oppure un proxy come host:porta
   pl: Użyj adresu https:// lub serwera proxy w formie host:port
   uk: Використайте адресу https:// або проксі у форматі хост:порт
+  fa: از یک آدرس https:// یا پروکسی به صورت host:port استفاده کنید
 update.route_socks:
   en: SOCKS isn't supported. Use the proxy's HTTP or mixed port
   zh-TW: "不支援 SOCKS，請改用代理程式的 HTTP 或混合埠"
@@ -693,6 +735,7 @@ update.route_socks:
   it: SOCKS non è supportato. Usa la porta HTTP o mista del proxy
   pl: SOCKS nie jest obsługiwany. Użyj portu HTTP lub mieszanego serwera proxy
   uk: SOCKS не підтримується. Використайте HTTP- або змішаний порт проксі
+  fa: SOCKS پشتیبانی نمی‌شود. از پورت HTTP یا ترکیبی پروکسی استفاده کنید
 update.route_bad:
   en: "Not an https:// address or a host:port"
   zh-TW: "不是 https:// 網址，也不是「主機:埠」"
@@ -709,6 +752,7 @@ update.route_bad:
   it: Non è un indirizzo https:// né un host:porta
   pl: To nie jest adres https:// ani host:port
   uk: Це не адреса https:// і не хост:порт
+  fa: یک آدرس https:// یا host:port معتبر نیست
 update.route_used:
   en: "Last update request went through %{host}"
   zh-TW: "上次更新連線經由 %{host}"
@@ -725,6 +769,7 @@ update.route_used:
   it: L’ultima richiesta di aggiornamento è passata da %{host}
   pl: Ostatnie żądanie aktualizacji przeszło przez %{host}
   uk: Останній запит оновлення пройшов через %{host}
+  fa: آخرین درخواست به‌روزرسانی از طریق %{host} انجام شد
 update.route_fell_back:
   en: "%{host} didn't work (%{error}), so GitHub was used directly"
   zh-TW: "%{host} 連不上（%{error}），已改直接連 GitHub"
@@ -741,6 +786,7 @@ update.route_fell_back:
   it: "%{host} non ha funzionato (%{error}), quindi è stato usato direttamente GitHub"
   pl: "%{host} nie zadziałał (%{error}), więc połączono się bezpośrednio z GitHubem"
   uk: "%{host} не спрацював (%{error}), тож використано прямий доступ до GitHub"
+  fa: "%{host} کار نکرد (%{error})، بنابراین مستقیماً از GitHub استفاده شد"
 update.cannot_replace:
   en: "couldn't replace arke.exe (%{error}); download it from the release page instead"
   zh-TW: "無法取代 arke.exe（%{error}）；請從發行頁面手動下載"
@@ -757,6 +803,7 @@ update.cannot_replace:
   it: impossibile sostituire arke.exe (%{error}); scaricalo invece dalla pagina della release
   pl: nie można zastąpić arke.exe (%{error}); pobierz go zamiast tego ze strony wydania
   uk: не вдалося замінити arke.exe (%{error}); натомість завантажте його зі сторінки випуску
+  fa: امکان جایگزینی arke.exe وجود نداشت (%{error})؛ آن را از صفحه انتشار دانلود کنید
 update.badge:
   en: Update
   zh-TW: 有更新
@@ -773,6 +820,7 @@ update.badge:
   it: Aggiorna
   pl: Aktualizuj
   uk: Оновити
+  fa: به‌روزرسانی
 update.notice_body:
   en: "Nothing changes until you choose to update; the new version starts when Arke restarts"
   zh-TW: "按下更新之前不會有任何變動；Arke 重新啟動後才會換成新版本"
@@ -789,6 +837,7 @@ update.notice_body:
   it: Nulla cambia finché non scegli di aggiornare; la nuova versione si avvia al riavvio di Arke
   pl: Nic się nie zmieni, dopóki nie wybierzesz aktualizacji; nowa wersja uruchomi się po ponownym uruchomieniu Arke
   uk: Нічого не зміниться, доки ви не вирішите оновитися; нова версія запуститься після перезапуску Arke
+  fa: تا زمانی که به‌روزرسانی را انتخاب نکنید چیزی تغییر نمی‌کند؛ نسخه جدید هنگام راه‌اندازی مجدد Arke اجرا می‌شود
 whats_new.title:
   en: "What's new"
   zh-TW: "新功能"
@@ -805,6 +854,7 @@ whats_new.title:
   it: Novità
   pl: Co nowego
   uk: Що нового
+  fa: تازه‌ها
 whats_new.link:
   en: "What's new in this version"
   zh-TW: "這版新功能"
@@ -821,6 +871,7 @@ whats_new.link:
   it: Novità di questa versione
   pl: Co nowego w tej wersji
   uk: Що нового в цій версії
+  fa: تازه‌های این نسخه
 whats_new.auto:
   en: "Show what's new after updating"
   zh-TW: "更新後顯示新功能"
@@ -837,6 +888,7 @@ whats_new.auto:
   it: Mostra le novità dopo l’aggiornamento
   pl: Pokaż nowości po aktualizacji
   uk: Показувати, що нового, після оновлення
+  fa: نمایش تازه‌ها پس از به‌روزرسانی
 whats_new.auto_desc:
   en: "After an update, opens a tab once if the new version has highlights; other updates only show a notice"
   zh-TW: "更新後若新版本有亮點，第一次啟動時開一個分頁（只開一次）；其他更新只顯示通知"
@@ -853,6 +905,7 @@ whats_new.auto_desc:
   it: Dopo un aggiornamento, apre una scheda una sola volta se la nuova versione ha novità importanti; gli altri aggiornamenti mostrano solo una notifica
   pl: Po aktualizacji otwiera raz kartę, jeśli nowa wersja ma najważniejsze zmiany; inne aktualizacje pokazują tylko powiadomienie
   uk: Після оновлення один раз відкриває вкладку, якщо в новій версії є помітні зміни; інші оновлення показують лише сповіщення
+  fa: پس از به‌روزرسانی، اگر نسخه جدید نکات برجسته‌ای داشته باشد یک بار تبی باز می‌کند؛ در غیر این صورت فقط یک اعلان نمایش داده می‌شود
 whats_new.updated:
   en: "Arke is now %{version}"
   zh-TW: "Arke 已更新到 %{version}"
@@ -869,6 +922,7 @@ whats_new.updated:
   it: Arke è ora alla versione %{version}
   pl: Arke ma teraz wersję %{version}
   uk: Тепер Arke версії %{version}
+  fa: Arke اکنون نسخه %{version} است
 whats_new.since:
   en: "What changed since %{version}"
   zh-TW: "自 %{version} 以來的改動"
@@ -885,6 +939,7 @@ whats_new.since:
   it: Cosa è cambiato dalla versione %{version}
   pl: Co się zmieniło od wersji %{version}
   uk: Зміни з версії %{version}
+  fa: تغییرات از نسخه %{version}
 whats_new.not_installed:
   en: "Not installed yet. The notes come from the release page, in English"
   zh-TW: "還沒安裝。說明來自發行頁面（英文）"
@@ -901,6 +956,7 @@ whats_new.not_installed:
   it: Non ancora installata. Le note provengono dalla pagina della release, in inglese
   pl: Jeszcze nie zainstalowano. Informacje pochodzą ze strony wydania, po angielsku
   uk: Ще не встановлено. Примітки взято зі сторінки випуску, англійською мовою
+  fa: هنوز نصب نشده است. یادداشت‌ها از صفحه انتشار و به زبان انگلیسی دریافت می‌شوند
 whats_new.not_installed_tag:
   en: "Available"
   zh-TW: "可以更新"
@@ -917,6 +973,7 @@ whats_new.not_installed_tag:
   it: Disponibile
   pl: Dostępne
   uk: Доступно
+  fa: در دسترس
 whats_new.testing:
   en: "In testing"
   zh-TW: "測試中"
@@ -933,6 +990,7 @@ whats_new.testing:
   it: In fase di test
   pl: W testach
   uk: Тестується
+  fa: در حال آزمایش
 whats_new.no_notes:
   en: "No notes for this version"
   zh-TW: "這個版本沒有說明"
@@ -949,6 +1007,7 @@ whats_new.no_notes:
   it: Nessuna nota per questa versione
   pl: Brak informacji o tej wersji
   uk: Для цієї версії немає приміток
+  fa: یادداشتی برای این نسخه وجود ندارد
 whats_new.reopen:
   en: "You can open this page again from Settings › About and updates"
   zh-TW: "之後可以從「設定 › 關於與更新」再打開這頁"
@@ -965,6 +1024,7 @@ whats_new.reopen:
   it: Puoi riaprire questa pagina da Impostazioni › Informazioni e aggiornamenti
   pl: Tę stronę możesz ponownie otworzyć w obszarze Ustawienia › Informacje i aktualizacje
   uk: Цю сторінку можна відкрити знову в розділі Налаштування › Про програму й оновлення
+  fa: می‌توانید این صفحه را دوباره از تنظیمات › درباره و به‌روزرسانی‌ها باز کنید
 whats_new.changelog:
   en: "Full changelog"
   zh-TW: "完整更新紀錄"
@@ -981,6 +1041,7 @@ whats_new.changelog:
   it: Elenco completo delle modifiche
   pl: Pełna lista zmian
   uk: Повний журнал змін
+  fa: گزارش کامل تغییرات
 whats_new.star:
   en: "If Arke is useful to you, a ⭐ on GitHub helps other people find it."
   zh-TW: "覺得 Arke 好用的話，到 GitHub 點個 ⭐，能讓更多人找到它。"
@@ -997,6 +1058,7 @@ whats_new.star:
   it: Se Arke ti è utile, una ⭐ su GitHub aiuta altre persone a trovarlo.
   pl: Jeśli Arke jest przydatny, ⭐ na GitHubie pomoże innym go znaleźć.
   uk: Якщо Arke вам корисний, ⭐ на GitHub допоможе іншим його знайти.
+  fa: اگر Arke برای شما مفید است، دادن یک ⭐ در GitHub به دیگران کمک می‌کند آن را پیدا کنند.
 whats_new.others:
   en: "Other new features and fixes"
   zh-TW: "其他新功能與修正"
@@ -1013,6 +1075,7 @@ whats_new.others:
   it: Altre novità e correzioni
   pl: Inne nowe funkcje i poprawki
   uk: Інші нові функції та виправлення
+  fa: سایر ویژگی‌ها و رفع اشکال‌ها
 whats_new.group_count:
   en: "%{heading} %{count}"
   zh-TW: "%{heading} %{count} 項"
@@ -1029,6 +1092,7 @@ whats_new.group_count:
   it: "%{heading} %{count}"
   pl: "%{heading}: %{count}"
   uk: "%{heading}: %{count}"
+  fa: "%{heading} %{count}"
 whats_new.notice_title:
   en: "Updated to %{version}"
   zh-TW: "已更新到 %{version}"
@@ -1045,6 +1109,7 @@ whats_new.notice_title:
   it: Aggiornato alla versione %{version}
   pl: Zaktualizowano do %{version}
   uk: Оновлено до %{version}
+  fa: به نسخه %{version} به‌روزرسانی شد
 whats_new.notice_open:
   en: "See what changed"
   zh-TW: "看改了什麼"
@@ -1061,6 +1126,7 @@ whats_new.notice_open:
   it: Scopri cosa è cambiato
   pl: Zobacz, co się zmieniło
   uk: Переглянути зміни
+  fa: مشاهده تغییرات
 welcome.later_hint:
   en: "You can change these later in Settings › General and Settings › Integration"
   zh-TW: "之後可以在 設定 › 一般 與 設定 › 整合 更改"
@@ -1077,6 +1143,7 @@ welcome.later_hint:
   it: Puoi cambiarle in seguito in Impostazioni › Generali e Impostazioni › Integrazione
   pl: Możesz to później zmienić w obszarach Ustawienia › Ogólne i Ustawienia › Integracja
   uk: Це можна змінити пізніше в розділах Налаштування › Загальні та Налаштування › Інтеграція
+  fa: بعداً می‌توانید این موارد را در تنظیمات › عمومی و تنظیمات › یکپارچه‌سازی تغییر دهید
 # ─── Welcome page sections (first run, Settings > About, command palette)
 onboarding.welcome:
   en: "Welcome to Arke"
@@ -1094,6 +1161,7 @@ onboarding.welcome:
   it: Ti diamo il benvenuto in Arke
   pl: Witamy w Arke
   uk: Вітаємо в Arke
+  fa: به Arke خوش آمدید
 onboarding.source_title:
   en: "Where are you coming from?"
   zh-TW: "你之前用哪個檔案管理工具？"
@@ -1110,6 +1178,7 @@ onboarding.source_title:
   it: Da quale programma arrivi?
   pl: Z jakiego programu przechodzisz?
   uk: Яким файловим менеджером ви користувалися раніше?
+  fa: از چه برنامه‌ای می‌آیید؟
 onboarding.source_desc:
   en: "Arke can work the way you're used to. Everything can be changed later in Settings."
   zh-TW: "Arke 可以照你習慣的方式運作。之後都能在設定裡更改。"
@@ -1126,6 +1195,7 @@ onboarding.source_desc:
   it: Arke può funzionare come sei abituato. Tutto si può cambiare in seguito nelle Impostazioni.
   pl: Arke może działać tak, jak jesteś przyzwyczajony. Wszystko można później zmienić w Ustawieniach.
   uk: Arke може працювати так, як вам звично. Усе можна змінити пізніше в налаштуваннях.
+  fa: Arke می‌تواند به روشی که به آن عادت دارید کار کند. همه چیز بعداً در تنظیمات قابل تغییر است.
 onboarding.from_explorer:
   en: "Windows File Explorer"
   zh-TW: "Windows 檔案總管"
@@ -1142,6 +1212,7 @@ onboarding.from_explorer:
   it: Esplora file di Windows
   pl: Eksplorator plików systemu Windows
   uk: Провідник Windows
+  fa: Windows File Explorer
 onboarding.changes:
   en: "Get started changes:"
   zh-TW: "按「開始使用」後會變更："
@@ -1158,6 +1229,7 @@ onboarding.changes:
   it: "Con Inizia cambia:"
   pl: "Po wybraniu opcji Rozpocznij zmieni się:"
   uk: "Після «Почати» буде змінено:"
+  fa: "تغییرات شروع به کار:"
 onboarding.no_changes:
   en: "Arke already works this way."
   zh-TW: "Arke 已經是這樣設定了。"
@@ -1174,6 +1246,7 @@ onboarding.no_changes:
   it: Arke funziona già in questo modo.
   pl: Arke już tak działa.
   uk: Arke вже працює так.
+  fa: Arke هم‌اکنون به همین شکل کار می‌کند.
 onboarding.column:
   en: "%{name} column"
   zh-TW: "「%{name}」欄"
@@ -1190,6 +1263,7 @@ onboarding.column:
   it: Colonna “%{name}”
   pl: Kolumna „%{name}”
   uk: Стовпець «%{name}»
+  fa: ستون %{name}
 onboarding.on:
   en: "On"
   zh-TW: "開啟"
@@ -1206,6 +1280,7 @@ onboarding.on:
   it: Attivo
   pl: Włączone
   uk: Увімкнено
+  fa: روشن
 onboarding.off:
   en: "Off"
   zh-TW: "關閉"
@@ -1222,6 +1297,7 @@ onboarding.off:
   it: Disattivato
   pl: Wyłączone
   uk: Вимкнено
+  fa: خاموش
 onboarding.look_title:
   en: "Pick a look"
   zh-TW: "選擇外觀"
@@ -1238,6 +1314,7 @@ onboarding.look_title:
   it: Scegli un aspetto
   pl: Wybierz wygląd
   uk: Виберіть вигляд
+  fa: انتخاب ظاهر
 onboarding.look_desc:
   en: "Changes show right away."
   zh-TW: "選了馬上套用。"
@@ -1254,6 +1331,7 @@ onboarding.look_desc:
   it: Le modifiche si vedono subito.
   pl: Zmiany są widoczne od razu.
   uk: Зміни застосовуються одразу.
+  fa: تغییرات بلافاصله اعمال می‌شوند.
 onboarding.connect_title:
   en: "Open folders in Arke?"
   zh-TW: "要用 Arke 開啟資料夾嗎？"
@@ -1270,6 +1348,7 @@ onboarding.connect_title:
   it: Aprire le cartelle in Arke?
   pl: Otwierać foldery w Arke?
   uk: Відкривати папки в Arke?
+  fa: پوشه‌ها در Arke باز شوند؟
 onboarding.connect_desc:
   en: "Choose how much of File Explorer's work Arke takes on."
   zh-TW: "選擇要讓 Arke 接手多少檔案總管的工作。"
@@ -1286,6 +1365,7 @@ onboarding.connect_desc:
   it: Scegli quanto del lavoro di Esplora file deve svolgere Arke.
   pl: Wybierz, jak dużo pracy Eksploratora plików ma przejąć Arke.
   uk: Виберіть, яку частину роботи Провідника Arke візьме на себе.
+  fa: انتخاب کنید Arke چه بخشی از کار File Explorer را بر عهده بگیرد.
 onboarding.takeover_off:
   en: "Keep File Explorer"
   zh-TW: "繼續用檔案總管"
@@ -1302,6 +1382,7 @@ onboarding.takeover_off:
   it: Mantieni Esplora file
   pl: Zachowaj Eksplorator plików
   uk: Залишити Провідник
+  fa: نگه داشتن File Explorer
 # The same choice on Linux, where the desktop's own file manager (GNOME Files, Dolphin...) opens
 # folders until Arke does.
 onboarding.takeover_off_linux:
@@ -1320,6 +1401,7 @@ onboarding.takeover_off_linux:
   it: Mantieni il gestore file attuale
   pl: Zachowaj obecny menedżer plików
   uk: Залишити поточний файловий менеджер
+  fa: نگه داشتن مدیر فایل فعلی
 onboarding.takeover_off_desc:
   en: "Arke opens only when you start it"
   zh-TW: "只有你自己啟動時才開 Arke"
@@ -1336,6 +1418,7 @@ onboarding.takeover_off_desc:
   it: Arke si apre solo quando lo avvii tu
   pl: Arke otwiera się tylko po jego uruchomieniu
   uk: Arke відкривається, лише коли ви його запустите
+  fa: Arke فقط زمانی باز می‌شود که خودتان آن را اجرا کنید
 onboarding.takeover_folders_desc:
   en: "Folders from other apps open in Arke"
   zh-TW: "其他程式開的資料夾改用 Arke 開啟"
@@ -1352,6 +1435,7 @@ onboarding.takeover_folders_desc:
   it: Le cartelle aperte da altre app si aprono in Arke
   pl: Foldery z innych aplikacji otwierają się w Arke
   uk: Папки з інших застосунків відкриваються в Arke
+  fa: پوشه‌ها از سایر برنامه‌ها در Arke باز می‌شوند
 onboarding.takeover_all:
   en: "Also Win+E"
   zh-TW: "連 Win+E 也是"
@@ -1368,6 +1452,7 @@ onboarding.takeover_all:
   it: Anche Win+E
   pl: Także Win+E
   uk: Також Win+E
+  fa: همچنین Win+E
 onboarding.takeover_all_desc:
   en: "Win+E and the File Explorer icon open Arke too"
   zh-TW: "Win+E 和檔案總管圖示也開 Arke"
@@ -1384,6 +1469,7 @@ onboarding.takeover_all_desc:
   it: Win+E e l’icona di Esplora file aprono anche Arke
   pl: Win+E i ikona Eksploratora plików również otwierają Arke
   uk: Win+E і значок Провідника теж відкривають Arke
+  fa: Win+E و آیکون File Explorer نیز Arke را باز می‌کنند
 onboarding.registry_note:
   en: "Arke registers itself for your account only, under HKEY_CURRENT_USER\\Software\\Classes. Turning it off puts back exactly what was there."
   zh-TW: "Arke 只為你的帳戶登錄，位置在 HKEY_CURRENT_USER\\Software\\Classes。關閉時會原樣還原。"
@@ -1400,6 +1486,7 @@ onboarding.registry_note:
   it: "Arke si registra solo per il tuo account, in HKEY_CURRENT_USER\\Software\\Classes. Se lo disattivi, viene ripristinato esattamente ciò che c’era."
   pl: "Arke rejestruje się tylko dla Twojego konta, w HKEY_CURRENT_USER\\Software\\Classes. Wyłączenie przywraca dokładnie to, co tam było."
   uk: "Arke реєструється лише для вашого облікового запису, у HKEY_CURRENT_USER\\Software\\Classes. Вимкнення повертає все, як було."
+  fa: "Arke خود را فقط برای حساب کاربری شما، در مسیر HKEY_CURRENT_USER\\Software\\Classes ثبت می‌کند. غیرفعال کردن آن همه‌چیز را دقیقاً به حالت قبل برمی‌گرداند."
 onboarding.registry_none:
   en: "Nothing changes in Windows."
   zh-TW: "不會變更 Windows 的任何設定。"
@@ -1416,6 +1503,7 @@ onboarding.registry_none:
   it: Non cambia nulla in Windows.
   pl: W systemie Windows nic się nie zmienia.
   uk: У Windows нічого не змінюється.
+  fa: هیچ تغییری در Windows ایجاد نمی‌شود.
 onboarding.background_needed:
   en: "Needed to open folders in Arke"
   zh-TW: "用 Arke 開啟資料夾時必須開著"
@@ -1432,6 +1520,7 @@ onboarding.background_needed:
   it: Necessario per aprire le cartelle in Arke
   pl: Wymagane do otwierania folderów w Arke
   uk: Потрібно для відкриття папок в Arke
+  fa: برای باز کردن پوشه‌ها در Arke لازم است
 onboarding.pins_title:
   en: "Bring your Quick access folders"
   zh-TW: "帶入快速存取的資料夾"
@@ -1448,6 +1537,7 @@ onboarding.pins_title:
   it: Porta le cartelle di Accesso rapido
   pl: Przenieś foldery z Szybkiego dostępu
   uk: Перенесіть папки зі «Швидкого доступу»
+  fa: انتقال پوشه‌های دسترسی سریع
 onboarding.pins_desc:
   en: "Folders pinned in File Explorer, added to your favorites. File Explorer stays as it is."
   zh-TW: "把檔案總管裡釘選的資料夾加到最愛。檔案總管不會被更動。"
@@ -1464,6 +1554,7 @@ onboarding.pins_desc:
   it: Le cartelle fissate in Esplora file vengono aggiunte ai preferiti. Esplora file resta invariato.
   pl: Foldery przypięte w Eksploratorze plików zostaną dodane do ulubionych. Eksplorator plików pozostanie bez zmian.
   uk: Папки, закріплені в Провіднику, додаються до вашого вибраного. Провідник лишається без змін.
+  fa: پوشه‌های سنجاق‌شده در File Explorer به علاقه‌مندی‌های شما افزوده می‌شوند. File Explorer بدون تغییر می‌ماند.
 onboarding.pins_reading:
   en: "Reading Quick access…"
   zh-TW: "正在讀取快速存取…"
@@ -1480,6 +1571,7 @@ onboarding.pins_reading:
   it: Lettura di Accesso rapido…
   pl: Odczytywanie Szybkiego dostępu…
   uk: Читання швидкого доступу…
+  fa: در حال خواندن دسترسی سریع…
 onboarding.pins_failed:
   en: "File Explorer's Quick access couldn't be read."
   zh-TW: "無法讀取檔案總管的快速存取。"
@@ -1496,6 +1588,7 @@ onboarding.pins_failed:
   it: Impossibile leggere Accesso rapido di Esplora file.
   pl: Nie można odczytać Szybkiego dostępu Eksploratora plików.
   uk: Не вдалося прочитати швидкий доступ Провідника.
+  fa: خواندن دسترسی سریع File Explorer انجام نشد.
 # The same section on Linux: the folders bookmarked in the file manager (GTK's bookmarks, shared by
 # GNOME Files, Caja, Nemo and Thunar).
 onboarding.pins_title_linux:
@@ -1514,6 +1607,7 @@ onboarding.pins_title_linux:
   it: Porta le cartelle dei segnalibri
   pl: Przenieś foldery z zakładek
   uk: Перенесіть папки із закладок
+  fa: انتقال پوشه‌های نشانک‌شده
 onboarding.pins_desc_linux:
   en: "Folders bookmarked in your file manager, added to your favorites. The file manager stays as it is."
   zh-TW: "把檔案管理員書籤裡的資料夾加到最愛。檔案管理員不會被更動。"
@@ -1530,6 +1624,7 @@ onboarding.pins_desc_linux:
   it: Le cartelle nei segnalibri del gestore file vengono aggiunte ai preferiti. Il gestore file resta invariato.
   pl: Foldery z zakładek menedżera plików zostaną dodane do ulubionych. Menedżer plików pozostanie bez zmian.
   uk: Папки із закладок вашого файлового менеджера додаються до вашого вибраного. Файловий менеджер лишається без змін.
+  fa: پوشه‌های نشانک‌شده در مدیر فایل شما به علاقه‌مندی‌های شما افزوده می‌شوند. مدیر فایل بدون تغییر می‌ماند.
 onboarding.pins_reading_linux:
   en: "Reading bookmarks…"
   zh-TW: "正在讀取書籤…"
@@ -1546,6 +1641,7 @@ onboarding.pins_reading_linux:
   it: Lettura dei segnalibri…
   pl: Odczytywanie zakładek…
   uk: Читання закладок…
+  fa: در حال خواندن نشانک‌ها…
 onboarding.pins_failed_linux:
   en: "The file manager's bookmarks couldn't be read."
   zh-TW: "無法讀取檔案管理員的書籤。"
@@ -1562,6 +1658,7 @@ onboarding.pins_failed_linux:
   it: Impossibile leggere i segnalibri del gestore file.
   pl: Nie można odczytać zakładek menedżera plików.
   uk: Не вдалося прочитати закладки файлового менеджера.
+  fa: خواندن نشانک‌های مدیر فایل انجام نشد.
 onboarding.pins_none:
   en: "Everything pinned there is already in your favorites."
   zh-TW: "那裡釘選的資料夾都已經在最愛裡了。"
@@ -1578,6 +1675,7 @@ onboarding.pins_none:
   it: Tutto ciò che è fissato lì è già nei preferiti.
   pl: Wszystko, co tam przypięto, jest już w ulubionych.
   uk: Усе закріплене там уже є у вашому вибраному.
+  fa: همه موارد سنجاق‌شده در آنجا هم‌اکنون در علاقه‌مندی‌های شما هستند.
 onboarding.whats_new_title:
   en: "New: the welcome page"
   zh-TW: "新功能：歡迎頁"
@@ -1594,6 +1692,7 @@ onboarding.whats_new_title:
   it: "Novità: la pagina di benvenuto"
   pl: "Nowość: strona powitalna"
   uk: "Нове: вітальна сторінка"
+  fa: "جدید: صفحه خوش‌آمدگویی"
 onboarding.whats_new_body:
   en: "Tell Arke which file manager you used before, pick a look and where the tabs go, and choose whether Arke opens your folders."
   zh-TW: "告訴 Arke 你之前用的檔案管理工具、選擇外觀與分頁位置，並決定是否用 Arke 開啟資料夾。"
@@ -1610,6 +1709,7 @@ onboarding.whats_new_body:
   it: Indica ad Arke quale gestore file usavi prima, scegli l’aspetto e dove vanno le schede, e decidi se Arke deve aprire le tue cartelle.
   pl: Powiedz Arke, z jakiego menedżera plików korzystano wcześniej, wybierz wygląd i miejsce kart oraz zdecyduj, czy Arke ma otwierać foldery.
   uk: Скажіть Arke, яким файловим менеджером ви користувалися, виберіть вигляд і розташування вкладок та вирішіть, чи відкриватиме Arke ваші папки.
+  fa: به Arke بگویید قبلاً از کدام مدیر فایل استفاده می‌کردید، ظاهر و محل تب‌ها را انتخاب کنید و مشخص کنید که آیا Arke پوشه‌های شما را باز کند یا نه.
 onboarding.whats_new_open:
   en: "Open the welcome page"
   zh-TW: "開啟歡迎頁"
@@ -1626,6 +1726,7 @@ onboarding.whats_new_open:
   it: Apri la pagina di benvenuto
   pl: Otwórz stronę powitalną
   uk: Відкрити вітальну сторінку
+  fa: باز کردن صفحه خوش‌آمدگویی
 onboarding.settings_title:
   en: "Welcome page"
   zh-TW: "歡迎頁"
@@ -1642,6 +1743,7 @@ onboarding.settings_title:
   it: Pagina di benvenuto
   pl: Strona powitalna
   uk: Вітальна сторінка
+  fa: صفحه خوش‌آمدگویی
 onboarding.settings_desc:
   en: "Where you're coming from, the look, and how Arke opens folders"
   zh-TW: "之前用的工具、外觀，以及 Arke 如何開啟資料夾"
@@ -1658,6 +1760,7 @@ onboarding.settings_desc:
   it: Da dove arrivi, l’aspetto e come Arke apre le cartelle
   pl: Skąd przychodzisz, wygląd i sposób otwierania folderów przez Arke
   uk: Звідки ви прийшли, вигляд і спосіб відкриття папок в Arke
+  fa: برنامه قبلی شما، ظاهر و نحوه باز کردن پوشه‌ها در Arke
 onboarding.settings_open:
   en: "Reopen"
   zh-TW: "重新開啟"
@@ -1674,6 +1777,7 @@ onboarding.settings_open:
   it: Riapri
   pl: Otwórz ponownie
   uk: Відкрити знову
+  fa: باز کردن مجدد
 # ─── Welcome page (first run's first tab; `onboarding.*` above are its sections)
 welcome.lead:
   en: "Already set the way most people like it: press Get started. You can change any of it later in Settings."
@@ -1691,6 +1795,7 @@ welcome.lead:
   it: "Già impostato come piace alla maggior parte delle persone: premi Inizia. Puoi cambiare tutto in seguito nelle Impostazioni."
   pl: "Wszystko jest już ustawione tak, jak lubi większość osób: wybierz Rozpocznij. Każdą rzecz możesz później zmienić w Ustawieniach."
   uk: "Уже налаштовано так, як подобається більшості: натисніть «Почати». Усе можна змінити пізніше в налаштуваннях."
+  fa: "هم‌اکنون مطابق سلیقه اکثر کاربران تنظیم شده است: روی «شروع به کار» کلیک کنید. بعداً می‌توانید هر یک را در تنظیمات تغییر دهید."
 welcome.start:
   en: "Get started"
   zh-TW: "開始使用"
@@ -1707,6 +1812,7 @@ welcome.start:
   it: Inizia
   pl: Rozpocznij
   uk: Почати
+  fa: شروع به کار
 welcome.customize:
   en: "Customize"
   zh-TW: "自訂"
@@ -1723,6 +1829,7 @@ welcome.customize:
   it: Personalizza
   pl: Dostosuj
   uk: Налаштувати
+  fa: سفارشی‌سازی
 welcome.sum_source:
   en: "Coming from"
   zh-TW: "之前用的工具"
@@ -1739,6 +1846,7 @@ welcome.sum_source:
   it: Provenienza
   pl: Poprzedni program
   uk: Звідки ви прийшли
+  fa: برنامه قبلی
 welcome.sum_look:
   en: "Look"
   zh-TW: "外觀"
@@ -1755,6 +1863,7 @@ welcome.sum_look:
   it: Aspetto
   pl: Wygląd
   uk: Вигляд
+  fa: ظاهر
 welcome.sum_connect:
   en: "Opening folders"
   zh-TW: "開啟資料夾"
@@ -1771,6 +1880,7 @@ welcome.sum_connect:
   it: Apertura delle cartelle
   pl: Otwieranie folderów
   uk: Відкриття папок
+  fa: باز کردن پوشه‌ها
 welcome.sum_pins:
   en: "Quick access"
   zh-TW: "快速存取"
@@ -1787,6 +1897,7 @@ welcome.sum_pins:
   it: Accesso rapido
   pl: Szybki dostęp
   uk: Швидкий доступ
+  fa: دسترسی سریع
 welcome.source_arke:
   en: "Arke as it is"
   zh-TW: "維持 Arke 的設定"
@@ -1803,6 +1914,7 @@ welcome.source_arke:
   it: Arke così com’è
   pl: Arke bez zmian
   uk: Arke як є
+  fa: Arke با تنظیمات پیش‌فرض
 welcome.source_keep:
   en: "Arke's settings stay as they are."
   zh-TW: "Arke 的設定維持不變。"
@@ -1819,6 +1931,7 @@ welcome.source_keep:
   it: Le impostazioni di Arke restano invariate.
   pl: Ustawienia Arke pozostają bez zmian.
   uk: Налаштування Arke лишаються без змін.
+  fa: تنظیمات Arke همان‌طور که هست باقی می‌ماند.
 welcome.source_sub_one:
   en: "1 setting is set the way it works there"
   zh-TW: "%{count} 項設定改成那邊的習慣"
@@ -1835,6 +1948,7 @@ welcome.source_sub_one:
   it: 1 impostazione è configurata come funziona lì
   pl: 1 ustawienie dostosowane do tamtego programu
   uk: 1 налаштування змінено на звичний там варіант
+  fa: "%{count} تنظیم مطابق عملکرد آنجا تنظیم می‌شود"
 welcome.source_sub_other:
   en: "%{count} settings are set the way it works there"
   zh-TW: "%{count} 項設定改成那邊的習慣"
@@ -1851,6 +1965,7 @@ welcome.source_sub_other:
   it: "%{count} impostazioni sono configurate come funziona lì"
   pl: "Ustawienia dostosowane do tamtego programu: %{count}"
   uk: "Налаштувань змінено на звичний там варіант: %{count}"
+  fa: "%{count} تنظیم مطابق عملکرد آنجا تنظیم می‌شود"
 welcome.pins_nothing:
   en: "No folders to bring in"
   zh-TW: "沒有要帶入的資料夾"
@@ -1867,6 +1982,7 @@ welcome.pins_nothing:
   it: Nessuna cartella da importare
   pl: Brak folderów do przeniesienia
   uk: Немає папок для перенесення
+  fa: پوشه‌ای برای انتقال وجود ندارد
 welcome.pins_value_one:
   en: "Bring 1 pinned folder to your favorites"
   zh-TW: "帶入 %{count} 個釘選資料夾到最愛"
@@ -1883,6 +1999,7 @@ welcome.pins_value_one:
   it: Aggiungi 1 cartella fissata ai preferiti
   pl: Przenieś 1 przypięty folder do ulubionych
   uk: Перенести 1 закріплену папку до вибраного
+  fa: افزودن %{count} پوشه سنجاق‌شده به علاقه‌مندی‌ها
 welcome.pins_value_other:
   en: "Bring %{count} pinned folders to your favorites"
   zh-TW: "帶入 %{count} 個釘選資料夾到最愛"
@@ -1899,6 +2016,7 @@ welcome.pins_value_other:
   it: Aggiungi %{count} cartelle fissate ai preferiti
   pl: "Przenieś przypięte foldery do ulubionych: %{count}"
   uk: "Перенести закріплені папки до вибраного: %{count}"
+  fa: افزودن %{count} پوشه سنجاق‌شده به علاقه‌مندی‌ها
 welcome.pins_sub:
   en: "%{names}. File Explorer stays as it is."
   zh-TW: "%{names}；檔案總管不會被更動。"
@@ -1915,6 +2033,7 @@ welcome.pins_sub:
   it: "%{names}. Esplora file resta invariato."
   pl: "%{names}. Eksplorator plików pozostanie bez zmian."
   uk: "%{names}. Провідник лишається без змін."
+  fa: "%{names}. File Explorer بدون تغییر می‌ماند."
 welcome.pins_sub_linux:
   en: "%{names}. The file manager stays as it is."
   zh-TW: "%{names}；檔案管理員不會被更動。"
@@ -1931,6 +2050,7 @@ welcome.pins_sub_linux:
   it: "%{names}. Il gestore file resta invariato."
   pl: "%{names}. Menedżer plików pozostanie bez zmian."
   uk: "%{names}. Файловий менеджер лишається без змін."
+  fa: "%{names}. مدیر فایل بدون تغییر می‌ماند."
 welcome.sum_pins_linux:
   en: "Bookmarks"
   zh-TW: "書籤"
@@ -1947,6 +2067,7 @@ welcome.sum_pins_linux:
   it: Segnalibri
   pl: Zakładki
   uk: Закладки
+  fa: نشانک‌ها
 welcome.will_title:
   en: "Get started will:"
   zh-TW: "按「開始使用」會："
@@ -1963,6 +2084,7 @@ welcome.will_title:
   it: "Inizia farà quanto segue:"
   pl: "Rozpocznij:"
   uk: "Що зробить «Почати»:"
+  fa: "شروع به کار این تغییرات را اعمال می‌کند:"
 welcome.will_nothing:
   en: "Get started changes nothing: every setting stays as it is."
   zh-TW: "按「開始使用」不會變更任何設定。"
@@ -1979,6 +2101,7 @@ welcome.will_nothing:
   it: "Inizia non cambia nulla: ogni impostazione resta com’è."
   pl: "Rozpocznij niczego nie zmienia: wszystkie ustawienia pozostają bez zmian."
   uk: "«Почати» нічого не змінює: усі налаштування лишаються як є."
+  fa: "شروع به کار هیچ چیزی را تغییر نمی‌دهد: تمام تنظیمات همان‌طور که هست باقی می‌ماند."
 welcome.will_preset_one:
   en: "Set 1 setting the way %{program} works"
   zh-TW: "把 %{count} 項設定改成 %{program} 的習慣"
@@ -1995,6 +2118,7 @@ welcome.will_preset_one:
   it: Imposta 1 impostazione come funziona %{program}
   pl: Dostosuje 1 ustawienie do programu %{program}
   uk: Змінити 1 налаштування за звичками %{program}
+  fa: اعمال %{count} تنظیم مطابق عملکرد %{program}
 welcome.will_preset_other:
   en: "Set %{count} settings the way %{program} works"
   zh-TW: "把 %{count} 項設定改成 %{program} 的習慣"
@@ -2011,6 +2135,7 @@ welcome.will_preset_other:
   it: Imposta %{count} impostazioni come funziona %{program}
   pl: "Dostosuje ustawienia do programu %{program}: %{count}"
   uk: "Змінити налаштування за звичками %{program}: %{count}"
+  fa: اعمال %{count} تنظیم مطابق عملکرد %{program}
 welcome.will_setting:
   en: "%{name}: %{value}"
   zh-TW: "%{name}：%{value}"
@@ -2027,6 +2152,7 @@ welcome.will_setting:
   it: "%{name}: %{value}"
   pl: "%{name}: %{value}"
   uk: "%{name}: %{value}"
+  fa: "%{name}: %{value}"
 welcome.will_pins_one:
   en: "Add 1 folder to your favorites"
   zh-TW: "把 %{count} 個資料夾加到最愛"
@@ -2043,6 +2169,7 @@ welcome.will_pins_one:
   it: Aggiungi 1 cartella ai preferiti
   pl: Doda 1 folder do ulubionych
   uk: Додати 1 папку до вибраного
+  fa: افزودن %{count} پوشه به علاقه‌مندی‌ها
 welcome.will_pins_other:
   en: "Add %{count} folders to your favorites"
   zh-TW: "把 %{count} 個資料夾加到最愛"
@@ -2059,6 +2186,7 @@ welcome.will_pins_other:
   it: Aggiungi %{count} cartelle ai preferiti
   pl: "Doda foldery do ulubionych: %{count}"
   uk: "Додати папки до вибраного: %{count}"
+  fa: افزودن %{count} پوشه به علاقه‌مندی‌ها
 welcome.tip:
   en: "You can open the welcome page again in Settings › About and updates."
   zh-TW: "之後可以在 設定 › 關於與更新 重新開啟歡迎頁。"
@@ -2075,3 +2203,4 @@ welcome.tip:
   it: Puoi riaprire la pagina di benvenuto in Impostazioni › Informazioni e aggiornamenti.
   pl: Stronę powitalną możesz ponownie otworzyć w obszarze Ustawienia › Informacje i aktualizacje.
   uk: Вітальну сторінку можна відкрити знову в розділі Налаштування › Про програму й оновлення.
+  fa: می‌توانید صفحه خوش‌آمدگویی را دوباره در تنظیمات › درباره و به‌روزرسانی‌ها باز کنید.

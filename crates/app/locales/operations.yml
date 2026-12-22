@@ -21,6 +21,7 @@ drive.local:
   it: Disco locale
   pl: Dysk lokalny
   uk: Локальний диск
+  fa: دیسک محلی
 drive.root:
   en: File System
   zh-TW: 檔案系統
@@ -37,6 +38,7 @@ drive.root:
   it: File system
   pl: System plików
   uk: Файлова система
+  fa: سیستم فایل
 drive.network:
   en: Network Drive
   zh-TW: 網路磁碟
@@ -53,6 +55,7 @@ drive.network:
   it: Disco di Rete
   pl: Dysk sieciowy
   uk: Мережевий диск
+  fa: درایو شبکه
 drive.removable:
   en: Removable Disk
   zh-TW: 卸除式磁碟
@@ -69,6 +72,7 @@ drive.removable:
   it: Disco rimovibile
   pl: Dysk wymienny
   uk: Знімний диск
+  fa: دیسک قابل جابه‌جایی
 drive.floppy:
   en: Floppy Disk Drive
   zh-TW: 軟碟機
@@ -85,6 +89,7 @@ drive.floppy:
   it: Disco Floppy
   pl: Stacja dyskietek
   uk: Дисковод гнучких дисків
+  fa: درایو فلاپی‌دیسک
 drive.cdrom:
   en: CD Drive
   zh-TW: 光碟機
@@ -101,6 +106,7 @@ drive.cdrom:
   it: Unità CD
   pl: Napęd CD
   uk: Привід компакт-дисків
+  fa: درایو CD
 drive.other:
   en: Drive
   zh-TW: 磁碟
@@ -117,6 +123,7 @@ drive.other:
   it: Unità
   pl: Dysk
   uk: Диск
+  fa: درایو
 error.format_failed:
   en: The drive could not be formatted.
   zh-TW: 無法格式化這個磁碟機。
@@ -133,6 +140,7 @@ error.format_failed:
   it: Impossibile formattare l’unità.
   pl: Nie można sformatować tego dysku.
   uk: Не вдалося форматувати диск.
+  fa: قالب‌بندی درایو انجام نشد.
 error.format_unsupported:
   en: This drive can't be formatted.
   zh-TW: 這個磁碟機無法格式化。
@@ -149,6 +157,7 @@ error.format_unsupported:
   it: Questa unità non può essere formattata.
   pl: Tego dysku nie można sformatować.
   uk: Цей диск не можна форматувати.
+  fa: این درایو قابل قالب‌بندی نیست.
 confirm.cancel:
   en: "Cancel"
   zh-TW: "取消"
@@ -165,6 +174,7 @@ confirm.cancel:
   it: Annulla
   pl: Anuluj
   uk: Скасувати
+  fa: لغو
 confirm.recycle_title:
   en: "Move to the Recycle Bin?"
   zh-TW: "移到資源回收筒？"
@@ -181,6 +191,7 @@ confirm.recycle_title:
   it: Spostare nel Cestino?
   pl: Przenieść do Kosza?
   uk: Перемістити до кошика?
+  fa: انتقال به سطل بازیافت؟
 confirm.recycle_one:
   en: "“%{name}” will be moved to the Recycle Bin."
   zh-TW: "「%{name}」會移到資源回收筒。"
@@ -197,6 +208,7 @@ confirm.recycle_one:
   it: "“%{name}” verrà spostato nel Cestino."
   pl: Element „%{name}” zostanie przeniesiony do Kosza.
   uk: "«%{name}» буде переміщено до кошика."
+  fa: "«%{name}» به سطل بازیافت منتقل خواهد شد."
 confirm.recycle_many:
   en: "%{count} items will be moved to the Recycle Bin."
   zh-TW: "%{count} 個項目會移到資源回收筒。"
@@ -213,6 +225,7 @@ confirm.recycle_many:
   it: "%{count} elementi verranno spostati nel Cestino."
   pl: "Elementy zostaną przeniesione do Kosza (liczba: %{count})."
   uk: "До кошика буде переміщено елементів: %{count}."
+  fa: "%{count} مورد به سطل بازیافت منتقل خواهند شد."
 confirm.recycle_ok:
   en: "Move to Recycle Bin"
   zh-TW: "移到資源回收筒"
@@ -229,6 +242,7 @@ confirm.recycle_ok:
   it: Sposta nel Cestino
   pl: Przenieś do Kosza
   uk: Перемістити до кошика
+  fa: انتقال به سطل بازیافت
 confirm.ext_title:
   en: "Change the file name extension?"
   zh-TW: "要變更副檔名嗎？"
@@ -245,6 +259,7 @@ confirm.ext_title:
   it: Cambiare l’estensione del nome file?
   pl: Zmienić rozszerzenie nazwy pliku?
   uk: Змінити розширення імені файлу?
+  fa: پسوند نام فایل تغییر کند؟
 confirm.ext_body:
   en: "After renaming to “%{name}”, the file might not open in its usual app."
   zh-TW: "改成「%{name}」之後，檔案可能用原本的程式打不開。"
@@ -261,6 +276,7 @@ confirm.ext_body:
   it: Dopo la ridenominazione in “%{name}”, il file potrebbe non aprirsi più con la solita app.
   pl: Po zmianie nazwy na „%{name}” plik może nie otwierać się w swojej zwykłej aplikacji.
   uk: Після перейменування на «%{name}» файл може не відкриватися у звичній програмі.
+  fa: پس از تغییر نام به «%{name}»، ممکن است فایل با برنامه همیشگی خود باز نشود.
 confirm.ext_ok:
   en: "Rename"
   zh-TW: "重新命名"
@@ -277,6 +293,7 @@ confirm.ext_ok:
   it: Rinomina
   pl: Zmień nazwę
   uk: Перейменувати
+  fa: تغییر نام
 confirm.taken_file_title:
   en: "Rename file"
   zh-TW: "重新命名檔案"
@@ -293,6 +310,7 @@ confirm.taken_file_title:
   it: Rinomina file
   pl: Zmień nazwę pliku
   uk: Перейменування файлу
+  fa: تغییر نام فایل
 confirm.taken_file_body:
   en: "Do you want to rename “%{name}” to “%{free}”? There is already a file with the same name in this location."
   zh-TW: "要將「%{name}」重新命名為「%{free}」嗎？這個位置已經有同名的檔案。"
@@ -309,6 +327,7 @@ confirm.taken_file_body:
   it: Rinominare “%{name}” in “%{free}”? In questo percorso è già presente un file con lo stesso nome.
   pl: Czy chcesz zmienić nazwę „%{name}” na „%{free}”? W tej lokalizacji jest już plik o tej samej nazwie.
   uk: Перейменувати «%{name}» на «%{free}»? У цьому розташуванні вже є файл із таким іменем.
+  fa: آیا می‌خواهید نام «%{name}» به «%{free}» تغییر یابد؟ فایلی با همین نام در این مکان وجود دارد.
 confirm.taken_folder_title:
   en: "Merge folders"
   zh-TW: "合併資料夾"
@@ -325,6 +344,7 @@ confirm.taken_folder_title:
   it: Unisci cartelle
   pl: Scal foldery
   uk: Об’єднання папок
+  fa: ادغام پوشه‌ها
 confirm.taken_folder_body:
   en: "This destination already contains a folder named “%{name}”. If any files have the same names, you will be asked what to do with them. Do you want to merge the two folders?"
   zh-TW: "這個目的地已經有名為「%{name}」的資料夾。如果有同名的檔案，會先詢問你要如何處理。要合併這兩個資料夾嗎？"
@@ -341,6 +361,7 @@ confirm.taken_folder_body:
   it: Questa destinazione contiene già una cartella denominata “%{name}”. Se sono presenti file con lo stesso nome, verrà chiesto cosa farne. Unire le due cartelle?
   pl: To miejsce docelowe zawiera już folder o nazwie „%{name}”. Jeśli jakieś pliki mają takie same nazwy, pojawi się pytanie, co z nimi zrobić. Czy chcesz scalić oba foldery?
   uk: Це розташування вже містить папку з іменем «%{name}». Якщо імена файлів збігатимуться, Arke запитає, що з ними робити. Об’єднати ці дві папки?
+  fa: در این مقصد پوشه‌ای با نام «%{name}» از قبل وجود دارد. اگر فایلی هم‌نام وجود داشته باشد، درباره نحوه برخورد با آن از شما پرسیده خواهد شد. آیا می‌خواهید دو پوشه را ادغام کنید؟
 confirm.taken_folder_ok:
   en: "Merge"
   zh-TW: "合併"
@@ -357,6 +378,7 @@ confirm.taken_folder_ok:
   it: Unisci
   pl: Scal
   uk: Об’єднати
+  fa: ادغام
 error.terminal_failed:
   en: "Couldn't open a terminal: %{error}"
   zh-TW: "無法開啟終端機：%{error}"
@@ -373,6 +395,7 @@ error.terminal_failed:
   it: "Impossibile aprire un terminale: %{error}"
   pl: "Nie można otworzyć terminalu: %{error}"
   uk: "Не вдалося відкрити термінал: %{error}"
+  fa: "ترمینال باز نشد: %{error}"
 # ─── Toasts
 toast.extracting:
   en: Extracting “%{name}”
@@ -390,6 +413,7 @@ toast.extracting:
   it: Estrazione di “%{name}”
   pl: Wypakowywanie „%{name}”
   uk: Видобування «%{name}»
+  fa: در حال استخراج «%{name}»
 toast.cancel:
   en: Cancel
   zh-TW: 取消
@@ -406,6 +430,7 @@ toast.cancel:
   it: Annulla
   pl: Anuluj
   uk: Скасувати
+  fa: لغو
 toast.op_detail:
   en: "%{op}: %{detail}"
   zh-TW: "%{op}：%{detail}"
@@ -422,6 +447,7 @@ toast.op_detail:
   it: "%{op}: %{detail}"
   pl: "%{op}: %{detail}"
   uk: "%{op}: %{detail}"
+  fa: "%{op}: %{detail}"
 toast.op_preparing:
   en: "%{op}: getting ready…"
   zh-TW: "%{op}：準備中…"
@@ -438,6 +464,7 @@ toast.op_preparing:
   it: "%{op}: preparazione…"
   pl: "%{op}: przygotowywanie…"
   uk: "%{op}: підготовка…"
+  fa: "%{op}: در حال آماده‌سازی…"
 toast.op_progress:
   en: "%{op}: %{done} done"
   zh-TW: "%{op}：已處理 %{done} 項"
@@ -454,6 +481,7 @@ toast.op_progress:
   it: "%{op}: completati %{done}"
   pl: "%{op}: gotowe: %{done}"
   uk: "%{op}: виконано %{done}"
+  fa: "%{op}: %{done} انجام شد"
 toast.op_cancelling:
   en: "%{op}: stopping…"
   zh-TW: "%{op}：正在停止…"
@@ -470,6 +498,7 @@ toast.op_cancelling:
   it: "%{op}: interruzione…"
   pl: "%{op}: zatrzymywanie…"
   uk: "%{op}: зупинка…"
+  fa: "%{op}: در حال توقف…"
 toast.ops_running:
   en: File operation in progress…
   zh-TW: 檔案操作進行中…
@@ -486,6 +515,7 @@ toast.ops_running:
   it: Operazione sui file in corso…
   pl: Trwa operacja na plikach…
   uk: Виконується файлова операція…
+  fa: عملیات فایل در حال انجام است…
 toast.close:
   en: Close
   zh-TW: 關閉
@@ -502,6 +532,7 @@ toast.close:
   it: Chiudi
   pl: Zamknij
   uk: Закрити
+  fa: بستن
 toast.undo:
   en: "Undo"
   zh-TW: "復原"
@@ -518,6 +549,7 @@ toast.undo:
   it: Annulla
   pl: Cofnij
   uk: Скасувати
+  fa: واگرد
 error.link_no_target:
   en: "Couldn't read where this link points: %{error}"
   zh-TW: "無法讀取這個連結指向的位置：%{error}"
@@ -534,6 +566,7 @@ error.link_no_target:
   it: "Impossibile leggere la destinazione di questo collegamento: %{error}"
   pl: "Nie można odczytać, dokąd prowadzi to łącze: %{error}"
   uk: "Не вдалося прочитати, куди веде це посилання: %{error}"
+  fa: "خواندن مقصد این پیوند ممکن نشد: %{error}"
 error.shortcut_no_target:
   en: This shortcut doesn't point to a file or folder
   zh-TW: "這個捷徑沒有指向檔案或資料夾"
@@ -550,6 +583,7 @@ error.shortcut_no_target:
   it: Questo collegamento non punta a un file o a una cartella
   pl: Ten skrót nie wskazuje pliku ani folderu
   uk: Цей ярлик не вказує на файл або папку
+  fa: این میانبر به فایل یا پوشه‌ای اشاره نمی‌کند
 # Files dragged onto a shortcut whose folder was moved or deleted (#1786).
 error.shortcut_folder_gone:
   en: The folder this shortcut leads to is gone
@@ -567,6 +601,7 @@ error.shortcut_folder_gone:
   it: La cartella a cui punta questo collegamento non esiste più
   pl: Folder, do którego prowadzi ten skrót, już nie istnieje
   uk: Папку, на яку вказує цей ярлик, не знайдено
+  fa: پوشه‌ای که این میانبر به آن اشاره می‌کند دیگر وجود ندارد
 error.cloud_pin_failed:
   en: "Couldn't change how these files are kept: %{error}"
   zh-TW: 無法變更這些檔案的保留方式：%{error}
@@ -583,6 +618,7 @@ error.cloud_pin_failed:
   it: "Impossibile cambiare la modalità di conservazione di questi file: %{error}"
   pl: "Nie można zmienić sposobu przechowywania tych plików: %{error}"
   uk: "Не вдалося змінити спосіб зберігання цих файлів: %{error}"
+  fa: "تغییر نحوه نگهداری این فایل‌ها انجام نشد: %{error}"
 archive_password.title:
   en: Enter password
   zh-TW: 輸入密碼
@@ -599,6 +635,7 @@ archive_password.title:
   it: Immetti la password
   pl: Wpisz hasło
   uk: Введіть пароль
+  fa: ورود گذرواژه
 archive_password.intro:
   en: "“%{name}” is password-protected."
   zh-TW: 「%{name}」有密碼保護。
@@ -615,6 +652,7 @@ archive_password.intro:
   it: "“%{name}” è protetto da password."
   pl: Element „%{name}” jest chroniony hasłem.
   uk: "«%{name}» захищено паролем."
+  fa: "«%{name}» با گذرواژه محافظت شده است."
 archive_password.ok:
   en: Extract
   zh-TW: 解壓縮
@@ -631,6 +669,7 @@ archive_password.ok:
   it: Estrai
   pl: Wypakuj
   uk: Видобути
+  fa: استخراج
 archive_password.wrong:
   en: The password is incorrect. Try again.
   zh-TW: 密碼不正確，請再試一次。
@@ -647,6 +686,7 @@ archive_password.wrong:
   it: La password non è corretta. Riprova.
   pl: Nieprawidłowe hasło. Spróbuj ponownie.
   uk: Неправильний пароль. Спробуйте ще раз.
+  fa: گذرواژه نادرست است. دوباره تلاش کنید.
 archive.opened_copy:
   en: This is a copy. Changes to it aren't saved in the archive.
   zh-TW: 開啟的是副本，對它的變更不會存回壓縮檔。
@@ -663,6 +703,7 @@ archive.opened_copy:
   it: Questa è una copia. Le modifiche non vengono salvate nell’archivio.
   pl: To jest kopia. Zmiany w niej nie są zapisywane w archiwum.
   uk: Це копія. Зміни в ній не зберігаються в архіві.
+  fa: این یک نسخه کپی است. تغییرات روی آن در بایگانی ذخیره نمی‌شوند.
 error.not_on_remote:
   en: Not available for items on a server
   zh-TW: 伺服器上的項目無法使用這項功能
@@ -679,6 +720,7 @@ error.not_on_remote:
   it: Non disponibile per gli elementi su un server
   pl: Niedostępne dla elementów na serwerze
   uk: Недоступно для елементів на сервері
+  fa: برای موارد روی سرور در دسترس نیست
 # ─── Notices and errors
 ops.list_separator:
   en: ", "
@@ -696,6 +738,7 @@ ops.list_separator:
   it: ", "
   pl: ", "
   uk: ", "
+  fa: "، "
 fail.in_use_by:
   en: "“%{name}” is in use by %{apps}"
   zh-TW: "「%{name}」正由 %{apps} 使用中"
@@ -712,6 +755,7 @@ fail.in_use_by:
   it: "“%{name}” è in uso da %{apps}"
   pl: "Element „%{name}” jest używany przez: %{apps}"
   uk: "«%{name}» використовується: %{apps}"
+  fa: "«%{name}» در %{apps} در حال استفاده است"
 fail.app_pid:
   en: "%{app} (PID %{pid})"
   zh-TW: "%{app}（PID %{pid}）"
@@ -728,6 +772,7 @@ fail.app_pid:
   it: "%{app} (PID %{pid})"
   pl: "%{app} (PID %{pid})"
   uk: "%{app} (PID %{pid})"
+  fa: "%{app} (PID %{pid})"
 fail.more_apps:
   en: " and %{count} more"
   zh-TW: " 等 %{count} 個程式"
@@ -744,6 +789,7 @@ fail.more_apps:
   it: " e altri %{count}"
   pl: " i inne: %{count}"
   uk: " і ще %{count}"
+  fa: " و %{count} مورد دیگر"
 fail.in_use:
   en: "“%{name}” is open in another program"
   zh-TW: "「%{name}」正由其他程式使用中"
@@ -760,6 +806,7 @@ fail.in_use:
   it: "“%{name}” è aperto in un altro programma"
   pl: Element „%{name}” jest otwarty w innym programie
   uk: "«%{name}» відкрито в іншій програмі"
+  fa: "«%{name}» در برنامه دیگری باز است"
 fail.access_denied:
   en: "No permission for “%{name}” (access denied)"
   zh-TW: "沒有「%{name}」的權限（存取被拒）"
@@ -776,6 +823,7 @@ fail.access_denied:
   it: Nessuna autorizzazione per “%{name}” (accesso negato)
   pl: Brak uprawnień do elementu „%{name}” (odmowa dostępu)
   uk: Немає дозволу на «%{name}» (доступ заборонено)
+  fa: مجوزی برای «%{name}» وجود ندارد (دسترسی رد شد)
 fail.still_busy:
   en: "“%{name}” is still in use; try again in a moment"
   zh-TW: "「%{name}」仍在使用中，請稍後再試一次"
@@ -792,6 +840,7 @@ fail.still_busy:
   it: "“%{name}” è ancora in uso: riprova tra un momento"
   pl: Element „%{name}” jest nadal używany; spróbuj ponownie za chwilę
   uk: "«%{name}» ще використовується; спробуйте за мить"
+  fa: "«%{name}» هنوز در حال استفاده است؛ کمی بعد دوباره تلاش کنید"
 fail.read_only:
   en: "“%{name}” is read-only"
   zh-TW: "「%{name}」是唯讀的"
@@ -808,6 +857,7 @@ fail.read_only:
   it: "“%{name}” è di sola lettura"
   pl: Element „%{name}” jest tylko do odczytu
   uk: "«%{name}» призначений лише для читання"
+  fa: "«%{name}» فقط‌خواندنی است"
 fail.too_long:
   en: "The path of “%{name}” is too long"
   zh-TW: "「%{name}」的路徑太長"
@@ -824,6 +874,7 @@ fail.too_long:
   it: Il percorso di “%{name}” è troppo lungo
   pl: Ścieżka elementu „%{name}” jest za długa
   uk: Шлях до «%{name}» задовгий
+  fa: مسیر «%{name}» بیش از حد طولانی است
 fail.name_too_long:
   en: "The name “%{name}” is longer than its destination allows"
   zh-TW: "「%{name}」的名稱太長，目的地放不下這麼長的檔名"
@@ -840,6 +891,7 @@ fail.name_too_long:
   it: "Il nome “%{name}” è più lungo di quanto consentito dalla destinazione"
   pl: "Nazwa „%{name}” jest dłuższa, niż pozwala miejsce docelowe"
   uk: "Назва «%{name}» довша, ніж дозволяє місце призначення"
+  fa: نام «%{name}» از حد مجاز مقصد طولانی‌تر است
 fail.no_recycle_bin:
   en: "“%{name}” can't go to the Recycle Bin"
   zh-TW: "「%{name}」無法移到資源回收筒"
@@ -856,6 +908,7 @@ fail.no_recycle_bin:
   it: "“%{name}” non può essere spostato nel Cestino"
   pl: Element „%{name}” nie może trafić do Kosza
   uk: "«%{name}» не можна перемістити до кошика"
+  fa: "«%{name}» نمی‌تواند به سطل بازیافت منتقل شود"
 fail.too_big_for_bin:
   en: "“%{name}” is too big for the Recycle Bin"
   zh-TW: "「%{name}」太大，無法放進資源回收筒"
@@ -872,6 +925,7 @@ fail.too_big_for_bin:
   it: "“%{name}” è troppo grande per il Cestino"
   pl: Element „%{name}” jest za duży dla Kosza
   uk: "«%{name}» завеликий для кошика"
+  fa: "«%{name}» برای سطل بازیافت بیش از حد بزرگ است"
 fail.bad_name:
   en: "The Recycle Bin can't take the name “%{name}”"
   zh-TW: "資源回收筒無法處理「%{name}」這個名稱"
@@ -888,6 +942,7 @@ fail.bad_name:
   it: Il Cestino non accetta il nome “%{name}”
   pl: Kosz nie przyjmie nazwy „%{name}”
   uk: Кошик не приймає ім’я «%{name}»
+  fa: سطل بازیافت نام «%{name}» را نمی‌پذیرد
 fail.bad_name_inside:
   en: "“%{name}” contains names the Recycle Bin can't take (ending in a period or space, or like “con”)"
   zh-TW: "「%{name}」內有資源回收筒無法處理的名稱（結尾是句點或空格，或像「con」）"
@@ -904,6 +959,7 @@ fail.bad_name_inside:
   it: "“%{name}” contiene nomi che il Cestino non accetta (che terminano con un punto o uno spazio, o come “con”)"
   pl: Element „%{name}” zawiera nazwy, których Kosz nie przyjmie (kończące się kropką lub spacją albo takie jak „con”)
   uk: "«%{name}» містить імена, які кошик не приймає (що закінчуються крапкою чи пробілом або схожі на «con»)"
+  fa: "«%{name}» شامل نام‌هایی است که سطل بازیافت نمی‌پذیرد (نام‌هایی که به نقطه یا فاصله ختم می‌شوند، یا مانند «con»)"
 fail.disk_full:
   en: "Not enough space for “%{name}”"
   zh-TW: "空間不足，無法處理「%{name}」"
@@ -920,6 +976,7 @@ fail.disk_full:
   it: Spazio insufficiente per “%{name}”
   pl: Za mało miejsca dla elementu „%{name}”
   uk: Недостатньо місця для «%{name}»
+  fa: فضای کافی برای «%{name}» وجود ندارد
 fail.too_big_for_drive:
   en: "“%{name}” is too large for this drive: FAT32 can't hold files over 4 GB"
   zh-TW: "「%{name}」太大，無法放進這個磁碟機：FAT32 無法存放超過 4 GB 的檔案"
@@ -936,6 +993,7 @@ fail.too_big_for_drive:
   it: "“%{name}” è troppo grande per questa unità: FAT32 non può contenere file di oltre 4 GB"
   pl: "Element „%{name}” jest za duży dla tego dysku: FAT32 nie pomieści plików większych niż 4 GB"
   uk: "«%{name}» завеликий для цього диска: у FAT32 не можна зберігати файли понад 4 ГБ"
+  fa: "«%{name}» برای این درایو بیش از حد بزرگ است: FAT32 از فایل‌های بزرگ‌تر از 4 GB پشتیبانی نمی‌کند"
 fail.offline:
   en: "Can't reach the network location of “%{name}”"
   zh-TW: "無法連線到「%{name}」所在的網路位置"
@@ -952,6 +1010,7 @@ fail.offline:
   it: Impossibile raggiungere la posizione di rete di “%{name}”
   pl: Nie można połączyć się z lokalizacją sieciową elementu „%{name}”
   uk: Немає доступу до мережевого розташування «%{name}»
+  fa: دسترسی به مکان شبکه «%{name}» ممکن نیست
 fail.name_taken:
   en: "There is already an item named “%{name}” there, which was left as it is"
   zh-TW: "那裡已經有名為「%{name}」的項目，已保持原樣"
@@ -968,6 +1027,7 @@ fail.name_taken:
   it: Lì è già presente un elemento chiamato “%{name}”, lasciato com’è
   pl: Jest tam już element o nazwie „%{name}”, który pozostawiono bez zmian
   uk: Там уже є елемент з іменем «%{name}»; його залишено без змін
+  fa: موردی با نام «%{name}» از قبل در آنجا وجود دارد و بدون تغییر باقی ماند
 fail.properties_lost:
   en: "“%{name}” has properties the destination can't keep"
   zh-TW: "「%{name}」有些屬性在目的地無法保留"
@@ -984,6 +1044,7 @@ fail.properties_lost:
   it: "“%{name}” ha proprietà che la destinazione non può conservare"
   pl: Element „%{name}” ma właściwości, których miejsce docelowe nie może zachować
   uk: "«%{name}» має властивості, які не можна зберегти в місці призначення"
+  fa: "«%{name}» ویژگی‌هایی دارد که مقصد نمی‌تواند آن‌ها را حفظ کند"
 fail.drive_gone:
   en: "Its drive is no longer connected"
   zh-TW: "所在的磁碟機已經不在了"
@@ -1000,6 +1061,7 @@ fail.drive_gone:
   it: La sua unità non è più connessa
   pl: Jego dysk nie jest już podłączony
   uk: Його диск більше не підключено
+  fa: درایو آن دیگر متصل نیست
 fail.into_itself:
   en: "The destination is inside it"
   zh-TW: "目的地在它裡面"
@@ -1016,6 +1078,7 @@ fail.into_itself:
   it: La destinazione si trova al suo interno
   pl: Miejsce docelowe znajduje się w nim
   uk: Місце призначення всередині нього
+  fa: مقصد درون خود آن قرار دارد
 fail.stopped:
   en: "Stopped before the end"
   zh-TW: "已在完成前停止"
@@ -1032,6 +1095,7 @@ fail.stopped:
   it: Interrotto prima della fine
   pl: Zatrzymano przed końcem
   uk: Зупинено до завершення
+  fa: پیش از پایان متوقف شد
 fail.partly_deleted:
   en: "“%{name}” was only partly deleted; what's left of it is still in the Recycle Bin"
   zh-TW: "「%{name}」只刪了一部分，剩下的仍在資源回收筒中"
@@ -1048,6 +1112,7 @@ fail.partly_deleted:
   it: "“%{name}” è stato eliminato solo in parte: ciò che rimane è ancora nel Cestino"
   pl: Element „%{name}” został usunięty tylko częściowo; to, co z niego zostało, nadal jest w Koszu
   uk: "«%{name}» видалено лише частково; те, що лишилося, і далі в кошику"
+  fa: "«%{name}» فقط به‌صورت جزئی حذف شد؛ باقی‌مانده آن هنوز در سطل بازیافت است"
 fail.many_one:
   en: "%{count} item failed: %{list}"
   zh-TW: "%{count} 個項目未完成：%{list}"
@@ -1064,6 +1129,7 @@ fail.many_one:
   it: "%{count} elemento non riuscito: %{list}"
   pl: "Nieudane elementy: %{count} — %{list}"
   uk: "Не вдалося обробити %{count} елемент: %{list}"
+  fa: "%{count} مورد ناموفق بود: %{list}"
 fail.many_other:
   en: "%{count} items failed: %{list}"
   zh-TW: "%{count} 個項目未完成：%{list}"
@@ -1080,6 +1146,7 @@ fail.many_other:
   it: "%{count} elementi non riusciti: %{list}"
   pl: "Nieudane elementy: %{count} — %{list}"
   uk: "Не вдалося обробити елементи (%{count}): %{list}"
+  fa: "%{count} مورد ناموفق بود: %{list}"
 fail.why_names:
   en: "%{why} (%{names})"
   zh-TW: "%{why}（%{names}）"
@@ -1096,6 +1163,7 @@ fail.why_names:
   it: "%{why} (%{names})"
   pl: "%{why} (%{names})"
   uk: "%{why} (%{names})"
+  fa: "%{why} (%{names})"
 fail.more_items:
   en: " and %{count} more"
   zh-TW: " 等 %{count} 項"
@@ -1112,6 +1180,7 @@ fail.more_items:
   it: " e altri %{count}"
   pl: " i inne: %{count}"
   uk: " і ще %{count}"
+  fa: " و %{count} مورد دیگر"
 fail.why_in_use:
   en: in use by another program
   zh-TW: 正由其他程式使用中
@@ -1128,6 +1197,7 @@ fail.why_in_use:
   it: in uso da un altro programma
   pl: używany przez inny program
   uk: використовується іншою програмою
+  fa: در برنامه دیگری در حال استفاده است
 fail.why_denied:
   en: no permission
   zh-TW: 沒有權限
@@ -1144,6 +1214,7 @@ fail.why_denied:
   it: nessuna autorizzazione
   pl: brak uprawnień
   uk: немає дозволу
+  fa: مجوز دسترسی وجود ندارد
 fail.why_still_busy:
   en: still in use, try again in a moment
   zh-TW: 仍在使用中，請稍後再試
@@ -1160,6 +1231,7 @@ fail.why_still_busy:
   it: ancora in uso, riprova tra un momento
   pl: nadal używany, spróbuj ponownie za chwilę
   uk: ще використовується, спробуйте за мить
+  fa: هنوز در حال استفاده است، کمی بعد دوباره تلاش کنید
 fail.why_read_only:
   en: read-only
   zh-TW: 唯讀
@@ -1176,6 +1248,7 @@ fail.why_read_only:
   it: di sola lettura
   pl: tylko do odczytu
   uk: лише для читання
+  fa: فقط‌خواندنی
 fail.why_too_long:
   en: path too long
   zh-TW: 路徑太長
@@ -1192,6 +1265,7 @@ fail.why_too_long:
   it: percorso troppo lungo
   pl: ścieżka jest za długa
   uk: задовгий шлях
+  fa: مسیر بیش از حد طولانی است
 fail.why_name_too_long:
   en: name too long for the destination
   zh-TW: 名稱對目的地來說太長
@@ -1208,6 +1282,7 @@ fail.why_name_too_long:
   it: nome troppo lungo per la destinazione
   pl: nazwa za długa dla miejsca docelowego
   uk: задовга назва для місця призначення
+  fa: نام برای مقصد بیش از حد طولانی است
 fail.why_no_bin:
   en: can't go to the Recycle Bin
   zh-TW: 無法移到資源回收筒
@@ -1224,6 +1299,7 @@ fail.why_no_bin:
   it: non può essere spostato nel Cestino
   pl: nie może trafić do Kosza
   uk: не можна перемістити до кошика
+  fa: امکان انتقال به سطل بازیافت وجود ندارد
 fail.why_bad_name:
   en: names the Recycle Bin can't take
   zh-TW: 資源回收筒無法處理的名稱
@@ -1240,6 +1316,7 @@ fail.why_bad_name:
   it: nomi che il Cestino non accetta
   pl: nazwy, których Kosz nie przyjmie
   uk: імена, які кошик не приймає
+  fa: نام‌هایی که سطل بازیافت نمی‌پذیرد
 fail.why_disk_full:
   en: not enough space
   zh-TW: 空間不足
@@ -1256,6 +1333,7 @@ fail.why_disk_full:
   it: spazio insufficiente
   pl: za mało miejsca
   uk: недостатньо місця
+  fa: فضای کافی وجود ندارد
 fail.why_too_big_for_drive:
   en: FAT32 can't hold files over 4 GB
   zh-TW: FAT32 無法存放超過 4 GB 的檔案
@@ -1272,6 +1350,7 @@ fail.why_too_big_for_drive:
   it: FAT32 non può contenere file di oltre 4 GB
   pl: FAT32 nie pomieści plików większych niż 4 GB
   uk: FAT32 не може зберігати файли понад 4 ГБ
+  fa: FAT32 از فایل‌های بزرگ‌تر از 4 GB پشتیبانی نمی‌کند
 fail.why_name_taken:
   en: there is already an item with the same name there
   zh-TW: 那裡已經有同名的項目
@@ -1288,6 +1367,7 @@ fail.why_name_taken:
   it: lì è già presente un elemento con lo stesso nome
   pl: jest tam już element o tej samej nazwie
   uk: там уже є елемент з таким самим іменем
+  fa: موردی با همین نام از قبل در آنجا وجود دارد
 fail.why_properties_lost:
   en: "properties the destination can't keep"
   zh-TW: "有目的地無法保留的屬性"
@@ -1304,6 +1384,7 @@ fail.why_properties_lost:
   it: proprietà che la destinazione non può conservare
   pl: właściwości, których miejsce docelowe nie może zachować
   uk: властивості, які не можна зберегти в місці призначення
+  fa: ویژگی‌هایی که مقصد نمی‌تواند حفظ کند
 fail.why_offline:
   en: network location unreachable
   zh-TW: 無法連線到網路位置
@@ -1320,6 +1401,7 @@ fail.why_offline:
   it: posizione di rete non raggiungibile
   pl: lokalizacja sieciowa jest nieosiągalna
   uk: мережеве розташування недоступне
+  fa: مکان شبکه در دسترس نیست
 fail.why_gone:
   en: not found
   zh-TW: 找不到
@@ -1336,6 +1418,7 @@ fail.why_gone:
   it: non trovato
   pl: nie znaleziono
   uk: не знайдено
+  fa: یافت نشد
 fail.why_other:
   en: an unexpected error
   zh-TW: 發生未預期的錯誤
@@ -1352,6 +1435,7 @@ fail.why_other:
   it: un errore imprevisto
   pl: nieoczekiwany błąd
   uk: неочікувана помилка
+  fa: خطای غیرمنتظره
 fail.sentence_gap:
   en: ". "
   zh-TW: "。"
@@ -1368,6 +1452,7 @@ fail.sentence_gap:
   it: ". "
   pl: ". "
   uk: ". "
+  fa: ". "
 fail.hint_close:
   en: "Close it there, then try again."
   zh-TW: "請在該程式中關閉後再試一次。"
@@ -1384,6 +1469,7 @@ fail.hint_close:
   it: Chiudilo lì, poi riprova.
   pl: Zamknij go tam i spróbuj ponownie.
   uk: Закрийте його там і спробуйте ще раз.
+  fa: آن را در آن برنامه ببندید و دوباره تلاش کنید.
 fail.hint_permanent:
   en: "To delete it permanently, use “%{action}”."
   zh-TW: "要永久刪除，請用「%{action}」。"
@@ -1400,6 +1486,7 @@ fail.hint_permanent:
   it: Per eliminarlo permanentemente, usa “%{action}”.
   pl: Aby usunąć na stałe, użyj opcji „%{action}”.
   uk: Щоб видалити безповоротно, скористайтеся «%{action}».
+  fa: برای حذف دائمی، از «%{action}» استفاده کنید.
 confirm.gap:
   en: " "
   zh-TW: ""
@@ -1416,6 +1503,7 @@ confirm.gap:
   it: " "
   pl: " "
   uk: " "
+  fa: " "
 confirm.no_bin_one:
   en: "“%{name}” is on a drive without a Recycle Bin, so it will be permanently deleted. This can't be undone."
   zh-TW: "「%{name}」所在的磁碟沒有資源回收筒，會永久刪除，無法復原。"
@@ -1432,6 +1520,7 @@ confirm.no_bin_one:
   it: "“%{name}” si trova su un’unità senza Cestino, quindi verrà eliminato permanentemente. L’operazione non può essere annullata."
   pl: Element „%{name}” znajduje się na dysku bez Kosza, więc zostanie usunięty na stałe. Tej operacji nie można cofnąć.
   uk: "«%{name}» на диску без кошика, тому його буде видалено безповоротно. Скасувати це неможливо."
+  fa: "«%{name}» روی درایوی بدون سطل بازیافت قرار دارد و به‌طور دائم حذف خواهد شد. این عمل قابل واگرد نیست."
 confirm.no_bin_many:
   en: "%{count} items are on a drive without a Recycle Bin, so they will be permanently deleted. This can't be undone."
   zh-TW: "有 %{count} 個項目所在的磁碟沒有資源回收筒，會永久刪除，無法復原。"
@@ -1448,6 +1537,7 @@ confirm.no_bin_many:
   it: "%{count} elementi si trovano su un’unità senza Cestino, quindi verranno eliminati permanentemente. L’operazione non può essere annullata."
   pl: "Elementy znajdują się na dysku bez Kosza, więc zostaną usunięte na stałe (liczba: %{count}). Tej operacji nie można cofnąć."
   uk: "Елементи на диску без кошика буде видалено безповоротно: %{count}. Скасувати це неможливо."
+  fa: "%{count} مورد روی درایوی بدون سطل بازیافت قرار دارند و به‌طور دائم حذف خواهند شد. این عمل قابل واگرد نیست."
 confirm.too_big_one:
   en: "“%{name}” is too big for the Recycle Bin, so it can only be deleted permanently. This can't be undone."
   zh-TW: "「%{name}」太大，無法放進資源回收筒，只能永久刪除，無法復原。"
@@ -1464,6 +1554,7 @@ confirm.too_big_one:
   it: "“%{name}” è troppo grande per il Cestino, quindi può essere solo eliminato permanentemente. L’operazione non può essere annullata."
   pl: Element „%{name}” jest za duży dla Kosza, więc można go tylko usunąć na stałe. Tej operacji nie można cofnąć.
   uk: "«%{name}» завеликий для кошика, тому його можна лише видалити безповоротно. Скасувати це неможливо."
+  fa: "«%{name}» برای سطل بازیافت بیش از حد بزرگ است و فقط می‌تواند به‌طور دائم حذف شود. این عمل قابل واگرد نیست."
 confirm.too_big_many:
   en: "%{count} items are too big for the Recycle Bin, so they can only be deleted permanently. This can't be undone."
   zh-TW: "有 %{count} 個項目太大，無法放進資源回收筒，只能永久刪除，無法復原。"
@@ -1480,6 +1571,7 @@ confirm.too_big_many:
   it: "%{count} elementi sono troppo grandi per il Cestino, quindi possono essere solo eliminati permanentemente. L’operazione non può essere annullata."
   pl: "Elementy są za duże dla Kosza, więc można je tylko usunąć na stałe (liczba: %{count}). Tej operacji nie można cofnąć."
   uk: "Елементи, завеликі для кошика, можна лише видалити безповоротно: %{count}. Скасувати це неможливо."
+  fa: "%{count} مورد برای سطل بازیافت بیش از حد بزرگ هستند و فقط می‌توانند به‌طور دائم حذف شوند. این عمل قابل واگرد نیست."
 confirm.bin_some_title:
   en: "Some items don't fit in the Recycle Bin"
   zh-TW: "有些項目放不進資源回收筒"
@@ -1496,6 +1588,7 @@ confirm.bin_some_title:
   it: "Alcuni elementi non entrano nel Cestino"
   pl: "Niektóre elementy nie mieszczą się w Koszu"
   uk: "Деякі елементи не вміщаються в кошик"
+  fa: برخی موارد در سطل بازیافت جا نمی‌شوند
 confirm.bin_some_one:
   en: "1 of the %{total} items doesn't fit, so it can only be deleted permanently. This can't be undone."
   zh-TW: "%{total} 個項目中有 %{count} 個放不下，只能永久刪除，無法復原。"
@@ -1512,6 +1605,7 @@ confirm.bin_some_one:
   it: "1 elemento su %{total} non entra, quindi può essere solo eliminato permanentemente. L’operazione non può essere annullata."
   pl: "Nie mieści się 1 element z %{total}, więc można go tylko usunąć na stałe. Tej operacji nie można cofnąć."
   uk: "Не вміщається 1 елемент із %{total}, тому його можна лише видалити безповоротно. Скасувати це неможливо."
+  fa: "%{count} مورد از %{total} مورد در سطل بازیافت جا نمی‌شود و فقط می‌تواند به‌طور دائم حذف شود. این عمل قابل واگرد نیست."
 confirm.bin_some_other:
   en: "%{count} of the %{total} items don't fit, so they can only be deleted permanently. This can't be undone."
   zh-TW: "%{total} 個項目中有 %{count} 個放不下，只能永久刪除，無法復原。"
@@ -1528,6 +1622,7 @@ confirm.bin_some_other:
   it: "%{count} elementi su %{total} non entrano, quindi possono essere solo eliminati permanentemente. L’operazione non può essere annullata."
   pl: "Niektóre elementy się nie mieszczą (%{count} z %{total}), więc można je tylko usunąć na stałe. Tej operacji nie można cofnąć."
   uk: "Деякі елементи не вміщаються (%{count} із %{total}), тому їх можна лише видалити безповоротно. Скасувати це неможливо."
+  fa: "%{count} مورد از %{total} مورد در سطل بازیافت جا نمی‌شود و فقط می‌تواند به‌طور دائم حذف شود. این عمل قابل واگرد نیست."
 confirm.bin_none:
   en: "None of the %{count} items fit in the Recycle Bin, so they can only be deleted permanently. This can't be undone."
   zh-TW: "%{count} 個項目都放不進資源回收筒，只能永久刪除，無法復原。"
@@ -1544,6 +1639,7 @@ confirm.bin_none:
   it: "Nessuno dei %{count} elementi entra nel Cestino, quindi possono essere solo eliminati permanentemente. L’operazione non può essere annullata."
   pl: "Żaden z elementów nie mieści się w Koszu (liczba: %{count}), więc można je tylko usunąć na stałe. Tej operacji nie można cofnąć."
   uk: "Жоден з елементів (%{count}) не вміщається в кошик, тому їх можна лише видалити безповоротно. Скасувати це неможливо."
+  fa: هیچ‌یک از %{count} مورد در سطل بازیافت جا نمی‌شود و فقط می‌توانند به‌طور دائم حذف شوند. این عمل قابل واگرد نیست.
 confirm.bin_fitting:
   en: "Delete only what fits"
   zh-TW: "只刪放得下的"
@@ -1560,6 +1656,7 @@ confirm.bin_fitting:
   it: "Elimina solo ciò che entra"
   pl: "Usuń tylko to, co się mieści"
   uk: "Видалити лише те, що вміщається"
+  fa: حذف فقط مواردی که جا می‌شوند
 confirm.bin_all:
   en: "Delete all"
   zh-TW: "全部刪除"
@@ -1576,6 +1673,7 @@ confirm.bin_all:
   it: "Elimina tutto"
   pl: "Usuń wszystko"
   uk: "Видалити все"
+  fa: حذف همه
 confirm.lossy_title:
   en: "Some properties can't be kept"
   zh-TW: "部分屬性無法保留"
@@ -1592,6 +1690,7 @@ confirm.lossy_title:
   it: Alcune proprietà non possono essere conservate
   pl: Niektórych właściwości nie można zachować
   uk: Деякі властивості не можна зберегти
+  fa: برخی ویژگی‌ها قابل حفظ نیستند
 confirm.lossy_one:
   en: "“%{name}” has properties that can't be copied to the destination."
   zh-TW: "「%{name}」有些屬性無法複製到目的地。"
@@ -1608,6 +1707,7 @@ confirm.lossy_one:
   it: "“%{name}” ha proprietà che non possono essere copiate nella destinazione."
   pl: Element „%{name}” ma właściwości, których nie można skopiować do miejsca docelowego.
   uk: "«%{name}» має властивості, які не можна скопіювати до місця призначення."
+  fa: "«%{name}» ویژگی‌هایی دارد که نمی‌توانند به مقصد کپی شوند."
 confirm.lossy_many:
   en: "%{count} items have properties that can't be copied to the destination (%{names})."
   zh-TW: "有 %{count} 個項目有些屬性無法複製到目的地（%{names}）。"
@@ -1624,6 +1724,7 @@ confirm.lossy_many:
   it: "%{count} elementi hanno proprietà che non possono essere copiate nella destinazione (%{names})."
   pl: "Elementy mają właściwości, których nie można skopiować do miejsca docelowego (liczba: %{count}; %{names})."
   uk: "Елементи, властивості яких не можна скопіювати до місця призначення: %{count} (%{names})."
+  fa: "%{count} مورد ویژگی‌هایی دارند که نمی‌توانند به مقصد کپی شوند (%{names})."
 confirm.lossy_copy:
   en: "Copy without them"
   zh-TW: "不含這些屬性複製"
@@ -1640,6 +1741,7 @@ confirm.lossy_copy:
   it: Copia senza le proprietà
   pl: Kopiuj bez nich
   uk: Копіювати без них
+  fa: کپی بدون آن‌ها
 confirm.lossy_move:
   en: "Move without them"
   zh-TW: "不含這些屬性移動"
@@ -1656,6 +1758,7 @@ confirm.lossy_move:
   it: Sposta senza le proprietà
   pl: Przenieś bez nich
   uk: Перемістити без них
+  fa: انتقال بدون آن‌ها
 confirm.no_bin_others_one:
   en: "The other item goes to the Recycle Bin."
   zh-TW: "另外 %{count} 個項目會移到資源回收筒。"
@@ -1672,6 +1775,7 @@ confirm.no_bin_others_one:
   it: L’altro elemento viene spostato nel Cestino.
   pl: Drugi element trafi do Kosza.
   uk: Інший елемент буде переміщено до кошика.
+  fa: "%{count} مورد دیگر به سطل بازیافت می‌رود."
 confirm.no_bin_others_other:
   en: "The other %{count} items go to the Recycle Bin."
   zh-TW: "另外 %{count} 個項目會移到資源回收筒。"
@@ -1688,6 +1792,7 @@ confirm.no_bin_others_other:
   it: Gli altri %{count} elementi vengono spostati nel Cestino.
   pl: "Pozostałe elementy trafią do Kosza (liczba: %{count})."
   uk: "Інші елементи буде переміщено до кошика: %{count}."
+  fa: "%{count} مورد دیگر به سطل بازیافت می‌رود."
 ops.lossy_skipped_one:
   en: "Skipped “%{name}”: the destination can't keep its properties"
   zh-TW: "已略過「%{name}」：目的地無法保留它的屬性"
@@ -1704,6 +1809,7 @@ ops.lossy_skipped_one:
   it: "“%{name}” saltato: la destinazione non può conservarne le proprietà"
   pl: "Pominięto „%{name}”: miejsce docelowe nie może zachować jego właściwości"
   uk: "Пропущено «%{name}»: місце призначення не може зберегти його властивості"
+  fa: "«%{name}» رد شد: مقصد نمی‌تواند ویژگی‌های آن را حفظ کند"
 ops.lossy_skipped_many:
   en: "Skipped %{count} items: the destination can't keep their properties (%{names})"
   zh-TW: "已略過 %{count} 個項目：目的地無法保留它們的屬性（%{names}）"
@@ -1720,6 +1826,7 @@ ops.lossy_skipped_many:
   it: "%{count} elementi saltati: la destinazione non può conservarne le proprietà (%{names})"
   pl: "Pominięte elementy: %{count}. Miejsce docelowe nie może zachować ich właściwości (%{names})"
   uk: "Пропущено елементів: %{count}: місце призначення не може зберегти їхні властивості (%{names})"
+  fa: "%{count} مورد رد شد: مقصد نمی‌تواند ویژگی‌های آن‌ها را حفظ کند (%{names})"
 ops.virtual_none:
   en: "The program the files came from didn't hand them over"
   zh-TW: "拖曳來源的程式沒有交出檔案"
@@ -1736,6 +1843,7 @@ ops.virtual_none:
   it: Il programma di origine dei file non li ha consegnati
   pl: Program, z którego pochodzą pliki, ich nie przekazał
   uk: Програма, з якої надійшли файли, не передала їх
+  fa: برنامه مبدأ فایل‌ها را تحویل نداد
 ops.drop_refused:
   en: "This folder doesn't take what was dropped"
   zh-TW: "這個資料夾不接受拖進來的內容"
@@ -1752,6 +1860,7 @@ ops.drop_refused:
   it: Questa cartella non accetta ciò che è stato rilasciato
   pl: Ten folder nie przyjmuje upuszczonych elementów
   uk: Ця папка не приймає те, що перетягнуто
+  fa: این پوشه موارد رهاشده را نمی‌پذیرد
 ops.virtual_failed:
   en: "Couldn't get “%{name}” from the program it came from: %{error}"
   zh-TW: "無法從來源程式取得「%{name}」：%{error}"
@@ -1768,6 +1877,7 @@ ops.virtual_failed:
   it: "Impossibile ottenere “%{name}” dal programma di origine: %{error}"
   pl: "Nie można pobrać „%{name}” z programu, z którego pochodzi: %{error}"
   uk: "Не вдалося отримати «%{name}» від програми-джерела: %{error}"
+  fa: "دریافت «%{name}» از برنامه مبدأ انجام نشد: %{error}"
 ops.crashed:
   en: "Something went wrong inside Arke; nothing more was done"
   zh-TW: "Arke 內部發生錯誤，已停止這項作業"
@@ -1784,6 +1894,7 @@ ops.crashed:
   it: "Si è verificato un problema in Arke: non è stato fatto altro"
   pl: Wystąpił błąd wewnątrz Arke; nic więcej nie zrobiono
   uk: Усередині Arke щось пішло не так; подальших дій не виконано
+  fa: مشکلی درون Arke پیش آمد و ادامه عملیات متوقف شد
 error.command_failed:
   en: "Couldn't run “%{name}”: %{error}"
   zh-TW: 無法執行「%{name}」：%{error}
@@ -1800,6 +1911,7 @@ error.command_failed:
   it: "Impossibile eseguire “%{name}”: %{error}"
   pl: "Nie można uruchomić „%{name}”: %{error}"
   uk: "Не вдалося виконати «%{name}»: %{error}"
+  fa: "اجرای «%{name}» انجام نشد: %{error}"
 notice.address_copied:
   en: Copied the address
   zh-TW: 已複製位址
@@ -1816,6 +1928,7 @@ notice.address_copied:
   it: Indirizzo copiato
   pl: Skopiowano adres
   uk: Адресу скопійовано
+  fa: نشانی کپی شد
 notice.paths_copied_one:
   en: "Copied 1 path"
   zh-TW: "已複製 %{count} 個路徑"
@@ -1832,6 +1945,7 @@ notice.paths_copied_one:
   it: 1 percorso copiato
   pl: Skopiowano 1 ścieżkę
   uk: Скопійовано 1 шлях
+  fa: "%{count} مسیر کپی شد"
 notice.paths_copied_other:
   en: "Copied %{count} paths"
   zh-TW: "已複製 %{count} 個路徑"
@@ -1848,6 +1962,7 @@ notice.paths_copied_other:
   it: "%{count} percorsi copiati"
   pl: "Skopiowane ścieżki: %{count}"
   uk: "Скопійовано шляхів: %{count}"
+  fa: "%{count} مسیر کپی شد"
 notice.recycled_one:
   en: "Moved to Recycle Bin"
   zh-TW: "已移到資源回收筒"
@@ -1864,6 +1979,7 @@ notice.recycled_one:
   it: Spostato nel Cestino
   pl: Przeniesiono do Kosza
   uk: Переміщено до кошика
+  fa: "%{count} مورد به سطل بازیافت منتقل شد"
 notice.recycled_other:
   en: "Moved %{count} items to Recycle Bin"
   zh-TW: "已將 %{count} 個項目移到資源回收筒"
@@ -1880,6 +1996,7 @@ notice.recycled_other:
   it: "%{count} elementi spostati nel Cestino"
   pl: "Elementy przeniesione do Kosza: %{count}"
   uk: "Переміщено до кошика елементів: %{count}"
+  fa: "%{count} مورد به سطل بازیافت منتقل شد"
 error.open_failed:
   en: "Couldn't open %{name}: %{error}"
   zh-TW: 無法開啟 %{name}：%{error}
@@ -1896,6 +2013,7 @@ error.open_failed:
   it: "Impossibile aprire %{name}: %{error}"
   pl: "Nie można otworzyć: %{name}: %{error}"
   uk: "Не вдалося відкрити %{name}: %{error}"
+  fa: "باز کردن %{name} انجام نشد: %{error}"
 error.links_not_copied:
   en: "Links to folders aren't copied, so the original was kept"
   zh-TW: 資料夾連結不會一起複製，所以保留了原本的項目
@@ -1912,6 +2030,7 @@ error.links_not_copied:
   it: I collegamenti alle cartelle non vengono copiati, quindi l’originale è stato mantenuto
   pl: Łącza do folderów nie są kopiowane, więc zachowano oryginał
   uk: Посилання на папки не копіюються, тому оригінал залишено
+  fa: پیوندهای پوشه‌ها کپی نمی‌شوند، بنابراین فایل اصلی حفظ شد
 error.share_list:
   en: "A server's shares can't be changed here"
   zh-TW: 無法在這裡變更伺服器的共用資料夾
@@ -1928,6 +2047,7 @@ error.share_list:
   it: Le condivisioni di un server non possono essere modificate qui
   pl: Udziałów serwera nie można tutaj zmieniać
   uk: Тут не можна змінювати спільні папки сервера
+  fa: اشتراک‌های سرور را نمی‌توان در اینجا تغییر داد
 error.open_blocked:
   en: "%{error} (antivirus or company policy may be blocking it)"
   zh-TW: "%{error}（可能被防毒軟體或公司政策擋住）"
@@ -1944,6 +2064,7 @@ error.open_blocked:
   it: "%{error} (potrebbe essere bloccato da un antivirus o da criteri aziendali)"
   pl: "%{error} (może to blokować program antywirusowy lub zasady firmy)"
   uk: "%{error} (можливо, блокує антивірус або політика компанії)"
+  fa: "%{error} (ممکن است آنتی‌ویروس یا خط‌مشی سازمانی آن را مسدود کرده باشد)"
 # A file whose type Windows opens with Arke itself (#913): opening it would only start Arke again.
 error.opens_with_arke:
   en: "Windows opens this type of file with Arke. Choose another app under Open with"
@@ -1961,6 +2082,7 @@ error.opens_with_arke:
   it: Windows apre questo tipo di file con Arke. Scegli un’altra app in Apri con
   pl: System Windows otwiera ten typ plików za pomocą Arke. Wybierz inną aplikację w obszarze Otwórz za pomocą
   uk: Windows відкриває цей тип файлів в Arke. Виберіть інший застосунок у пункті «Відкрити за допомогою»
+  fa: Windows این نوع فایل را با Arke باز می‌کند. برنامه دیگری را از بخش «باز کردن با» انتخاب کنید
 error.no_app:
   en: "No app is set to open this type of file"
   zh-TW: "沒有設定開啟這類檔案的應用程式"
@@ -1977,6 +2099,7 @@ error.no_app:
   it: Nessuna app è impostata per aprire questo tipo di file
   pl: Żadna aplikacja nie jest ustawiona do otwierania tego typu plików
   uk: Для відкриття цього типу файлів не вибрано застосунок
+  fa: هیچ برنامه‌ای برای باز کردن این نوع فایل تنظیم نشده است
 error.no_terminal:
   en: "No terminal app was found"
   zh-TW: "找不到終端機應用程式"
@@ -1993,6 +2116,7 @@ error.no_terminal:
   it: Nessuna app terminale trovata
   pl: Nie znaleziono aplikacji terminala
   uk: Не знайдено застосунок-термінал
+  fa: هیچ برنامه ترمینالی یافت نشد
 error.reveal_failed:
   en: "Couldn't open File Explorer: %{error}"
   zh-TW: 無法開啟檔案總管：%{error}
@@ -2009,6 +2133,7 @@ error.reveal_failed:
   it: "Impossibile aprire Esplora file: %{error}"
   pl: "Nie można otworzyć Eksploratora plików: %{error}"
   uk: "Не вдалося відкрити Провідник: %{error}"
+  fa: "باز کردن File Explorer انجام نشد: %{error}"
 error.system_menu_failed:
   en: "Couldn't show the system menu: %{error}"
   zh-TW: 無法顯示系統選單：%{error}
@@ -2025,6 +2150,7 @@ error.system_menu_failed:
   it: "Impossibile mostrare il menu di sistema: %{error}"
   pl: "Nie można pokazać menu systemowego: %{error}"
   uk: "Не вдалося показати системне меню: %{error}"
+  fa: "نمایش منوی سیستم انجام نشد: %{error}"
 error.path:
   en: "%{path}: %{error}"
   zh-TW: "%{path}：%{error}"
@@ -2041,6 +2167,7 @@ error.path:
   it: "%{path}: %{error}"
   pl: "%{path}: %{error}"
   uk: "%{path}: %{error}"
+  fa: "%{path}: %{error}"
 extract.failed:
   en: "Couldn't extract %{name}: %{error}"
   zh-TW: "無法解壓縮 %{name}：%{error}"
@@ -2057,6 +2184,7 @@ extract.failed:
   it: "Impossibile estrarre %{name}: %{error}"
   pl: "Nie można wypakować: %{name}: %{error}"
   uk: "Не вдалося видобути %{name}: %{error}"
+  fa: "استخراج %{name} انجام نشد: %{error}"
 extract.windows10_format:
   en: "Windows 10 doesn't support %{format} files"
   zh-TW: "Windows 10 不支援 %{format} 格式"
@@ -2073,6 +2201,7 @@ extract.windows10_format:
   it: Windows 10 non supporta i file %{format}
   pl: System Windows 10 nie obsługuje plików w formacie %{format}
   uk: Windows 10 не підтримує файли формату %{format}
+  fa: Windows 10 از فایل‌های %{format} پشتیبانی نمی‌کند
 extract.cancelled_one:
   en: "Extraction cancelled (1 file extracted)"
   zh-TW: "已取消解壓縮（已解出 %{count} 個檔案）"
@@ -2089,6 +2218,7 @@ extract.cancelled_one:
   it: Estrazione annullata (1 file estratto)
   pl: Anulowano wypakowywanie (wypakowano 1 plik)
   uk: Видобування скасовано (видобуто 1 файл)
+  fa: استخراج لغو شد (%{count} فایل استخراج شد)
 extract.cancelled_other:
   en: "Extraction cancelled (%{count} files extracted)"
   zh-TW: "已取消解壓縮（已解出 %{count} 個檔案）"
@@ -2105,6 +2235,7 @@ extract.cancelled_other:
   it: Estrazione annullata (%{count} file estratti)
   pl: "Anulowano wypakowywanie (wypakowane pliki: %{count})"
   uk: "Видобування скасовано (видобуто файлів: %{count})"
+  fa: استخراج لغو شد (%{count} فایل استخراج شد)
 extract.done_one:
   en: "Extracted 1 file"
   zh-TW: "已解壓縮 %{count} 個檔案"
@@ -2121,6 +2252,7 @@ extract.done_one:
   it: Estratto 1 file
   pl: Wypakowano 1 plik
   uk: Видобуто 1 файл
+  fa: "%{count} فایل استخراج شد"
 extract.done_other:
   en: "Extracted %{count} files"
   zh-TW: "已解壓縮 %{count} 個檔案"
@@ -2137,6 +2269,7 @@ extract.done_other:
   it: Estratti %{count} file
   pl: "Wypakowane pliki: %{count}"
   uk: "Видобуто файлів: %{count}"
+  fa: "%{count} فایل استخراج شد"
 extract.skipped_existing_one:
   en: ", skipped 1 existing file"
   zh-TW: "，略過 %{count} 個已存在的檔案"
@@ -2153,6 +2286,7 @@ extract.skipped_existing_one:
   it: ", saltato 1 file già esistente"
   pl: ", pominięto 1 istniejący plik"
   uk: ", пропущено 1 наявний файл"
+  fa: "، %{count} فایل موجود رد شد"
 extract.skipped_existing_other:
   en: ", skipped %{count} existing files"
   zh-TW: "，略過 %{count} 個已存在的檔案"
@@ -2169,6 +2303,7 @@ extract.skipped_existing_other:
   it: ", saltati %{count} file già esistenti"
   pl: ", pominięte istniejące pliki: %{count}"
   uk: ", пропущено наявних файлів: %{count}"
+  fa: "، %{count} فایل موجود رد شد"
 extract.skipped_unsafe_one:
   en: ", skipped 1 unsafe or unsupported item"
   zh-TW: "，略過 %{count} 個不安全或不支援的項目"
@@ -2185,6 +2320,7 @@ extract.skipped_unsafe_one:
   it: ", saltato 1 elemento non sicuro o non supportato"
   pl: ", pominięto 1 niebezpieczny lub nieobsługiwany element"
   uk: ", пропущено 1 небезпечний або непідтримуваний елемент"
+  fa: "، %{count} مورد ناامن یا پشتیبانی‌نشده رد شد"
 extract.skipped_unsafe_other:
   en: ", skipped %{count} unsafe or unsupported items"
   zh-TW: "，略過 %{count} 個不安全或不支援的項目"
@@ -2201,6 +2337,7 @@ extract.skipped_unsafe_other:
   it: ", saltati %{count} elementi non sicuri o non supportati"
   pl: ", pominięte niebezpieczne lub nieobsługiwane elementy: %{count}"
   uk: ", пропущено небезпечних або непідтримуваних елементів: %{count}"
+  fa: "، %{count} مورد ناامن یا پشتیبانی‌نشده رد شد"
 # ─── Clipboard and file operations
 clip.failed:
   en: "Couldn't put the files on the clipboard: %{error}"
@@ -2218,6 +2355,7 @@ clip.failed:
   it: "Impossibile mettere i file negli Appunti: %{error}"
   pl: "Nie można umieścić plików w schowku: %{error}"
   uk: "Не вдалося помістити файли в буфер обміну: %{error}"
+  fa: "قرار دادن فایل‌ها در کلیپ‌بورد انجام نشد: %{error}"
 clip.empty:
   en: There are no files on the clipboard
   zh-TW: 剪貼簿裡沒有檔案
@@ -2234,6 +2372,7 @@ clip.empty:
   it: Non ci sono file negli Appunti
   pl: W schowku nie ma plików
   uk: У буфері обміну немає файлів
+  fa: هیچ فایلی در کلیپ‌بورد نیست
 clip.remote_too_large:
   en: More than 512 MB can't be downloaded for the clipboard. Drag the items into a folder in Arke instead
   zh-TW: 超過 512 MB 無法下載到剪貼簿，請改成把項目拖曳到 Arke 裡的資料夾
@@ -2250,6 +2389,7 @@ clip.remote_too_large:
   it: Non è possibile scaricare più di 512 MB negli Appunti. Trascina invece gli elementi in una cartella di Arke
   pl: Do schowka nie można pobrać więcej niż 512 MB. Zamiast tego przeciągnij elementy do folderu w Arke
   uk: Понад 512 МБ не можна завантажити в буфер обміну. Натомість перетягніть елементи до папки в Arke
+  fa: بیش از 512 MB را نمی‌توان برای کلیپ‌بورد بارگیری کرد. به‌جای آن، موارد را به پوشه‌ای در Arke بکشید
 clip.busy:
   en: The clipboard is being used by another program
   zh-TW: 剪貼簿正被其他程式使用
@@ -2266,6 +2406,7 @@ clip.busy:
   it: Gli Appunti sono in uso da un altro programma
   pl: Schowek jest używany przez inny program
   uk: Буфер обміну використовується іншою програмою
+  fa: کلیپ‌بورد در برنامه دیگری در حال استفاده است
 clip.lock_failed:
   en: "The clipboard isn't available right now; try again"
   zh-TW: "剪貼簿暫時無法使用，請再試一次"
@@ -2282,6 +2423,7 @@ clip.lock_failed:
   it: "Gli Appunti non sono disponibili al momento: riprova"
   pl: Schowek jest teraz niedostępny; spróbuj ponownie
   uk: Буфер обміну зараз недоступний; спробуйте ще раз
+  fa: کلیپ‌بورد در حال حاضر در دسترس نیست؛ دوباره تلاش کنید
 ops.same_folder:
   en: Both panes show the same folder
   zh-TW: "兩個窗格是同一個資料夾"
@@ -2298,6 +2440,7 @@ ops.same_folder:
   it: Entrambi i riquadri mostrano la stessa cartella
   pl: Oba okienka pokazują ten sam folder
   uk: Обидві панелі показують одну й ту саму папку
+  fa: هر دو قاب پوشه یکسانی را نشان می‌دهند
 ops.new_folder_name:
   en: New folder
   zh-TW: 新增資料夾
@@ -2314,6 +2457,7 @@ ops.new_folder_name:
   it: Nuova cartella
   pl: Nowy folder
   uk: Нова папка
+  fa: پوشه جدید
 ops.new_text_file_name:
   en: New Text Document
   zh-TW: 新增文字文件
@@ -2330,6 +2474,7 @@ ops.new_text_file_name:
   it: Nuovo documento di testo
   pl: Nowy dokument tekstowy
   uk: Новий текстовий документ
+  fa: سند متنی جدید
 ops.pasted_name:
   en: Pasted
   zh-TW: 貼上
@@ -2346,6 +2491,7 @@ ops.pasted_name:
   it: Incollato
   pl: Wklejone
   uk: Вставлено
+  fa: چسبانده‌شده
 ops.new_shortcut_name:
   en: New Shortcut
   zh-TW: 新增捷徑
@@ -2362,6 +2508,7 @@ ops.new_shortcut_name:
   it: Nuovo collegamento
   pl: Nowy skrót
   uk: Новий ярлик
+  fa: میانبر جدید
 ops.new_file_of_type:
   en: New %{kind}
   zh-TW: 新增 %{kind}
@@ -2378,6 +2525,7 @@ ops.new_file_of_type:
   it: Nuovo %{kind}
   pl: "Nowy: %{kind}"
   uk: Новий елемент (%{kind})
+  fa: "%{kind} جدید"
 ops.failed:
   en: "%{op} failed: %{error}"
   zh-TW: "%{op}失敗：%{error}"
@@ -2394,6 +2542,7 @@ ops.failed:
   it: "Operazione non riuscita (%{op}): %{error}"
   pl: "Operacja „%{op}” nie powiodła się: %{error}"
   uk: "Помилка операції «%{op}»: %{error}"
+  fa: "%{op} ناموفق بود: %{error}"
 ops.cancelled:
   en: "%{op} cancelled"
   zh-TW: 已取消%{op}
@@ -2410,6 +2559,7 @@ ops.cancelled:
   it: "Operazione annullata: %{op}"
   pl: Operacja „%{op}” została anulowana
   uk: Операцію «%{op}» скасовано
+  fa: "%{op} لغو شد"
 undo.nothing:
   en: "Nothing to undo"
   zh-TW: "沒有可以復原的操作"
@@ -2426,6 +2576,7 @@ undo.nothing:
   it: Niente da annullare
   pl: Nie ma czego cofnąć
   uk: Немає що скасовувати
+  fa: موردی برای واگرد وجود ندارد
 undo.missing:
   en: "Can't undo: %{name} is no longer there"
   zh-TW: "找不到「%{name}」了，無法復原"
@@ -2442,6 +2593,7 @@ undo.missing:
   it: "Impossibile annullare: %{name} non c’è più"
   pl: "Nie można cofnąć: „%{name}” już tam nie ma"
   uk: "Не вдалося скасувати: %{name} більше немає"
+  fa: "واگرد ممکن نیست: %{name} دیگر در آنجا نیست"
 error.unsupported:
   en: "This isn't available on this system"
   zh-TW: "這個系統不支援這項功能"
@@ -2458,6 +2610,7 @@ error.unsupported:
   it: Non è disponibile su questo sistema
   pl: To nie jest dostępne w tym systemie
   uk: Це недоступно в цій системі
+  fa: این قابلیت در این سیستم در دسترس نیست
 # Ctrl+Z after something that can't be undone (an extraction among other files, an item restored
 # over another): nothing older is undone in its place.
 undo.blocked:
@@ -2476,6 +2629,7 @@ undo.blocked:
   it: L’ultima operazione non può essere annullata, quindi non è stato annullato nulla
   pl: Ostatniej operacji nie można cofnąć, więc niczego nie cofnięto
   uk: Останню операцію не можна скасувати, тому нічого не скасовано
+  fa: آخرین عملیات قابل واگرد نیست، بنابراین چیزی واگرد نشد
 undo.extract_changed:
   en: "%{name} has changed since it was extracted, so it was left alone"
   zh-TW: "「%{name}」在解壓縮之後有變動，所以保持原樣"
@@ -2492,6 +2646,7 @@ undo.extract_changed:
   it: "%{name} è cambiato dopo l’estrazione, quindi è stato lasciato com’è"
   pl: Element „%{name}” zmienił się po wypakowaniu, więc pozostawiono go bez zmian
   uk: "%{name} змінився після видобування, тому його не чіпали"
+  fa: "%{name} پس از استخراج تغییر کرده است، بنابراین دست‌نخورده باقی ماند"
 op.undo:
   en: Undo
   zh-TW: 復原
@@ -2508,6 +2663,7 @@ op.undo:
   it: Annulla
   pl: Cofnij
   uk: Скасувати
+  fa: واگرد
 toast.compressing:
   en: "Compressing %{name}"
   zh-TW: "正在壓縮 %{name}"
@@ -2524,6 +2680,7 @@ toast.compressing:
   it: Compressione di %{name}
   pl: "Kompresowanie: %{name}"
   uk: Стиснення %{name}
+  fa: در حال فشرده‌سازی %{name}
 compress.done_one:
   en: "Compressed 1 file into “%{name}”"
   zh-TW: "已把 %{count} 個檔案壓縮成「%{name}」"
@@ -2540,6 +2697,7 @@ compress.done_one:
   it: 1 file compresso in “%{name}”
   pl: Skompresowano 1 plik do „%{name}”
   uk: Стиснуто 1 файл до «%{name}»
+  fa: "%{count} فایل در «%{name}» فشرده‌سازی شد"
 compress.done_other:
   en: "Compressed %{count} files into “%{name}”"
   zh-TW: "已把 %{count} 個檔案壓縮成「%{name}」"
@@ -2556,6 +2714,7 @@ compress.done_other:
   it: "%{count} file compressi in “%{name}”"
   pl: "Skompresowane pliki: %{count} — do „%{name}”"
   uk: "До «%{name}» стиснуто файлів: %{count}"
+  fa: "%{count} فایل در «%{name}» فشرده‌سازی شد"
 compress.cancelled:
   en: "Compression cancelled; the partial file was removed"
   zh-TW: "已取消壓縮，未完成的檔案已刪除"
@@ -2572,6 +2731,7 @@ compress.cancelled:
   it: "Compressione annullata: il file parziale è stato rimosso"
   pl: Anulowano kompresję; niedokończony plik został usunięty
   uk: Стиснення скасовано; незавершений файл видалено
+  fa: فشرده‌سازی لغو شد؛ فایل ناقص حذف شد
 compress.skipped:
   en: " (skipped %{count}: links or unreadable)"
   zh-TW: "（略過 %{count} 項：連結或讀不到）"
@@ -2588,6 +2748,7 @@ compress.skipped:
   it: " (saltati %{count}: collegamenti o non leggibili)"
   pl: " (pominięto: %{count} — łącza lub nieczytelne)"
   uk: " (пропущено: %{count} — посилання або нечитабельні)"
+  fa: " (%{count} مورد رد شد: پیوند یا غیرقابل خواندن)"
 compress.failed:
   en: "Couldn't compress %{name}: %{error}"
   zh-TW: "無法壓縮 %{name}：%{error}"
@@ -2604,6 +2765,7 @@ compress.failed:
   it: "Impossibile comprimere %{name}: %{error}"
   pl: "Nie można skompresować: %{name}: %{error}"
   uk: "Не вдалося стиснути %{name}: %{error}"
+  fa: "فشرده‌سازی %{name} انجام نشد: %{error}"
 op.extract:
   en: "Extract"
   zh-TW: "解壓縮"
@@ -2620,6 +2782,7 @@ op.extract:
   it: Estrai
   pl: Wypakuj
   uk: Видобути
+  fa: استخراج
 op.compress:
   en: "Compress"
   zh-TW: "壓縮"
@@ -2636,6 +2799,7 @@ op.compress:
   it: Comprimi
   pl: Skompresuj
   uk: Стиснути
+  fa: فشرده‌سازی
 op.copy:
   en: Copy
   zh-TW: 複製
@@ -2652,6 +2816,7 @@ op.copy:
   it: Copia
   pl: Kopiuj
   uk: Копіювати
+  fa: کپی
 op.move:
   en: Move
   zh-TW: 移動
@@ -2668,6 +2833,7 @@ op.move:
   it: Sposta
   pl: Przenieś
   uk: Перемістити
+  fa: انتقال
 op.recycle:
   en: "Move to Recycle Bin"
   zh-TW: "移到資源回收筒"
@@ -2684,6 +2850,7 @@ op.recycle:
   it: Sposta nel Cestino
   pl: Przenieś do Kosza
   uk: Перемістити до кошика
+  fa: انتقال به سطل بازیافت
 op.delete_permanently:
   en: Permanent delete
   zh-TW: 永久刪除
@@ -2700,6 +2867,7 @@ op.delete_permanently:
   it: Eliminazione permanente
   pl: Usuń na stałe
   uk: Безповоротне видалення
+  fa: حذف دائمی
 op.rename:
   en: Rename
   zh-TW: 重新命名
@@ -2716,6 +2884,7 @@ op.rename:
   it: Rinomina
   pl: Zmień nazwę
   uk: Перейменувати
+  fa: تغییر نام
 op.new_folder:
   en: New folder
   zh-TW: 新增資料夾
@@ -2732,6 +2901,7 @@ op.new_folder:
   it: Nuova cartella
   pl: Nowy folder
   uk: Нова папка
+  fa: پوشه جدید
 op.new_file:
   en: New file
   zh-TW: 新增檔案
@@ -2748,6 +2918,7 @@ op.new_file:
   it: Nuovo file
   pl: Nowy plik
   uk: Новий файл
+  fa: فایل جدید
 op.paste:
   en: Paste
   zh-TW: 貼上
@@ -2764,6 +2935,7 @@ op.paste:
   it: Incolla
   pl: Wklej
   uk: Вставити
+  fa: چسباندن
 eject.done:
   en: "%{name} can be safely removed"
   zh-TW: 可以安全地移除 %{name} 了
@@ -2780,6 +2952,7 @@ eject.done:
   it: "%{name} può essere rimosso in sicurezza"
   pl: Urządzenie %{name} można bezpiecznie usunąć
   uk: Пристрій %{name} можна безпечно вилучити
+  fa: می‌توانید %{name} را با ایمنی جدا کنید
 eject.disc_done:
   en: "%{name} ejected"
   zh-TW: 已退出 %{name}
@@ -2796,6 +2969,7 @@ eject.disc_done:
   it: "%{name} espulso"
   pl: Wysunięto %{name}
   uk: "%{name} вилучено"
+  fa: "%{name} خارج شد"
 eject.failed:
   en: "Couldn't eject %{name}: %{error}"
   zh-TW: 無法退出 %{name}：%{error}
@@ -2812,6 +2986,7 @@ eject.failed:
   it: "Impossibile espellere %{name}: %{error}"
   pl: "Nie można wysunąć: %{name}: %{error}"
   uk: "Не вдалося вилучити %{name}: %{error}"
+  fa: "خارج کردن %{name} انجام نشد: %{error}"
 eject.busy:
   en: it's in use; close the programs using it and try again
   zh-TW: "裝置正在使用中，請關閉使用它的程式後再試一次"
@@ -2828,6 +3003,7 @@ eject.busy:
   it: "è in uso: chiudi i programmi che lo usano e riprova"
   pl: jest w użyciu; zamknij programy, które z niego korzystają, i spróbuj ponownie
   uk: він використовується; закрийте програми, що його використовують, і повторіть спробу
+  fa: در حال استفاده است؛ برنامه‌هایی را که از آن استفاده می‌کنند ببندید و دوباره تلاش کنید
 eject.busy_by:
   en: "%{name} is using it"
   zh-TW: 「%{name}」正在使用它
@@ -2844,6 +3020,7 @@ eject.busy_by:
   it: "%{name} lo sta usando"
   pl: "Używa go: %{name}"
   uk: його використовує %{name}
+  fa: "%{name} در حال استفاده از آن است"
 eject.with_windows:
   en: "Eject with Windows…"
   zh-TW: 改用 Windows 退出…
@@ -2860,6 +3037,7 @@ eject.with_windows:
   it: Espelli con Windows…
   pl: Wysuń za pomocą systemu Windows…
   uk: Вилучити засобами Windows…
+  fa: خارج کردن با Windows…
 eject.not_found:
   en: couldn't find the device for this drive
   zh-TW: "找不到這個磁碟機對應的裝置"
@@ -2876,6 +3054,7 @@ eject.not_found:
   it: impossibile trovare il dispositivo di questa unità
   pl: nie znaleziono urządzenia dla tego dysku
   uk: не вдалося знайти пристрій для цього диска
+  fa: دستگاه مربوط به این درایو یافت نشد
 eject.not_drive:
   en: only drives can be ejected
   zh-TW: 只能退出磁碟
@@ -2892,6 +3071,7 @@ eject.not_drive:
   it: si possono espellere solo le unità
   pl: wysunąć można tylko dyski
   uk: вилучити можна лише диски
+  fa: فقط درایوها قابل خارج کردن هستند
 toast.retry:
   en: Retry
   zh-TW: 重試
@@ -2908,6 +3088,7 @@ toast.retry:
   it: Riprova
   pl: Spróbuj ponownie
   uk: Повторити
+  fa: تلاش مجدد
 toast.failures_show:
   en: "Show all %{count}"
   zh-TW: "顯示全部 %{count} 項"
@@ -2924,6 +3105,7 @@ toast.failures_show:
   it: Mostra tutti (%{count})
   pl: "Pokaż wszystkie: %{count}"
   uk: "Показати все: %{count}"
+  fa: نمایش همه %{count} مورد
 toast.failures_hide:
   en: Hide list
   zh-TW: 收合清單
@@ -2940,6 +3122,7 @@ toast.failures_hide:
   it: Nascondi elenco
   pl: Zwiń listę
   uk: Згорнути список
+  fa: پنهان کردن فهرست
 toast.open_default:
   en: Open with default app
   zh-TW: 用預設應用程式開啟
@@ -2956,6 +3139,7 @@ toast.open_default:
   it: Apri con l’app predefinita
   pl: Otwórz w aplikacji domyślnej
   uk: Відкрити в програмі за замовчуванням
+  fa: باز کردن با برنامه پیش‌فرض
 toast.login:
   en: Sign in…
   zh-TW: 登入…
@@ -2972,6 +3156,7 @@ toast.login:
   it: Accedi…
   pl: Zaloguj się…
   uk: Увійти…
+  fa: ورود به حساب…
 toast.unlock:
   en: Unlock…
   zh-TW: 解除鎖定…
@@ -2988,6 +3173,7 @@ toast.unlock:
   it: Sblocca…
   pl: Odblokuj…
   uk: Розблокувати…
+  fa: بازگشایی قفل…
 error.drive_locked:
   en: "This drive is locked by BitLocker. Unlock it to see what is on it."
   zh-TW: 這個磁碟機已被 BitLocker 鎖定。解除鎖定後才能看到裡面的內容。
@@ -3004,6 +3190,7 @@ error.drive_locked:
   it: Questa unità è bloccata da BitLocker. Sbloccala per vederne il contenuto.
   pl: Ten dysk jest zablokowany przez funkcję BitLocker. Odblokuj go, aby zobaczyć jego zawartość.
   uk: Цей диск заблоковано BitLocker. Розблокуйте його, щоб побачити вміст.
+  fa: این درایو با BitLocker قفل شده است. برای مشاهده محتویات آن، قفل را باز کنید.
 # A drive Windows can't read, with the reason on its page (#1516).
 error.drive_unformatted:
   en: "Windows can't read this drive: it isn't formatted, or its file system is one Windows doesn't know. Formatting it makes it usable, and erases everything on it."
@@ -3021,6 +3208,7 @@ error.drive_unformatted:
   it: "Windows non riesce a leggere questa unità: non è formattata oppure ha un file system che Windows non conosce. Formattandola diventa utilizzabile, ma tutto ciò che contiene viene cancellato."
   pl: "System Windows nie może odczytać tego dysku: nie jest sformatowany lub ma system plików, którego Windows nie rozpoznaje. Formatowanie sprawi, że będzie można go używać, i usunie wszystko, co na nim jest."
   uk: "Windows не може прочитати цей диск: його не відформатовано, або його файлова система невідома Windows. Форматування зробить його придатним до використання, але знищить усі дані на ньому."
+  fa: "Windows نمی‌تواند این درایو را بخواند: قالب‌بندی نشده است یا سیستم فایل آن برای Windows ناشناخته است. قالب‌بندی، آن را قابل استفاده می‌کند و همه اطلاعاتش را پاک می‌کند."
 error.drive_unreadable:
   en: "Windows can't read this drive. It may be damaged, or not connected well. (%{error})"
   zh-TW: Windows 讀不到這個磁碟機。它可能已損壞，或沒有接好。(%{error})
@@ -3037,6 +3225,7 @@ error.drive_unreadable:
   it: Windows non riesce a leggere questa unità. Potrebbe essere danneggiata o collegata male. (%{error})
   pl: System Windows nie może odczytać tego dysku. Może być uszkodzony lub źle podłączony. (%{error})
   uk: Windows не може прочитати цей диск. Він може бути пошкоджений або погано підключений. (%{error})
+  fa: Windows نمی‌تواند این درایو را بخواند. ممکن است آسیب دیده یا به‌درستی متصل نشده باشد. (%{error})
 # A folder Windows keeps for itself, whose permissions refuse the user (System Volume
 # Information, WindowsApps, the Windows folder...): no access is offered (#1085).
 error.folder_protected:
@@ -3055,6 +3244,7 @@ error.folder_protected:
   it: Questa è una cartella di Windows e il tuo account non ha l’autorizzazione per aprirla.
   pl: To jeden z folderów systemu Windows, a Twoje konto nie ma uprawnień do jego otwarcia.
   uk: Це одна з власних папок Windows, і ваш обліковий запис не має дозволу її відкривати.
+  fa: این پوشه متعلق به Windows است و حساب شما مجوز باز کردن آن را ندارد.
 # "Get access permanently" failed for another reason than a "no" at the prompt (#1085).
 error.get_access_failed:
   en: "Couldn't get access to %{name}: %{error}"
@@ -3072,6 +3262,7 @@ error.get_access_failed:
   it: "Impossibile ottenere l’accesso a %{name}: %{error}"
   pl: "Nie można uzyskać dostępu do „%{name}”: %{error}"
   uk: "Не вдалося отримати доступ до %{name}: %{error}"
+  fa: "دریافت دسترسی به %{name} انجام نشد: %{error}"
 error.auto_retry:
   en: " · Opens automatically when the server is back"
   zh-TW: " · 伺服器恢復連線後會自動開啟"
@@ -3088,6 +3279,7 @@ error.auto_retry:
   it: " · Si apre automaticamente quando il server torna disponibile"
   pl: " · Otworzy się automatycznie, gdy serwer wróci"
   uk: " · Відкриється автоматично, коли сервер знову буде доступний"
+  fa: " · پس از در دسترس قرار گرفتن سرور به‌طور خودکار باز می‌شود"
 recycle.title:
   en: "Recycle Bin"
   zh-TW: "資源回收筒"
@@ -3104,6 +3296,7 @@ recycle.title:
   it: Cestino
   pl: Kosz
   uk: Кошик
+  fa: سطل بازیافت
 recycle.search_placeholder:
   en: "Search Recycle Bin"
   zh-TW: "搜尋資源回收筒"
@@ -3120,6 +3313,7 @@ recycle.search_placeholder:
   it: Cerca nel Cestino
   pl: Szukaj w Koszu
   uk: Пошук у кошику
+  fa: جستجو در سطل بازیافت
 recycle.loading:
   en: "Loading…"
   zh-TW: "載入中…"
@@ -3136,6 +3330,7 @@ recycle.loading:
   it: Caricamento…
   pl: Wczytywanie…
   uk: Завантаження…
+  fa: در حال بارگذاری…
 recycle.empty:
   en: "The Recycle Bin is empty"
   zh-TW: "資源回收筒是空的"
@@ -3152,6 +3347,7 @@ recycle.empty:
   it: Il Cestino è vuoto
   pl: Kosz jest pusty
   uk: Кошик порожній
+  fa: سطل بازیافت خالی است
 recycle.empty_hint:
   en: "Deleted files stay here until you restore them or delete them permanently"
   zh-TW: "刪除的檔案會先放在這裡，可以還原，也可以永久刪除"
@@ -3168,6 +3364,7 @@ recycle.empty_hint:
   it: I file eliminati restano qui finché non li ripristini o li elimini permanentemente
   pl: Usunięte pliki pozostają tutaj, dopóki ich nie przywrócisz lub nie usuniesz na stałe
   uk: Видалені файли лишаються тут, доки ви не відновите їх або не видалите безповоротно
+  fa: فایل‌های حذف‌شده تا زمانی که آن‌ها را بازیابی یا به‌طور دائم حذف کنید اینجا می‌مانند
 recycle.summary_one:
   en: "1 item, %{size}"
   zh-TW: "%{count} 個項目，共 %{size}"
@@ -3184,6 +3381,7 @@ recycle.summary_one:
   it: 1 elemento, %{size}
   pl: 1 element, %{size}
   uk: 1 елемент, %{size}
+  fa: "%{count} مورد، %{size}"
 recycle.summary_other:
   en: "%{count} items, %{size}"
   zh-TW: "%{count} 個項目，共 %{size}"
@@ -3200,6 +3398,7 @@ recycle.summary_other:
   it: "%{count} elementi, %{size}"
   pl: "Elementy: %{count}, %{size}"
   uk: "Елементи: %{count}, %{size}"
+  fa: "%{count} مورد، %{size}"
 recycle.listing_one:
   en: "Loading… 1 item so far"
   zh-TW: "載入中… 目前 %{count} 個項目"
@@ -3216,6 +3415,7 @@ recycle.listing_one:
   it: Caricamento… finora 1 elemento
   pl: Wczytywanie… dotychczas 1 element
   uk: Завантаження… поки що 1 елемент
+  fa: در حال بارگذاری… تاکنون %{count} مورد
 recycle.listing_other:
   en: "Loading… %{count} items so far"
   zh-TW: "載入中… 目前 %{count} 個項目"
@@ -3232,6 +3432,7 @@ recycle.listing_other:
   it: Caricamento… finora %{count} elementi
   pl: "Wczytywanie… dotychczas elementów: %{count}"
   uk: "Завантаження… поки що елементів: %{count}"
+  fa: در حال بارگذاری… تاکنون %{count} مورد
 recycle.selected:
   en: "%{count} selected, %{size}"
   zh-TW: "已選取 %{count} 個，共 %{size}"
@@ -3248,6 +3449,7 @@ recycle.selected:
   it: "%{count} selezionati, %{size}"
   pl: "Zaznaczono: %{count}, %{size}"
   uk: "Вибрано: %{count}, %{size}"
+  fa: "%{count} مورد انتخاب شده، %{size}"
 recycle.restore:
   en: "Restore"
   zh-TW: "還原"
@@ -3264,6 +3466,7 @@ recycle.restore:
   it: Ripristina
   pl: Przywróć
   uk: Відновити
+  fa: بازیابی
 recycle.purge:
   en: "Delete permanently"
   zh-TW: "永久刪除"
@@ -3280,6 +3483,7 @@ recycle.purge:
   it: Elimina permanentemente
   pl: Usuń na stałe
   uk: Видалити безповоротно
+  fa: حذف دائمی
 recycle.restore_all:
   en: "Restore all"
   zh-TW: "全部還原"
@@ -3296,6 +3500,7 @@ recycle.restore_all:
   it: Ripristina tutto
   pl: Przywróć wszystko
   uk: Відновити все
+  fa: بازیابی همه
 recycle.empty_bin:
   en: "Empty Recycle Bin"
   zh-TW: "清空資源回收筒"
@@ -3312,6 +3517,7 @@ recycle.empty_bin:
   it: Svuota il Cestino
   pl: Opróżnij Kosz
   uk: Очистити кошик
+  fa: تخلیه سطل بازیافت
 recycle.open_from:
   en: "Open original location"
   zh-TW: "開啟原來的位置"
@@ -3328,6 +3534,7 @@ recycle.open_from:
   it: Apri percorso originale
   pl: Otwórz oryginalną lokalizację
   uk: Відкрити початкове розташування
+  fa: باز کردن مکان اصلی
 recycle.col_from:
   en: "Original location"
   zh-TW: "原來的位置"
@@ -3344,6 +3551,7 @@ recycle.col_from:
   it: Percorso originale
   pl: Oryginalna lokalizacja
   uk: Початкове розташування
+  fa: مکان اصلی
 recycle.col_deleted:
   en: "Date deleted"
   zh-TW: "刪除日期"
@@ -3360,6 +3568,7 @@ recycle.col_deleted:
   it: Data di eliminazione
   pl: Data usunięcia
   uk: Дата видалення
+  fa: تاریخ حذف
 recycle.restoring:
   en: "Restoring…"
   zh-TW: "正在還原…"
@@ -3376,6 +3585,7 @@ recycle.restoring:
   it: Ripristino in corso…
   pl: Przywracanie…
   uk: Відновлення…
+  fa: در حال بازیابی…
 recycle.purging:
   en: "Deleting permanently…"
   zh-TW: "正在永久刪除…"
@@ -3392,6 +3602,7 @@ recycle.purging:
   it: Eliminazione permanente in corso…
   pl: Usuwanie na stałe…
   uk: Безповоротне видалення…
+  fa: در حال حذف دائمی…
 recycle.restored_one:
   en: "Restored 1 item"
   zh-TW: "已還原 %{count} 個項目"
@@ -3408,6 +3619,7 @@ recycle.restored_one:
   it: 1 elemento ripristinato
   pl: Przywrócono 1 element
   uk: Відновлено 1 елемент
+  fa: "%{count} مورد بازیابی شد"
 recycle.restored_other:
   en: "Restored %{count} items"
   zh-TW: "已還原 %{count} 個項目"
@@ -3424,6 +3636,7 @@ recycle.restored_other:
   it: "%{count} elementi ripristinati"
   pl: "Przywrócone elementy: %{count}"
   uk: "Відновлено елементів: %{count}"
+  fa: "%{count} مورد بازیابی شد"
 recycle.purged_one:
   en: "Permanently deleted 1 item"
   zh-TW: "已永久刪除 %{count} 個項目"
@@ -3440,6 +3653,7 @@ recycle.purged_one:
   it: 1 elemento eliminato permanentemente
   pl: Usunięto na stałe 1 element
   uk: Безповоротно видалено 1 елемент
+  fa: "%{count} مورد به‌طور دائم حذف شد"
 recycle.purged_other:
   en: "Permanently deleted %{count} items"
   zh-TW: "已永久刪除 %{count} 個項目"
@@ -3456,6 +3670,7 @@ recycle.purged_other:
   it: "%{count} elementi eliminati permanentemente"
   pl: "Elementy usunięte na stałe: %{count}"
   uk: "Безповоротно видалено елементів: %{count}"
+  fa: "%{count} مورد به‌طور دائم حذف شد"
 recycle.purged_partial_one:
   en: "Permanently deleted 1 item; %{failed} couldn't be deleted"
   zh-TW: "已永久刪除 %{count} 個項目；%{failed} 個無法刪除"
@@ -3472,6 +3687,7 @@ recycle.purged_partial_one:
   it: 1 elemento eliminato permanentemente; non è stato possibile eliminarne %{failed}
   pl: "Usunięto na stałe 1 element; nie można usunąć: %{failed}"
   uk: "Безповоротно видалено 1 елемент; не вдалося видалити: %{failed}"
+  fa: "%{count} مورد به‌طور دائم حذف شد؛ %{failed} مورد حذف نشد"
 recycle.purged_partial_other:
   en: "Permanently deleted %{count} items; %{failed} couldn't be deleted"
   zh-TW: "已永久刪除 %{count} 個項目；%{failed} 個無法刪除"
@@ -3488,6 +3704,7 @@ recycle.purged_partial_other:
   it: "%{count} elementi eliminati permanentemente; non è stato possibile eliminarne %{failed}"
   pl: "Elementy usunięte na stałe: %{count}; nie można usunąć: %{failed}"
   uk: "Безповоротно видалено елементів: %{count}; не вдалося видалити: %{failed}"
+  fa: "%{count} مورد به‌طور دائم حذف شد؛ %{failed} مورد حذف نشد"
 recycle.confirm_purge_title:
   en: "Delete permanently?"
   zh-TW: "永久刪除？"
@@ -3504,6 +3721,7 @@ recycle.confirm_purge_title:
   it: Eliminare permanentemente?
   pl: Usunąć na stałe?
   uk: Видалити безповоротно?
+  fa: حذف دائمی؟
 recycle.confirm_purge_one:
   en: "“%{name}” will be permanently deleted. This can't be undone."
   zh-TW: "「%{name}」會永久刪除，無法復原。"
@@ -3520,6 +3738,7 @@ recycle.confirm_purge_one:
   it: "“%{name}” verrà eliminato permanentemente. L’operazione non può essere annullata."
   pl: Element „%{name}” zostanie usunięty na stałe. Tej operacji nie można cofnąć.
   uk: "«%{name}» буде видалено безповоротно. Скасувати це неможливо."
+  fa: "«%{name}» به‌طور دائم حذف خواهد شد. این عمل قابل واگرد نیست."
 recycle.confirm_purge_many:
   en: "%{count} items will be permanently deleted. This can't be undone."
   zh-TW: "%{count} 個項目會永久刪除，無法復原。"
@@ -3536,6 +3755,7 @@ recycle.confirm_purge_many:
   it: "%{count} elementi verranno eliminati permanentemente. L’operazione non può essere annullata."
   pl: "Elementy zostaną usunięte na stałe (liczba: %{count}). Tej operacji nie można cofnąć."
   uk: "Елементи буде видалено безповоротно: %{count}. Скасувати це неможливо."
+  fa: "%{count} مورد به‌طور دائم حذف خواهند شد. این عمل قابل واگرد نیست."
 recycle.confirm_empty_title:
   en: "Empty the Recycle Bin?"
   zh-TW: "清空資源回收筒？"
@@ -3552,6 +3772,7 @@ recycle.confirm_empty_title:
   it: Svuotare il Cestino?
   pl: Opróżnić Kosz?
   uk: Очистити кошик?
+  fa: تخلیه سطل بازیافت؟
 recycle.confirm_empty_one:
   en: "1 item will be permanently deleted. This can't be undone."
   zh-TW: "裡面的 %{count} 個項目會永久刪除，無法復原。"
@@ -3568,6 +3789,7 @@ recycle.confirm_empty_one:
   it: 1 elemento verrà eliminato permanentemente. L’operazione non può essere annullata.
   pl: 1 element zostanie usunięty na stałe. Tej operacji nie można cofnąć.
   uk: 1 елемент буде видалено безповоротно. Скасувати це неможливо.
+  fa: همه %{count} مورد به‌طور دائم حذف خواهند شد. این عمل قابل واگرد نیست.
 recycle.confirm_empty_other:
   en: "All %{count} items will be permanently deleted. This can't be undone."
   zh-TW: "裡面的 %{count} 個項目會永久刪除，無法復原。"
@@ -3584,6 +3806,7 @@ recycle.confirm_empty_other:
   it: Tutti i %{count} elementi verranno eliminati permanentemente. L’operazione non può essere annullata.
   pl: "Wszystkie elementy zostaną usunięte na stałe (liczba: %{count}). Tej operacji nie można cofnąć."
   uk: "Усі елементи буде видалено безповоротно: %{count}. Скасувати це неможливо."
+  fa: همه %{count} مورد به‌طور دائم حذف خواهند شد. این عمل قابل واگرد نیست.
 recycle.confirm_restore_all_title:
   en: "Restore everything?"
   zh-TW: "全部還原？"
@@ -3600,6 +3823,7 @@ recycle.confirm_restore_all_title:
   it: Ripristinare tutto?
   pl: Przywrócić wszystko?
   uk: Відновити все?
+  fa: همه موارد بازیابی شوند؟
 recycle.confirm_restore_all_one:
   en: "1 item will go back to where it was."
   zh-TW: "%{count} 個項目會放回原來的位置。"
@@ -3616,6 +3840,7 @@ recycle.confirm_restore_all_one:
   it: 1 elemento tornerà dov’era.
   pl: 1 element wróci na swoje miejsce.
   uk: 1 елемент повернеться на своє місце.
+  fa: "%{count} مورد به مکان قبلی خود بازگردانده می‌شود."
 recycle.confirm_restore_all_other:
   en: "%{count} items will go back to where they were."
   zh-TW: "%{count} 個項目會放回原來的位置。"
@@ -3632,6 +3857,7 @@ recycle.confirm_restore_all_other:
   it: "%{count} elementi torneranno dov’erano."
   pl: "Elementy wrócą na swoje miejsce (liczba: %{count})."
   uk: "Елементи повернуться на своє місце: %{count}."
+  fa: "%{count} مورد به مکان قبلی خود بازگردانده می‌شود."
 title.admin:
   en: "Running as administrator: folders opened by other programs each get their own window. Start Arke normally to avoid this."
   zh-TW: "正以系統管理員身分執行：其他程式打開的資料夾會各開一個視窗。以一般方式啟動 Arke 就不會這樣。"
@@ -3648,6 +3874,7 @@ title.admin:
   it: "In esecuzione come amministratore: le cartelle aperte da altri programmi si aprono ciascuna in una finestra propria. Avvia Arke normalmente per evitarlo."
   pl: "Uruchomiono jako administrator: foldery otwierane przez inne programy otwierają się każdy w osobnym oknie. Uruchom Arke normalnie, aby tego uniknąć."
   uk: "Запущено від імені адміністратора: папки, які відкривають інші програми, відкриваються кожна у власному вікні. Щоб цього уникнути, запускайте Arke звичайним способом."
+  fa: "در حال اجرا با دسترسی مدیر: پوشه‌هایی که توسط برنامه‌های دیگر باز می‌شوند هرکدام پنجره جداگانه‌ای می‌گیرند. برای جلوگیری از این موضوع، Arke را به‌صورت عادی اجرا کنید."
 ops.center_title:
   en: "File operations"
   zh-TW: "檔案操作"
@@ -3664,6 +3891,7 @@ ops.center_title:
   it: Operazioni sui file
   pl: Operacje na plikach
   uk: Файлові операції
+  fa: عملیات فایل
 ops.center_running:
   en: "File operations (%{count} running)"
   zh-TW: "檔案操作（%{count} 個進行中）"
@@ -3680,6 +3908,7 @@ ops.center_running:
   it: "Operazioni sui file (in corso: %{count})"
   pl: "Operacje na plikach (w toku: %{count})"
   uk: "Файлові операції (виконується: %{count})"
+  fa: عملیات فایل (%{count} مورد در حال اجرا)
 ops.center_clear:
   en: "Clear finished"
   zh-TW: "清除已完成"
@@ -3696,6 +3925,7 @@ ops.center_clear:
   it: Cancella completate
   pl: Wyczyść ukończone
   uk: Очистити завершені
+  fa: پاک کردن پایان‌یافته‌ها
 ops.subject_one:
   en: "%{op} “%{name}”"
   zh-TW: "%{op}「%{name}」"
@@ -3712,6 +3942,7 @@ ops.subject_one:
   it: "%{op} “%{name}”"
   pl: "%{op} „%{name}”"
   uk: "%{op} «%{name}»"
+  fa: "%{op} «%{name}»"
 ops.subject_many:
   en: "%{op} “%{name}” and others (%{count} items)"
   zh-TW: "%{op}「%{name}」等 %{count} 項"
@@ -3728,6 +3959,7 @@ ops.subject_many:
   it: "%{op} “%{name}” e altri (%{count} elementi)"
   pl: "%{op} „%{name}” i inne (elementy: %{count})"
   uk: "%{op} «%{name}» та інші (елементів: %{count})"
+  fa: "%{op} «%{name}» و موارد دیگر (%{count} مورد)"
 ops.recycle_one:
   en: "Move “%{name}” to Recycle Bin"
   zh-TW: "將「%{name}」移到資源回收筒"
@@ -3744,6 +3976,7 @@ ops.recycle_one:
   it: Sposta “%{name}” nel Cestino
   pl: Przenieś „%{name}” do Kosza
   uk: Перемістити «%{name}» до кошика
+  fa: انتقال «%{name}» به سطل بازیافت
 ops.recycle_many:
   en: "Move “%{name}” and others to Recycle Bin (%{count} items)"
   zh-TW: "將「%{name}」等 %{count} 項移到資源回收筒"
@@ -3760,6 +3993,7 @@ ops.recycle_many:
   it: Sposta “%{name}” e altri nel Cestino (%{count} elementi)
   pl: "Przenieś „%{name}” i inne do Kosza (elementy: %{count})"
   uk: "Перемістити «%{name}» та інші до кошика (елементів: %{count})"
+  fa: انتقال «%{name}» و موارد دیگر به سطل بازیافت (%{count} مورد)
 ops.state_percent:
   en: "%{percent}% done"
   zh-TW: 已完成 %{percent}%
@@ -3776,6 +4010,7 @@ ops.state_percent:
   it: "%{percent}% completato"
   pl: Ukończono %{percent}%
   uk: "Виконано: %{percent}%"
+  fa: "%{percent}% انجام شده"
 ops.state_received:
   en: "%{size} received"
   zh-TW: 已收到 %{size}
@@ -3792,6 +4027,7 @@ ops.state_received:
   it: "%{size} ricevuti"
   pl: Odebrano %{size}
   uk: "Отримано: %{size}"
+  fa: "%{size} دریافت شده"
 ops.state_preparing:
   en: "Getting ready…"
   zh-TW: "準備中…"
@@ -3808,6 +4044,7 @@ ops.state_preparing:
   it: Preparazione…
   pl: Przygotowywanie…
   uk: Підготовка…
+  fa: در حال آماده‌سازی…
 ops.state_preparing_items_one:
   en: "Getting 1 item ready…"
   zh-TW: "正在準備 %{count} 個項目…"
@@ -3824,6 +4061,7 @@ ops.state_preparing_items_one:
   it: Preparazione di 1 elemento…
   pl: Przygotowywanie 1 elementu…
   uk: Підготовка 1 елемента…
+  fa: در حال آماده‌سازی %{count} مورد…
 ops.state_preparing_items_other:
   en: "Getting %{count} items ready…"
   zh-TW: "正在準備 %{count} 個項目…"
@@ -3840,6 +4078,7 @@ ops.state_preparing_items_other:
   it: Preparazione di %{count} elementi…
   pl: "Przygotowywanie elementów: %{count}…"
   uk: "Підготовка елементів: %{count}…"
+  fa: در حال آماده‌سازی %{count} مورد…
 ops.state_stopping:
   en: "Stopping…"
   zh-TW: "正在停止…"
@@ -3856,6 +4095,7 @@ ops.state_stopping:
   it: Interruzione…
   pl: Zatrzymywanie…
   uk: Зупинка…
+  fa: در حال توقف…
 ops.state_running_one:
   en: "1 item done"
   zh-TW: "已處理 %{count} 項"
@@ -3872,6 +4112,7 @@ ops.state_running_one:
   it: 1 elemento completato
   pl: Gotowy 1 element
   uk: Опрацьовано 1 елемент
+  fa: "%{count} مورد انجام شد"
 ops.state_running_other:
   en: "%{count} items done"
   zh-TW: "已處理 %{count} 項"
@@ -3888,6 +4129,7 @@ ops.state_running_other:
   it: "%{count} elementi completati"
   pl: "Gotowe elementy: %{count}"
   uk: "Опрацьовано: %{count}"
+  fa: "%{count} مورد انجام شد"
 ops.rate_bytes:
   en: "%{size}/s"
   zh-TW: 每秒 %{size}
@@ -3904,6 +4146,7 @@ ops.rate_bytes:
   it: "%{size}/s"
   pl: "%{size}/s"
   uk: "%{size}/с"
+  fa: "%{size}/ثانیه"
 ops.rate_one:
   en: "1 item/s"
   zh-TW: "每秒 %{count} 項"
@@ -3920,6 +4163,7 @@ ops.rate_one:
   it: 1 elemento/s
   pl: 1 element/s
   uk: 1 елемент/с
+  fa: "%{count} مورد/ثانیه"
 ops.rate_other:
   en: "%{count} items/s"
   zh-TW: "每秒 %{count} 項"
@@ -3936,6 +4180,7 @@ ops.rate_other:
   it: "%{count} elementi/s"
   pl: "Elementy/s: %{count}"
   uk: "%{count} ел./с"
+  fa: "%{count} مورد/ثانیه"
 ops.eta:
   en: "about %{time} left"
   zh-TW: "約剩 %{time}"
@@ -3952,6 +4197,7 @@ ops.eta:
   it: circa %{time} rimanenti
   pl: pozostało ok. %{time}
   uk: залишилося приблизно %{time}
+  fa: حدود %{time} باقی‌مانده
 ops.separator:
   en: " · "
   zh-TW: " · "
@@ -3968,6 +4214,7 @@ ops.separator:
   it: " · "
   pl: " · "
   uk: " · "
+  fa: " · "
 ops.state_done_one:
   en: "Done · 1 item · %{time}"
   zh-TW: "已完成 · %{count} 項 · %{time}"
@@ -3984,6 +4231,7 @@ ops.state_done_one:
   it: Completato · 1 elemento · %{time}
   pl: Ukończono · 1 element · %{time}
   uk: Готово · 1 елемент · %{time}
+  fa: انجام شد · %{count} مورد · %{time}
 ops.state_done_other:
   en: "Done · %{count} items · %{time}"
   zh-TW: "已完成 · %{count} 項 · %{time}"
@@ -4000,6 +4248,7 @@ ops.state_done_other:
   it: Completato · %{count} elementi · %{time}
   pl: "Ukończono · elementy: %{count} · %{time}"
   uk: "Готово · елементів: %{count} · %{time}"
+  fa: انجام شد · %{count} مورد · %{time}
 ops.state_cancelled_one:
   en: "Cancelled · 1 item done"
   zh-TW: "已取消 · 已完成 %{count} 項"
@@ -4016,6 +4265,7 @@ ops.state_cancelled_one:
   it: Annullato · 1 elemento completato
   pl: Anulowano · gotowy 1 element
   uk: Скасовано · опрацьовано 1 елемент
+  fa: لغو شد · %{count} مورد انجام شد
 ops.state_cancelled_other:
   en: "Cancelled · %{count} items done"
   zh-TW: "已取消 · 已完成 %{count} 項"
@@ -4032,6 +4282,7 @@ ops.state_cancelled_other:
   it: Annullato · %{count} elementi completati
   pl: "Anulowano · gotowe elementy: %{count}"
   uk: "Скасовано · опрацьовано елементів: %{count}"
+  fa: لغو شد · %{count} مورد انجام شد
 ops.state_failed:
   en: "Failed: %{error}"
   zh-TW: "失敗：%{error}"
@@ -4048,6 +4299,7 @@ ops.state_failed:
   it: "Non riuscito: %{error}"
   pl: "Niepowodzenie: %{error}"
   uk: "Помилка: %{error}"
+  fa: "ناموفق: %{error}"
 ops.seconds:
   en: "%{s} s"
   zh-TW: "%{s} 秒"
@@ -4064,6 +4316,7 @@ ops.seconds:
   it: "%{s} s"
   pl: "%{s} s"
   uk: "%{s} с"
+  fa: "%{s} ثانیه"
 ops.minutes:
   en: "%{m} min"
   zh-TW: "%{m} 分鐘"
@@ -4080,6 +4333,7 @@ ops.minutes:
   it: "%{m} min"
   pl: "%{m} min"
   uk: "%{m} хв"
+  fa: "%{m} دقیقه"
 ops.minutes_seconds:
   en: "%{m} min %{s} s"
   zh-TW: "%{m} 分 %{s} 秒"
@@ -4096,6 +4350,7 @@ ops.minutes_seconds:
   it: "%{m} min %{s} s"
   pl: "%{m} min %{s} s"
   uk: "%{m} хв %{s} с"
+  fa: "%{m} دقیقه %{s} ثانیه"
 ops.hours_minutes:
   en: "%{h} h %{m} min"
   zh-TW: "%{h} 小時 %{m} 分"
@@ -4112,6 +4367,7 @@ ops.hours_minutes:
   it: "%{h} h %{m} min"
   pl: "%{h} godz. %{m} min"
   uk: "%{h} год %{m} хв"
+  fa: "%{h} ساعت %{m} دقیقه"
 # ─── Redo, operation queue, verify after copy, external copy program
 toast.redo:
   en: "Redo"
@@ -4129,6 +4385,7 @@ toast.redo:
   it: Ripeti
   pl: Przywróć
   uk: Повторити
+  fa: ازنو
 redo.nothing:
   en: "Nothing to redo"
   zh-TW: "沒有可以重做的操作"
@@ -4145,6 +4402,7 @@ redo.nothing:
   it: Niente da ripetere
   pl: Nie ma czego ponowić
   uk: Немає що повторювати
+  fa: موردی برای ازنو وجود ندارد
 ops.state_queued:
   en: "Queued"
   zh-TW: "排隊中"
@@ -4161,6 +4419,7 @@ ops.state_queued:
   it: In coda
   pl: W kolejce
   uk: У черзі
+  fa: در صف
 ops.state_queued_at:
   en: "Queued (%{place} of %{total})"
   zh-TW: "排隊中（第 %{place} / %{total}）"
@@ -4177,6 +4436,7 @@ ops.state_queued_at:
   it: In coda (%{place} di %{total})
   pl: W kolejce (%{place} z %{total})
   uk: У черзі (%{place} із %{total})
+  fa: در صف (%{place} از %{total})
 ops.state_queued_paused_at:
   en: "Queued (%{place} of %{total}), queue paused"
   zh-TW: "排隊中（第 %{place} / %{total}），佇列已暫停"
@@ -4193,6 +4453,7 @@ ops.state_queued_paused_at:
   it: In coda (%{place} di %{total}), coda in pausa
   pl: W kolejce (%{place} z %{total}), kolejka wstrzymana
   uk: У черзі (%{place} із %{total}), чергу призупинено
+  fa: در صف (%{place} از %{total})، صف متوقف است
 ops.state_queued_paused:
   en: "Queued, queue paused"
   zh-TW: "排隊中，佇列已暫停"
@@ -4209,6 +4470,7 @@ ops.state_queued_paused:
   it: In coda, coda in pausa
   pl: W kolejce, kolejka wstrzymana
   uk: У черзі, чергу призупинено
+  fa: در صف، صف متوقف است
 ops.state_checking:
   en: "Checking names…"
   zh-TW: "正在檢查名稱…"
@@ -4225,6 +4487,7 @@ ops.state_checking:
   it: Controllo dei nomi…
   pl: Sprawdzanie nazw…
   uk: Перевірка імен…
+  fa: در حال بررسی نام‌ها…
 ops.state_asking:
   en: "Waiting for your choice"
   zh-TW: "等待你的選擇"
@@ -4241,6 +4504,7 @@ ops.state_asking:
   it: In attesa della tua scelta
   pl: Oczekiwanie na Twój wybór
   uk: Очікування вашого вибору
+  fa: در انتظار انتخاب شما
 ops.state_finishing:
   en: "Finishing…"
   zh-TW: "正在完成…"
@@ -4257,6 +4521,7 @@ ops.state_finishing:
   it: Completamento…
   pl: Kończenie…
   uk: Завершення…
+  fa: در حال اتمام…
 ops.state_verifying:
   en: "Verifying…"
   zh-TW: "正在驗證…"
@@ -4273,6 +4538,7 @@ ops.state_verifying:
   it: Verifica…
   pl: Weryfikowanie…
   uk: Перевірка…
+  fa: در حال بررسی صحت…
 ops.state_verifying_percent:
   en: "Verifying, %{percent}% done"
   zh-TW: "正在驗證，已完成 %{percent}%"
@@ -4289,6 +4555,7 @@ ops.state_verifying_percent:
   it: Verifica, %{percent}% completato
   pl: Weryfikowanie, ukończono %{percent}%
   uk: Перевірка, виконано %{percent}%
+  fa: در حال بررسی صحت، %{percent}% انجام شده
 ops.queue_pause:
   en: "Pause queue"
   zh-TW: "暫停佇列"
@@ -4305,6 +4572,7 @@ ops.queue_pause:
   it: Sospendi coda
   pl: Wstrzymaj kolejkę
   uk: Призупинити чергу
+  fa: مکث صف
 ops.queue_resume:
   en: "Resume queue"
   zh-TW: "繼續佇列"
@@ -4321,6 +4589,7 @@ ops.queue_resume:
   it: Riprendi coda
   pl: Wznów kolejkę
   uk: Відновити чергу
+  fa: ادامه صف
 ops.queue_pause_tip:
   en: "Jobs that haven't started wait. A running job finishes first."
   zh-TW: "尚未開始的工作會等候，進行中的工作會先做完"
@@ -4337,6 +4606,7 @@ ops.queue_pause_tip:
   it: I processi non ancora avviati restano in attesa. Un processo in corso termina prima.
   pl: Zadania, które się jeszcze nie rozpoczęły, czekają. Uruchomione zadanie najpierw się kończy.
   uk: Завдання, що не розпочалися, чекають. Завдання, що виконується, завершиться першим.
+  fa: کارهای شروع‌نشده منتظر می‌مانند. کار در حال اجرا ابتدا به پایان می‌رسد.
 ops.pause:
   en: "Pause"
   zh-TW: "暫停"
@@ -4353,6 +4623,7 @@ ops.pause:
   it: Pausa
   pl: Wstrzymaj
   uk: Pause
+  fa: مکث
 ops.resume:
   en: "Resume"
   zh-TW: "繼續"
@@ -4369,6 +4640,7 @@ ops.resume:
   it: Riprendi
   pl: Wznów
   uk: Продовжити
+  fa: ادامه
 ops.state_paused:
   en: "Paused"
   zh-TW: "已暫停"
@@ -4385,6 +4657,7 @@ ops.state_paused:
   it: In pausa
   pl: Wstrzymano
   uk: Призупинено
+  fa: مکث‌شده
 verify.failed_one:
   en: "1 copy doesn't match its original: %{names}"
   zh-TW: "%{count} 個複本與原檔不符：%{names}"
@@ -4401,6 +4674,7 @@ verify.failed_one:
   it: "1 copia non corrisponde all’originale: %{names}"
   pl: "1 kopia nie zgadza się z oryginałem: %{names}"
   uk: "1 копія не збігається з оригіналом: %{names}"
+  fa: "%{count} نسخه کپی با فایل اصلی خود مطابقت ندارد: %{names}"
 verify.failed_other:
   en: "%{count} copies don't match their originals: %{names}"
   zh-TW: "%{count} 個複本與原檔不符：%{names}"
@@ -4417,6 +4691,7 @@ verify.failed_other:
   it: "%{count} copie non corrispondono agli originali: %{names}"
   pl: "Kopie niezgodne z oryginałami: %{count}: %{names}"
   uk: "Копії, що не збігаються з оригіналами (%{count}): %{names}"
+  fa: "%{count} نسخه کپی با فایل اصلی خود مطابقت ندارد: %{names}"
 verify.more:
   en: " and %{count} more"
   zh-TW: "，另有 %{count} 項"
@@ -4433,6 +4708,7 @@ verify.more:
   it: " e altri %{count}"
   pl: ", i inne: %{count}"
   uk: " і ще %{count}"
+  fa: " و %{count} مورد دیگر"
 verify.reason_missing:
   en: "%{name} (missing)"
   zh-TW: "%{name}（不見了）"
@@ -4449,6 +4725,7 @@ verify.reason_missing:
   it: "%{name} (mancante)"
   pl: "%{name} (brak)"
   uk: "%{name} (відсутній)"
+  fa: "%{name} (موجود نیست)"
 verify.reason_size:
   en: "%{name} (different size)"
   zh-TW: "%{name}（大小不同）"
@@ -4465,6 +4742,7 @@ verify.reason_size:
   it: "%{name} (dimensione diversa)"
   pl: "%{name} (inny rozmiar)"
   uk: "%{name} (інший розмір)"
+  fa: "%{name} (اندازه متفاوت)"
 verify.reason_content:
   en: "%{name} (different content)"
   zh-TW: "%{name}（內容不同）"
@@ -4481,6 +4759,7 @@ verify.reason_content:
   it: "%{name} (contenuto diverso)"
   pl: "%{name} (inna zawartość)"
   uk: "%{name} (інший вміст)"
+  fa: "%{name} (محتوای متفاوت)"
 verify.reason_unreadable:
   en: "%{name} (can't read: %{error})"
   zh-TW: "%{name}（無法讀取：%{error}）"
@@ -4497,6 +4776,7 @@ verify.reason_unreadable:
   it: "%{name} (impossibile leggere: %{error})"
   pl: "%{name} (nie można odczytać: %{error})"
   uk: "%{name} (не вдалося прочитати: %{error})"
+  fa: "%{name} (قابل خواندن نیست: %{error})"
 # ─── Cloud file states (badge tooltips)
 cloud.online_only:
   en: "Online-only"
@@ -4514,6 +4794,7 @@ cloud.online_only:
   it: Solo online
   pl: Tylko online
   uk: Лише онлайн
+  fa: فقط آنلاین
 cloud.local:
   en: "Available on this device"
   zh-TW: "可在此裝置上使用"
@@ -4530,6 +4811,7 @@ cloud.local:
   it: Disponibile su questo dispositivo
   pl: Dostępne na tym urządzeniu
   uk: Доступно на цьому пристрої
+  fa: موجود در این دستگاه
 cloud.pinned:
   en: "Always available on this device"
   zh-TW: "一律可在此裝置上使用"
@@ -4546,6 +4828,7 @@ cloud.pinned:
   it: Sempre disponibile su questo dispositivo
   pl: Zawsze dostępne na tym urządzeniu
   uk: Завжди доступно на цьому пристрої
+  fa: همیشه موجود در این دستگاه
 cloud.syncing:
   en: "Syncing"
   zh-TW: "正在同步"
@@ -4562,6 +4845,7 @@ cloud.syncing:
   it: In sincronizzazione
   pl: Synchronizowanie
   uk: Синхронізація…
+  fa: در حال همگام‌سازی
 cloud.not_synced:
   en: "Not synced yet, or the sync client reported a problem"
   zh-TW: "尚未同步，或同步用戶端回報了問題"
@@ -4578,6 +4862,7 @@ cloud.not_synced:
   it: Non ancora sincronizzato oppure il client di sincronizzazione ha segnalato un problema
   pl: Jeszcze nie zsynchronizowano lub klient synchronizacji zgłosił problem
   uk: Ще не синхронізовано, або клієнт синхронізації повідомив про проблему
+  fa: هنوز همگام‌سازی نشده، یا برنامه همگام‌سازی خطایی گزارش کرده است
 shelf.title:
   en: Shelf
   zh-TW: 暫存架
@@ -4594,6 +4879,7 @@ shelf.title:
   it: Scaffale
   pl: Półka
   uk: Полиця
+  fa: قفسه
 shelf.tip:
   en: "Collect files from different folders here, then copy or move them together. Drop files here"
   zh-TW: "把不同資料夾的檔案先收集到這裡，再一起複製或移動。把檔案拖到這裡"
@@ -4610,6 +4896,7 @@ shelf.tip:
   it: Raccogli qui i file di cartelle diverse, poi copiali o spostali insieme. Trascina qui i file
   pl: Zbieraj tutaj pliki z różnych folderów, a potem skopiuj je lub przenieś razem. Upuść pliki tutaj
   uk: Збирайте тут файли з різних папок, а потім копіюйте чи переміщуйте їх разом. Перетягніть файли сюди
+  fa: فایل‌ها را از پوشه‌های مختلف اینجا جمع کنید و سپس با هم کپی یا منتقل کنید. فایل‌ها را اینجا رها کنید
 shelf.tip_key:
   en: "Or press %{shortcut}."
   zh-TW: "或按 %{shortcut}。"
@@ -4626,6 +4913,7 @@ shelf.tip_key:
   it: Oppure premi %{shortcut}.
   pl: Lub naciśnij %{shortcut}.
   uk: Або натисніть %{shortcut}.
+  fa: یا %{shortcut} را فشار دهید.
 shelf.empty:
   en: "Drop files here"
   zh-TW: "把檔案拖到這裡"
@@ -4642,6 +4930,7 @@ shelf.empty:
   it: Trascina qui i file
   pl: Upuść pliki tutaj
   uk: Перетягніть файли сюди
+  fa: فایل‌ها را اینجا رها کنید
 shelf.copy_here:
   en: Copy here
   zh-TW: 複製到這裡
@@ -4658,6 +4947,7 @@ shelf.copy_here:
   it: Copia qui
   pl: Kopiuj tutaj
   uk: Копіювати сюди
+  fa: کپی در اینجا
 shelf.move_here:
   en: Move here
   zh-TW: 移動到這裡
@@ -4674,6 +4964,7 @@ shelf.move_here:
   it: Sposta qui
   pl: Przenieś tutaj
   uk: Перемістити
+  fa: انتقال به اینجا
 shelf.copy_to:
   en: "Copy the items to %{name}"
   zh-TW: "把項目複製到 %{name}"
@@ -4690,6 +4981,7 @@ shelf.copy_to:
   it: Copia gli elementi in %{name}
   pl: "Kopiuj elementy do: %{name}"
   uk: "Копіювати елементи до: %{name}"
+  fa: کپی موارد به %{name}
 shelf.move_to:
   en: "Move the items to %{name}; they leave the shelf"
   zh-TW: "把項目移動到 %{name}，並從暫存架移除"
@@ -4706,6 +4998,7 @@ shelf.move_to:
   it: Sposta gli elementi in %{name}; lasciano lo scaffale
   pl: "Przenieś elementy do: %{name}; znikną z półki"
   uk: "Перемістити елементи до: %{name}; вони зникнуть з полиці"
+  fa: انتقال موارد به %{name}؛ از قفسه برداشته می‌شوند
 shelf.no_folder:
   en: "Open a folder first"
   zh-TW: "請先開啟一個資料夾"
@@ -4722,6 +5015,7 @@ shelf.no_folder:
   it: Apri prima una cartella
   pl: Najpierw otwórz folder
   uk: Спершу відкрийте папку
+  fa: ابتدا یک پوشه باز کنید
 shelf.clear:
   en: Clear shelf
   zh-TW: 清空暫存架
@@ -4738,6 +5032,7 @@ shelf.clear:
   it: Svuota scaffale
   pl: Wyczyść półkę
   uk: Очистити полицю
+  fa: پاک کردن قفسه
 shelf.clear_short:
   en: Clear
   zh-TW: 清空
@@ -4754,6 +5049,7 @@ shelf.clear_short:
   it: Cancella
   pl: Wyczyść
   uk: Очистити
+  fa: پاک کردن
 shelf.remove:
   en: Remove from shelf
   zh-TW: 從暫存架移除
@@ -4770,6 +5066,7 @@ shelf.remove:
   it: Rimuovi dallo scaffale
   pl: Usuń z półki
   uk: Вилучити з полиці
+  fa: حذف از قفسه
 shelf.show_in_folder:
   en: Show in folder
   zh-TW: 在資料夾中顯示
@@ -4786,6 +5083,7 @@ shelf.show_in_folder:
   it: Mostra nella cartella
   pl: Pokaż w folderze
   uk: Показати в папці
+  fa: نمایش در پوشه
 shelf.missing:
   en: "No longer at %{path}"
   zh-TW: "已不在 %{path}"
@@ -4802,6 +5100,7 @@ shelf.missing:
   it: Non più in %{path}
   pl: "Już nie ma w: %{path}"
   uk: Його більше немає в %{path}
+  fa: دیگر در %{path} وجود ندارد
 shelf.missing_short:
   en: Missing
   zh-TW: 找不到
@@ -4818,6 +5117,7 @@ shelf.missing_short:
   it: Mancante
   pl: Brak
   uk: Не знайдено
+  fa: موجود نیست
 shelf.added_one:
   en: "Added 1 item to the shelf"
   zh-TW: "已將 %{count} 個項目加到暫存架"
@@ -4834,6 +5134,7 @@ shelf.added_one:
   it: 1 elemento aggiunto allo scaffale
   pl: Dodano 1 element do półki
   uk: На полицю додано 1 елемент
+  fa: "%{count} مورد به قفسه اضافه شد"
 shelf.added_other:
   en: "Added %{count} items to the shelf"
   zh-TW: "已將 %{count} 個項目加到暫存架"
@@ -4850,6 +5151,7 @@ shelf.added_other:
   it: "%{count} elementi aggiunti allo scaffale"
   pl: "Elementy dodane do półki: %{count}"
   uk: "На полицю додано елементів: %{count}"
+  fa: "%{count} مورد به قفسه اضافه شد"
 shelf.already_one:
   en: "Already on the shelf"
   zh-TW: "已在暫存架上"
@@ -4866,6 +5168,7 @@ shelf.already_one:
   it: Già nello scaffale
   pl: Już jest na półce
   uk: Уже на полиці
+  fa: "%{count} مورد از قبل در قفسه است"
 shelf.already_other:
   en: "All %{count} are already on the shelf"
   zh-TW: "這 %{count} 個項目都已在暫存架上"
@@ -4882,6 +5185,7 @@ shelf.already_other:
   it: Tutti i %{count} sono già nello scaffale
   pl: "Wszystkie są już na półce (liczba: %{count})"
   uk: "Уже на полиці: %{count}"
+  fa: "%{count} مورد از قبل در قفسه است"
 shelf.nothing_to_do:
   en: "The shelf's items are already in this folder"
   zh-TW: "暫存架上的項目已在這個資料夾中"
@@ -4898,6 +5202,7 @@ shelf.nothing_to_do:
   it: Gli elementi dello scaffale sono già in questa cartella
   pl: Elementy z półki są już w tym folderze
   uk: Елементи полиці вже в цій папці
+  fa: موارد قفسه از قبل در این پوشه هستند
 conflict.title:
   en: "Some names are already taken"
   zh-TW: "有些名稱已被使用"
@@ -4914,6 +5219,7 @@ conflict.title:
   it: Alcuni nomi sono già in uso
   pl: Niektóre nazwy są już zajęte
   uk: Деякі імена вже зайняті
+  fa: برخی نام‌ها از قبل وجود دارند
 conflict.one:
   en: "“%{dest}” already has an item named “%{name}”."
   zh-TW: "「%{dest}」裡已經有名為「%{name}」的項目。"
@@ -4930,6 +5236,7 @@ conflict.one:
   it: In “%{dest}” esiste già un elemento chiamato “%{name}”.
   pl: W „%{dest}” istnieje już element o nazwie „%{name}”.
   uk: У «%{dest}» уже є елемент з іменем «%{name}».
+  fa: "«%{dest}» از قبل موردی با نام «%{name}» دارد."
 conflict.many:
   en: "%{count} items have names already taken in “%{dest}”."
   zh-TW: "有 %{count} 個項目的名稱在「%{dest}」裡已被使用。"
@@ -4946,6 +5253,7 @@ conflict.many:
   it: "%{count} elementi hanno nomi già in uso in “%{dest}”."
   pl: "Nazwy są już zajęte w „%{dest}” (elementy: %{count})."
   uk: "Елементів, імена яких уже зайняті в «%{dest}»: %{count}."
+  fa: نام %{count} مورد از قبل در «%{dest}» وجود دارد.
 conflict.merged:
   en: "Folders with the same name are merged, and same-named items inside them are listed too."
   zh-TW: "同名的資料夾會合併，其中同名的項目也列在下面。"
@@ -4962,6 +5270,7 @@ conflict.merged:
   it: Le cartelle con lo stesso nome vengono unite e anche gli elementi con lo stesso nome al loro interno sono elencati.
   pl: Foldery o tej samej nazwie są scalane, a elementy o tych samych nazwach w nich są również wymienione.
   uk: Папки з однаковими іменами об’єднуються, а елементи всередині них з однаковими іменами теж наведено.
+  fa: پوشه‌های هم‌نام ادغام می‌شوند و موارد هم‌نام درون آن‌ها نیز فهرست می‌شوند.
 conflict.for_all:
   en: "For all:"
   zh-TW: "全部："
@@ -4978,6 +5287,7 @@ conflict.for_all:
   it: "Per tutti:"
   pl: "Dla wszystkich:"
   uk: "Для всіх:"
+  fa: "برای همه:"
 conflict.all_keep_both:
   en: "Keep both"
   zh-TW: "全部保留兩者"
@@ -4994,6 +5304,7 @@ conflict.all_keep_both:
   it: Mantieni entrambi
   pl: Zachowaj oba
   uk: Залишити обидва
+  fa: نگه داشتن هر دو
 conflict.all_replace:
   en: "Replace all"
   zh-TW: "全部取代"
@@ -5010,6 +5321,7 @@ conflict.all_replace:
   it: Sostituisci tutti
   pl: Zamień wszystkie
   uk: Замінити все
+  fa: جایگزینی همه
 conflict.all_skip:
   en: "Skip all"
   zh-TW: "全部略過"
@@ -5026,6 +5338,7 @@ conflict.all_skip:
   it: Salta tutti
   pl: Pomiń wszystkie
   uk: Пропустити все
+  fa: رد شدن از همه
 conflict.keep_both:
   en: "Keep both"
   zh-TW: "兩者都保留"
@@ -5042,6 +5355,7 @@ conflict.keep_both:
   it: Mantieni entrambi
   pl: Zachowaj oba
   uk: Залишити обидва
+  fa: نگه داشتن هر دو
 conflict.replace:
   en: "Replace"
   zh-TW: "取代"
@@ -5058,6 +5372,7 @@ conflict.replace:
   it: Sostituisci
   pl: Zamień
   uk: Замінити
+  fa: جایگزینی
 conflict.skip:
   en: "Skip"
   zh-TW: "略過"
@@ -5074,6 +5389,7 @@ conflict.skip:
   it: Salta
   pl: Pomiń
   uk: Пропустити
+  fa: رد شدن
 conflict.go:
   en: "Continue"
   zh-TW: "繼續"
@@ -5090,6 +5406,7 @@ conflict.go:
   it: Continua
   pl: Kontynuuj
   uk: Продовжити
+  fa: ادامه
 conflict.said_all:
   en: "Set to %{choice}: %{count}. Press %{go} to start"
   zh-TW: "%{count} 項已設為「%{choice}」，按「%{go}」開始"
@@ -5106,6 +5423,7 @@ conflict.said_all:
   it: "Impostati su “%{choice}”: %{count}. Premi %{go} per iniziare"
   pl: "Ustawiono „%{choice}”: %{count}. Naciśnij „%{go}”, aby rozpocząć"
   uk: "Вибрано «%{choice}»: %{count}. Натисніть «%{go}», щоб почати"
+  fa: "تنظیم‌شده روی %{choice}: %{count}. برای شروع %{go} را فشار دهید"
 conflict.list:
   en: "Items whose names are taken"
   zh-TW: "名稱已被使用的項目"
@@ -5122,6 +5440,7 @@ conflict.list:
   it: Elementi i cui nomi sono già in uso
   pl: Elementy, których nazwy są zajęte
   uk: Елементи із зайнятими іменами
+  fa: مواردی که نامشان از قبل وجود دارد
 conflict.incoming:
   en: "This item: %{details}"
   zh-TW: "這個項目：%{details}"
@@ -5138,6 +5457,7 @@ conflict.incoming:
   it: "Questo elemento: %{details}"
   pl: "Ten element: %{details}"
   uk: "Цей елемент: %{details}"
+  fa: "این مورد: %{details}"
 conflict.existing:
   en: "Already there: %{details}"
   zh-TW: "已有的：%{details}"
@@ -5154,6 +5474,7 @@ conflict.existing:
   it: "Già presente: %{details}"
   pl: "Już tam jest: %{details}"
   uk: "Уже там: %{details}"
+  fa: "موجود در مقصد: %{details}"
 conflict.folder:
   en: "Folder"
   zh-TW: "資料夾"
@@ -5170,6 +5491,7 @@ conflict.folder:
   it: Cartella
   pl: Folder
   uk: Папка
+  fa: پوشه
 conflict.newer:
   en: "Newer"
   zh-TW: "較新"
@@ -5186,6 +5508,7 @@ conflict.newer:
   it: Più recente
   pl: Nowszy
   uk: Новіший
+  fa: جدیدتر
 elevate.title_copy:
   en: "Copying to “%{place}” needs administrator permission"
   zh-TW: "複製到「%{place}」需要系統管理員權限"
@@ -5202,6 +5525,7 @@ elevate.title_copy:
   it: La copia in “%{place}” richiede l’autorizzazione di un amministratore
   pl: Kopiowanie do „%{place}” wymaga uprawnień administratora
   uk: Для копіювання до «%{place}» потрібен дозвіл адміністратора
+  fa: کپی به «%{place}» به مجوز مدیر نیاز دارد
 elevate.title_move:
   en: "Moving to “%{place}” needs administrator permission"
   zh-TW: "移動到「%{place}」需要系統管理員權限"
@@ -5218,6 +5542,7 @@ elevate.title_move:
   it: Lo spostamento in “%{place}” richiede l’autorizzazione di un amministratore
   pl: Przenoszenie do „%{place}” wymaga uprawnień administratora
   uk: Для переміщення до «%{place}» потрібен дозвіл адміністратора
+  fa: انتقال به «%{place}» به مجوز مدیر نیاز دارد
 elevate.title_delete:
   en: "Deleting “%{name}” needs administrator permission"
   zh-TW: "刪除「%{name}」需要系統管理員權限"
@@ -5234,6 +5559,7 @@ elevate.title_delete:
   it: L’eliminazione di “%{name}” richiede l’autorizzazione di un amministratore
   pl: Usunięcie „%{name}” wymaga uprawnień administratora
   uk: Для видалення «%{name}» потрібен дозвіл адміністратора
+  fa: حذف «%{name}» به مجوز مدیر نیاز دارد
 elevate.title_delete_many:
   en: "Deleting %{count} items needs administrator permission"
   zh-TW: "刪除 %{count} 個項目需要系統管理員權限"
@@ -5250,6 +5576,7 @@ elevate.title_delete_many:
   it: L’eliminazione di %{count} elementi richiede l’autorizzazione di un amministratore
   pl: "Usunięcie elementów wymaga uprawnień administratora (liczba: %{count})"
   uk: Для видалення елементів (%{count}) потрібен дозвіл адміністратора
+  fa: حذف %{count} مورد به مجوز مدیر نیاز دارد
 elevate.title_rename:
   en: "Renaming “%{name}” needs administrator permission"
   zh-TW: "重新命名「%{name}」需要系統管理員權限"
@@ -5266,6 +5593,7 @@ elevate.title_rename:
   it: La ridenominazione di “%{name}” richiede l’autorizzazione di un amministratore
   pl: Zmiana nazwy „%{name}” wymaga uprawnień administratora
   uk: Для перейменування «%{name}» потрібен дозвіл адміністратора
+  fa: تغییر نام «%{name}» به مجوز مدیر نیاز دارد
 elevate.title_rename_many:
   en: "Renaming %{count} items needs administrator permission"
   zh-TW: "重新命名 %{count} 個項目需要系統管理員權限"
@@ -5282,6 +5610,7 @@ elevate.title_rename_many:
   it: La ridenominazione di %{count} elementi richiede l’autorizzazione di un amministratore
   pl: "Zmiana nazw elementów wymaga uprawnień administratora (liczba: %{count})"
   uk: Для перейменування елементів (%{count}) потрібен дозвіл адміністратора
+  fa: تغییر نام %{count} مورد به مجوز مدیر نیاز دارد
 elevate.title_new_folder:
   en: "Creating a folder in “%{place}” needs administrator permission"
   zh-TW: "在「%{place}」中新增資料夾需要系統管理員權限"
@@ -5298,6 +5627,7 @@ elevate.title_new_folder:
   it: La creazione di una cartella in “%{place}” richiede l’autorizzazione di un amministratore
   pl: Utworzenie folderu w „%{place}” wymaga uprawnień administratora
   uk: Для створення папки в «%{place}» потрібен дозвіл адміністратора
+  fa: ایجاد پوشه در «%{place}» به مجوز مدیر نیاز دارد
 elevate.title_new_file:
   en: "Creating a file in “%{place}” needs administrator permission"
   zh-TW: "在「%{place}」中新增檔案需要系統管理員權限"
@@ -5314,6 +5644,7 @@ elevate.title_new_file:
   it: La creazione di un file in “%{place}” richiede l’autorizzazione di un amministratore
   pl: Utworzenie pliku w „%{place}” wymaga uprawnień administratora
   uk: Для створення файлу в «%{place}» потрібен дозвіл адміністратора
+  fa: ایجاد فایل در «%{place}» به مجوز مدیر نیاز دارد
 elevate.waiting_one:
   en: "1 item waiting · %{done} done"
   zh-TW: "%{count} 個項目等待中 · 已完成 %{done} 個"
@@ -5330,6 +5661,7 @@ elevate.waiting_one:
   it: 1 elemento in attesa · %{done} completati
   pl: "1 element oczekuje · gotowe: %{done}"
   uk: "1 елемент очікує · виконано: %{done}"
+  fa: "%{count} مورد در انتظار · %{done} انجام شده"
 elevate.waiting_other:
   en: "%{count} items waiting · %{done} done"
   zh-TW: "%{count} 個項目等待中 · 已完成 %{done} 個"
@@ -5346,6 +5678,7 @@ elevate.waiting_other:
   it: "%{count} elementi in attesa · %{done} completati"
   pl: "Elementy oczekujące: %{count} · gotowe: %{done}"
   uk: "Очікує елементів: %{count} · виконано: %{done}"
+  fa: "%{count} مورد در انتظار · %{done} انجام شده"
 elevate.items_waiting_one:
   en: "1 item waiting"
   zh-TW: "%{count} 個項目等待中"
@@ -5362,6 +5695,7 @@ elevate.items_waiting_one:
   it: 1 elemento in attesa
   pl: 1 element oczekuje
   uk: 1 елемент очікує
+  fa: "%{count} مورد در انتظار"
 elevate.items_waiting_other:
   en: "%{count} items waiting"
   zh-TW: "%{count} 個項目等待中"
@@ -5378,6 +5712,7 @@ elevate.items_waiting_other:
   it: "%{count} elementi in attesa"
   pl: "Elementy oczekujące: %{count}"
   uk: "Очікує елементів: %{count}"
+  fa: "%{count} مورد در انتظار"
 elevate.not_approved:
   en: "Not approved. Nothing was changed."
   zh-TW: "未獲同意，沒有做任何變更。"
@@ -5394,6 +5729,7 @@ elevate.not_approved:
   it: Non approvato. Non è stato modificato nulla.
   pl: Nie zatwierdzono. Nic nie zostało zmienione.
   uk: Не схвалено. Нічого не змінено.
+  fa: تأیید نشد. هیچ تغییری انجام نشد.
 elevate.skip:
   en: "Skip"
   zh-TW: "略過"
@@ -5410,6 +5746,7 @@ elevate.skip:
   it: Salta
   pl: Pomiń
   uk: Пропустити
+  fa: رد شدن
 elevate.continue:
   en: "Continue"
   zh-TW: "繼續"
@@ -5426,6 +5763,7 @@ elevate.continue:
   it: Continua
   pl: Kontynuuj
   uk: Продовжити
+  fa: ادامه
 elevate.no_prompt:
   en: "This system can't ask for administrator permission (pkexec or a polkit authentication agent is missing)"
   zh-TW: "這個系統無法要求系統管理員權限（缺少 pkexec 或 polkit 驗證代理程式）"
@@ -5442,6 +5780,7 @@ elevate.no_prompt:
   it: Questo sistema non può richiedere l’autorizzazione di un amministratore (manca pkexec o un agente di autenticazione polkit)
   pl: Ten system nie może poprosić o uprawnienia administratora (brakuje pkexec lub agenta uwierzytelniania polkit)
   uk: Ця система не може запитати дозвіл адміністратора (бракує pkexec або агента автентифікації polkit)
+  fa: این سیستم نمی‌تواند مجوز مدیر درخواست کند (pkexec یا عامل احراز هویت polkit موجود نیست)
 elevate.not_here:
   en: "Administrator permission doesn't reach here: it is on a network share or a mounted remote place, or one is mounted inside it"
   zh-TW: "系統管理員權限無法用在這裡：它位於網路共用資料夾或掛載的遠端位置，或其中掛載了這類位置"
@@ -5458,6 +5797,7 @@ elevate.not_here:
   it: "L’autorizzazione di amministratore non vale qui: si tratta di una condivisione di rete o di una posizione remota montata, oppure ne contiene una"
   pl: "Uprawnienia administratora nie sięgają tutaj: to udział sieciowy lub zamontowana lokalizacja zdalna albo jest taka zamontowana w środku"
   uk: "Дозвіл адміністратора сюди не поширюється: це мережева спільна папка, підключене віддалене розташування або в ньому підключено таке розташування"
+  fa: "مجوز مدیر به اینجا دسترسی ندارد: این مسیر روی اشتراک شبکه یا مکان دوردست متصل‌شده قرار دارد، یا چنین مکانی درون آن متصل است"
 elevate.abandoned:
   en: "The operation running as administrator didn't stop when cancelled; Arke stopped waiting for it, and it may still finish"
   zh-TW: "以系統管理員身分執行的作業在取消後沒有停止；Arke 已不再等待，它仍可能完成"
@@ -5474,6 +5814,7 @@ elevate.abandoned:
   it: L’operazione eseguita come amministratore non si è fermata dopo l’annullamento; Arke ha smesso di attenderla e potrebbe comunque terminare
   pl: Operacja uruchomiona jako administrator nie zatrzymała się po anulowaniu; Arke przestał na nią czekać, a ona może jeszcze się zakończyć
   uk: Операція, що виконувалася від імені адміністратора, не зупинилася після скасування; Arke більше не чекає на неї, і вона ще може завершитися
+  fa: عملیات در حال اجرا با دسترسی مدیر پس از لغو متوقف نشد؛ Arke دیگر منتظر آن نمی‌ماند، اما ممکن است همچنان به پایان برسد
 elevate.polkit_description:
   en: "Change files as administrator in Arke"
   zh-TW: "在 Arke 中以系統管理員身分變更檔案"
@@ -5490,6 +5831,7 @@ elevate.polkit_description:
   it: Modifica file come amministratore in Arke
   pl: Zmieniaj pliki jako administrator w Arke
   uk: Змінювати файли від імені адміністратора в Arke
+  fa: تغییر فایل‌ها با دسترسی مدیر در Arke
 elevate.polkit_message:
   en: "Arke needs administrator permission to change files that only an administrator may change"
   zh-TW: "Arke 需要系統管理員權限，才能變更只有系統管理員可以變更的檔案"
@@ -5506,3 +5848,4 @@ elevate.polkit_message:
   it: Arke richiede l’autorizzazione di un amministratore per modificare file che solo un amministratore può modificare
   pl: Arke potrzebuje uprawnień administratora, aby zmieniać pliki, które może zmieniać tylko administrator
   uk: Arke потрібен дозвіл адміністратора, щоб змінювати файли, які може змінювати лише адміністратор
+  fa: Arke برای تغییر فایل‌هایی که فقط مدیر اجازه تغییر آن‌ها را دارد به مجوز مدیر نیاز دارد

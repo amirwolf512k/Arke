@@ -22,6 +22,7 @@ sidebar.this_pc:
   it: Questo PC
   pl: Ten komputer
   uk: Цей ПК
+  fa: این رایانه
 sidebar.collapse:
   en: Collapse sidebar
   zh-TW: 收合側邊欄
@@ -38,6 +39,7 @@ sidebar.collapse:
   it: Comprimi barra laterale
   pl: Zwiń pasek boczny
   uk: Згорнути бічну панель
+  fa: جمع کردن نوار کناری
 sidebar.peek_on:
   en: Open the sidebar when the pointer rests at the window's left edge
   zh-TW: 滑鼠停在視窗左緣時展開側邊欄
@@ -54,6 +56,7 @@ sidebar.peek_on:
   it: Apri la barra laterale quando il puntatore si ferma sul bordo sinistro della finestra
   pl: Otwieraj pasek boczny, gdy wskaźnik spoczywa przy lewej krawędzi okna
   uk: Розгортати бічну панель, коли вказівник зупиняється біля лівого краю вікна
+  fa: باز کردن نوار کناری هنگام قرار گرفتن نشانگر روی لبه چپ پنجره
 sidebar.peek_off:
   en: Don't open the sidebar when the pointer rests at the window's left edge
   zh-TW: 滑鼠停在視窗左緣時不要展開側邊欄
@@ -70,6 +73,7 @@ sidebar.peek_off:
   it: Non aprire la barra laterale quando il puntatore si ferma sul bordo sinistro della finestra
   pl: Nie otwieraj paska bocznego, gdy wskaźnik spoczywa przy lewej krawędzi okna
   uk: Не розгортати бічну панель, коли вказівник зупиняється біля лівого краю вікна
+  fa: باز نکردن نوار کناری هنگام قرار گرفتن نشانگر روی لبه چپ پنجره
 sidebar.expand:
   en: Expand sidebar
   zh-TW: 展開側邊欄
@@ -86,6 +90,7 @@ sidebar.expand:
   it: Espandi barra laterale
   pl: Rozwiń pasek boczny
   uk: Розгорнути бічну панель
+  fa: گسترش نوار کناری
 sidebar.tabs:
   en: Tabs
   zh-TW: 分頁
@@ -102,6 +107,7 @@ sidebar.tabs:
   it: Schede
   pl: Karty
   uk: Вкладки
+  fa: تب‌ها
 sidebar.new_tab:
   en: New tab
   zh-TW: 新分頁
@@ -118,6 +124,7 @@ sidebar.new_tab:
   it: Nuova scheda
   pl: Nowa karta
   uk: Нова вкладка
+  fa: تب جدید
 sidebar.tile_tooltip:
   en: "%{path} (middle-click opens a new tab)"
   zh-TW: "%{path}（中鍵在新分頁開啟）"
@@ -134,6 +141,7 @@ sidebar.tile_tooltip:
   it: "%{path} (il clic con il pulsante centrale apre una nuova scheda)"
   pl: "%{path} (kliknięcie środkowym przyciskiem otwiera nową kartę)"
   uk: "%{path} (клацання середньою кнопкою відкриває нову вкладку)"
+  fa: "%{path} (کلیک وسط در تب جدید باز می‌کند)"
 sidebar.search_network:
   en: "Include in PC search"
   zh-TW: "加入整台電腦搜尋"
@@ -150,6 +158,7 @@ sidebar.search_network:
   it: Includi nella ricerca nel PC
   pl: Uwzględnij w wyszukiwaniu na komputerze
   uk: Включити до пошуку на цьому ПК
+  fa: شامل شدن در جستجوی رایانه
 sidebar.unsearch_network:
   en: "Exclude from PC search"
   zh-TW: "從整台電腦搜尋排除"
@@ -166,6 +175,7 @@ sidebar.unsearch_network:
   it: Escludi dalla ricerca nel PC
   pl: Wyklucz z wyszukiwania na komputerze
   uk: Виключити з пошуку на цьому ПК
+  fa: مستثنی کردن از جستجوی رایانه
 sidebar.add_location:
   en: Add network location…
   zh-TW: 新增網路位置…
@@ -182,6 +192,7 @@ sidebar.add_location:
   it: Aggiungi posizione di rete…
   pl: Dodaj lokalizację sieciową…
   uk: Додати мережеве розташування…
+  fa: افزودن مکان شبکه…
 # ─── Ctrl+T
 palette.placeholder:
   en: Type a folder or path, or > for commands
@@ -199,6 +210,7 @@ palette.placeholder:
   it: Digita una cartella o un percorso, oppure > per i comandi
   pl: Wpisz folder lub ścieżkę albo > dla poleceń
   uk: Введіть папку чи шлях або > для команд
+  fa: نام پوشه یا مسیر را تایپ کنید، یا > را برای دستورات بزنید
 palette.current:
   en: New tab here
   zh-TW: 在目前的資料夾開新分頁
@@ -215,6 +227,7 @@ palette.current:
   it: Nuova scheda qui
   pl: Nowa karta tutaj
   uk: Нова вкладка тут
+  fa: تب جدید اینجا
 palette.typed:
   en: Go to this path
   zh-TW: 前往這個路徑
@@ -231,6 +244,7 @@ palette.typed:
   it: Vai a questo percorso
   pl: Przejdź do tej ścieżki
   uk: Перейти за цим шляхом
+  fa: رفتن به این مسیر
 palette.tab:
   en: Switch to tab
   zh-TW: "切換到分頁"
@@ -247,6 +261,7 @@ palette.tab:
   it: Passa alla scheda
   pl: Przełącz na kartę
   uk: Перейти до вкладки
+  fa: جابه‌جایی به تب
 palette.recent:
   en: Recent
   zh-TW: 最近
@@ -263,6 +278,7 @@ palette.recent:
   it: Recenti
   pl: Ostatnio używane
   uk: Недавні
+  fa: اخیر
 palette.place:
   en: Place
   zh-TW: 常用位置
@@ -279,6 +295,7 @@ palette.place:
   it: Posizione
   pl: Lokalizacja
   uk: Розташування
+  fa: مکان
 palette.no_match:
   en: "No matching places; type a full path to go there"
   zh-TW: "沒有符合的位置；輸入完整路徑可以直接前往"
@@ -295,6 +312,7 @@ palette.no_match:
   it: Nessuna posizione corrispondente; digita un percorso completo per andarci
   pl: Brak pasujących lokalizacji; wpisz pełną ścieżkę, aby tam przejść
   uk: Немає відповідних розташувань; введіть повний шлях, щоб перейти до нього
+  fa: مکان مطابقی پیدا نشد؛ برای رفتن به آنجا مسیر کامل را تایپ کنید
 palette.hint_open:
   en: Open in new tab
   zh-TW: 開新分頁
@@ -311,6 +329,7 @@ palette.hint_open:
   it: Apri in una nuova scheda
   pl: Otwórz w nowej karcie
   uk: Відкрити в новій вкладці
+  fa: باز کردن در تب جدید
 palette.hint_split:
   en: "Open side by side"
   zh-TW: "並排開啟"
@@ -327,6 +346,7 @@ palette.hint_split:
   it: Apri affiancato
   pl: Otwórz obok siebie
   uk: Відкрити поруч
+  fa: باز کردن در کنار هم
 palette.find_files_hint:
   en: "Find files: search box at the top right"
   zh-TW: 找檔案：右上角的搜尋框
@@ -343,6 +363,7 @@ palette.find_files_hint:
   it: "Trova file: casella di ricerca in alto a destra"
   pl: "Znajdź pliki: pole wyszukiwania w prawym górnym rogu"
   uk: "Пошук файлів: поле пошуку вгорі праворуч"
+  fa: "یافتن فایل‌ها: کادر جستجو در بالا سمت راست"
 palette.hint_close:
   en: Close
   zh-TW: 關閉
@@ -359,6 +380,7 @@ palette.hint_close:
   it: Chiudi
   pl: Zamknij
   uk: Закрити
+  fa: بستن
 # ─── Sidebar：釘選、最愛、右鍵選單
 sidebar.favorites:
   en: Favorites
@@ -376,6 +398,7 @@ sidebar.favorites:
   it: Preferiti
   pl: Ulubione
   uk: Вибране
+  fa: علاقه‌مندی‌ها
 sidebar.hide_section:
   en: Hide
   zh-TW: 隱藏
@@ -392,6 +415,7 @@ sidebar.hide_section:
   it: Nascondi
   pl: Ukryj
   uk: Приховати
+  fa: پنهان کردن
 # A drive or a folder of This PC taken off the sidebar on its own (#670); "Show hidden items"
 # brings it back. Home and the path bar still list it.
 sidebar.hide_place:
@@ -410,6 +434,7 @@ sidebar.hide_place:
   it: Nascondi dalla barra laterale
   pl: Ukryj na pasku bocznym
   uk: Приховати з бічної панелі
+  fa: پنهان کردن از نوار کناری
 sidebar.pinned_hint:
   en: "Right-click a folder › Add to favorites"
   zh-TW: 在資料夾上按右鍵 →「加入最愛」
@@ -426,6 +451,7 @@ sidebar.pinned_hint:
   it: Fai clic con il pulsante destro su una cartella › Aggiungi ai preferiti
   pl: Kliknij folder prawym przyciskiem › Dodaj do ulubionych
   uk: Клацніть папку правою кнопкою › Додати до вибраного
+  fa: کلیک راست روی پوشه › افزودن به علاقه‌مندی‌ها
 sidebar.open_in_new_tab:
   en: Open in new tab
   zh-TW: 在新分頁開啟
@@ -442,6 +468,7 @@ sidebar.open_in_new_tab:
   it: Apri in una nuova scheda
   pl: Otwórz w nowej karcie
   uk: Відкрити в новій вкладці
+  fa: باز کردن در تب جدید
 sidebar.move_to_list:
   en: Move to the list below
   zh-TW: 移到下面的清單
@@ -458,6 +485,7 @@ sidebar.move_to_list:
   it: Sposta nell’elenco sottostante
   pl: Przenieś na listę poniżej
   uk: Перемістити до списку нижче
+  fa: انتقال به فهرست پایین
 sidebar.move_to_tiles:
   en: Move to the tiles
   zh-TW: 移到方塊
@@ -474,6 +502,7 @@ sidebar.move_to_tiles:
   it: Sposta nelle tessere
   pl: Przenieś do kafelków
   uk: Перемістити до плиток
+  fa: انتقال به کاشی‌ها
 sidebar.show_all_as_list:
   en: Show all as list
   zh-TW: 全部用清單顯示
@@ -490,6 +519,7 @@ sidebar.show_all_as_list:
   it: Mostra tutto come elenco
   pl: Pokaż wszystko jako listę
   uk: Показати все списком
+  fa: نمایش همه به‌صورت فهرست
 sidebar.pinned_to_list:
   en: "Tiles are full; added to the list below"
   zh-TW: "方塊已滿，已加入下方清單"
@@ -506,6 +536,7 @@ sidebar.pinned_to_list:
   it: "Le tessere sono piene: aggiunto all’elenco sottostante"
   pl: Kafelki są pełne; dodano do listy poniżej
   uk: Плитки заповнені; додано до списку нижче
+  fa: کاشی‌ها پر شده‌اند؛ به فهرست پایین افزوده شد
 sidebar.favorite_removed:
   en: "Removed from favorites"
   zh-TW: "已從最愛移除"
@@ -522,6 +553,7 @@ sidebar.favorite_removed:
   it: Rimosso dai preferiti
   pl: Usunięto z ulubionych
   uk: Вилучено з вибраного
+  fa: از علاقه‌مندی‌ها حذف شد
 sidebar.recycle_on_home:
   en: "The Recycle Bin is on the Home page now, next to the drives."
   zh-TW: "資源回收筒現在在首頁，就在磁碟旁邊。"
@@ -538,6 +570,7 @@ sidebar.recycle_on_home:
   it: Il Cestino ora è nella pagina Home, accanto alle unità.
   pl: Kosz jest teraz na stronie głównej, obok dysków.
   uk: Кошик тепер на Головній, поруч із дисками.
+  fa: سطل بازیافت اکنون در صفحه خانه، کنار درایوها قرار دارد.
 sidebar.duplicate_tab:
   en: Duplicate tab
   zh-TW: 複製分頁
@@ -554,6 +587,7 @@ sidebar.duplicate_tab:
   it: Duplica scheda
   pl: Duplikuj kartę
   uk: Дублювати вкладку
+  fa: تکثیر تب
 sidebar.close_other_tabs:
   en: Close other tabs
   zh-TW: 關閉其他分頁
@@ -570,6 +604,7 @@ sidebar.close_other_tabs:
   it: Chiudi le altre schede
   pl: Zamknij inne karty
   uk: Закрити інші вкладки
+  fa: بستن سایر تب‌ها
 sidebar.close_tabs_right:
   en: Close tabs to the right
   zh-TW: 關閉右側分頁
@@ -586,6 +621,7 @@ sidebar.close_tabs_right:
   it: Chiudi schede a destra
   pl: Zamknij karty po prawej
   uk: Закрити вкладки праворуч
+  fa: بستن تب‌های سمت راست
 sidebar.close_tabs_below:
   en: Close tabs below
   zh-TW: 關閉下方分頁
@@ -602,6 +638,7 @@ sidebar.close_tabs_below:
   it: Chiudi le schede sottostanti
   pl: Zamknij karty poniżej
   uk: Закрити вкладки нижче
+  fa: بستن تب‌های پایین
 sidebar.close_duplicate_tabs:
   en: Close duplicate tabs
   zh-TW: 關閉重複的分頁
@@ -618,6 +655,7 @@ sidebar.close_duplicate_tabs:
   it: Chiudi le schede duplicate
   pl: Zamknij zduplikowane karty
   uk: Закрити дубльовані вкладки
+  fa: بستن تب‌های تکراری
 sidebar.reopen_closed_tab:
   en: Reopen closed tab
   zh-TW: 重新開啟關閉的分頁
@@ -634,6 +672,7 @@ sidebar.reopen_closed_tab:
   it: Riapri scheda chiusa
   pl: Otwórz ponownie zamkniętą kartę
   uk: Повторно відкрити закриту вкладку
+  fa: بازگشایی تب بسته‌شده
 sidebar.drop_to_list:
   en: "Drop here to add to the list"
   zh-TW: "放到這裡以加入清單"
@@ -650,6 +689,7 @@ sidebar.drop_to_list:
   it: Rilascia qui per aggiungere all’elenco
   pl: Upuść tutaj, aby dodać do listy
   uk: Перетягніть сюди, щоб додати до списку
+  fa: برای افزودن به فهرست اینجا رها کنید
 sidebar.eject:
   en: Eject
   zh-TW: 退出
@@ -666,6 +706,7 @@ sidebar.eject:
   it: Espelli
   pl: Wysuń
   uk: Витягнути
+  fa: خارج کردن
 home.title:
   en: Home
   zh-TW: 首頁
@@ -682,6 +723,7 @@ home.title:
   it: Home
   pl: Strona główna
   uk: Головна
+  fa: خانه
 home.move_to_sidebar_list:
   en: Move to the list in the sidebar
   zh-TW: 移到側邊欄的清單
@@ -698,6 +740,7 @@ home.move_to_sidebar_list:
   it: Sposta nell’elenco della barra laterale
   pl: Przenieś na listę na pasku bocznym
   uk: Перемістити до списку в бічній панелі
+  fa: انتقال به فهرست در نوار کناری
 home.recent:
   en: Recent files
   zh-TW: 最近使用的檔案
@@ -714,6 +757,7 @@ home.recent:
   it: File recenti
   pl: Ostatnie pliki
   uk: Нещодавні файли
+  fa: فایل‌های اخیر
 home.drives:
   en: Drives
   zh-TW: 磁碟
@@ -730,6 +774,7 @@ home.drives:
   it: Dischi
   pl: Dyski
   uk: Диски
+  fa: درایوها
 home.network:
   en: Network locations
   zh-TW: 網路位置
@@ -746,6 +791,7 @@ home.network:
   it: Posizioni di rete
   pl: Lokalizacje sieci
   uk: Мережеві розташування
+  fa: مکان‌های شبکه
 home.just_now:
   en: Just now
   zh-TW: 剛剛
@@ -762,6 +808,7 @@ home.just_now:
   it: Proprio ora
   pl: Przed chwilą
   uk: Щойно
+  fa: همین الان
 home.minutes_ago_one:
   en: "%{count} minute ago"
   zh-TW: "%{count} 分鐘前"
@@ -778,6 +825,7 @@ home.minutes_ago_one:
   it: "%{count} minuto fa"
   pl: "%{count} minutę temu"
   uk: "%{count} хв тому"
+  fa: "%{count} دقیقه پیش"
 home.minutes_ago_other:
   en: "%{count} minutes ago"
   zh-TW: "%{count} 分鐘前"
@@ -794,6 +842,7 @@ home.minutes_ago_other:
   it: "%{count} minuti fa"
   pl: "%{count} min temu"
   uk: "%{count} хв тому"
+  fa: "%{count} دقیقه پیش"
 home.hours_ago_one:
   en: "%{count} hour ago"
   zh-TW: "%{count} 小時前"
@@ -810,6 +859,7 @@ home.hours_ago_one:
   it: "%{count} ora fa"
   pl: "%{count} godzinę temu"
   uk: "%{count} год тому"
+  fa: "%{count} ساعت پیش"
 home.hours_ago_other:
   en: "%{count} hours ago"
   zh-TW: "%{count} 小時前"
@@ -826,6 +876,7 @@ home.hours_ago_other:
   it: "%{count} ore fa"
   pl: "%{count} godz. temu"
   uk: "%{count} год тому"
+  fa: "%{count} ساعت پیش"
 home.yesterday:
   en: Yesterday
   zh-TW: 昨天
@@ -842,6 +893,7 @@ home.yesterday:
   it: Ieri
   pl: Wczoraj
   uk: Учора
+  fa: دیروز
 home.days_ago_one:
   en: "%{count} day ago"
   zh-TW: "%{count} 天前"
@@ -858,6 +910,7 @@ home.days_ago_one:
   it: "%{count} giorno fa"
   pl: "%{count} dzień temu"
   uk: "%{count} дн. тому"
+  fa: "%{count} روز پیش"
 home.days_ago_other:
   en: "%{count} days ago"
   zh-TW: "%{count} 天前"
@@ -874,6 +927,7 @@ home.days_ago_other:
   it: "%{count} giorni fa"
   pl: "%{count} dni temu"
   uk: "%{count} дн. тому"
+  fa: "%{count} روز پیش"
 home.loading:
   en: Loading…
   zh-TW: "載入中…"
@@ -890,6 +944,7 @@ home.loading:
   it: Caricamento…
   pl: Wczytywanie…
   uk: Завантаження…
+  fa: در حال بارگذاری…
 home.no_recent:
   en: No recent files yet
   zh-TW: 還沒有最近使用的檔案
@@ -906,6 +961,7 @@ home.no_recent:
   it: Ancora nessun file recente
   pl: Brak ostatnio używanych plików
   uk: Недавніх файлів ще немає
+  fa: هنوز فایل اخیری وجود ندارد
 home.nothing_shown:
   en: Nothing is shown on Home
   zh-TW: 首頁沒有顯示任何內容
@@ -922,6 +978,7 @@ home.nothing_shown:
   it: Nulla da mostrare in Home
   pl: Na stronie głównej nic nie jest pokazywane
   uk: На Головній нічого не показано
+  fa: چیزی در خانه نمایش داده نمی‌شود
 home.reveal:
   en: Show in folder
   zh-TW: 在資料夾中顯示
@@ -938,6 +995,7 @@ home.reveal:
   it: Mostra nella cartella
   pl: Pokaż w folderze
   uk: Показати в папці
+  fa: نمایش در پوشه
 home.space:
   en: "%{free} free of %{total}"
   zh-TW: 剩餘 %{free}，共 %{total}
@@ -954,6 +1012,7 @@ home.space:
   it: "%{free} liberi su %{total}"
   pl: "Wolne: %{free} z %{total}"
   uk: Вільно %{free} із %{total}
+  fa: "%{free} آزاد از %{total}"
 sidebar.close_tab:
   en: Close tab
   zh-TW: 關閉分頁
@@ -970,6 +1029,7 @@ sidebar.close_tab:
   it: Chiudi scheda
   pl: Zamknij kartę
   uk: Закрити вкладку
+  fa: بستن تب
 sidebar.scroll_tabs_left:
   en: Scroll tabs left
   zh-TW: 向左捲動分頁
@@ -986,6 +1046,7 @@ sidebar.scroll_tabs_left:
   it: Scorri le schede a sinistra
   pl: Przewiń karty w lewo
   uk: Прокрутити вкладки ліворуч
+  fa: اسکرول تب‌ها به چپ
 sidebar.scroll_tabs_right:
   en: Scroll tabs right
   zh-TW: 向右捲動分頁
@@ -1002,6 +1063,7 @@ sidebar.scroll_tabs_right:
   it: Scorri le schede a destra
   pl: Przewiń karty w prawo
   uk: Прокрутити вкладки праворуч
+  fa: اسکرول تب‌ها به راست
 sidebar.close_side:
   en: Close active side
   zh-TW: 關閉目前這一側
@@ -1018,6 +1080,7 @@ sidebar.close_side:
   it: Chiudi il lato attivo
   pl: Zamknij aktywną stronę
   uk: Закрити активну сторону
+  fa: بستن سمت فعال
 sidebar.unsplit:
   en: "Back to one pane"
   zh-TW: 取消分割
@@ -1034,6 +1097,7 @@ sidebar.unsplit:
   it: Torna a un solo riquadro
   pl: Wróć do jednego okienka
   uk: Повернутися до однієї панелі
+  fa: بازگشت به یک پنل
 # ─── Tab placement
 sidebar.tabs_to_top:
   en: Move tabs to the top
@@ -1051,6 +1115,7 @@ sidebar.tabs_to_top:
   it: Sposta le schede in alto
   pl: Przenieś karty na górę
   uk: Перемістити вкладки вгору
+  fa: انتقال تب‌ها به بالا
 sidebar.tabs_to_side:
   en: Move tabs to the sidebar
   zh-TW: 分頁改放到側邊欄
@@ -1067,6 +1132,7 @@ sidebar.tabs_to_side:
   it: Sposta le schede nella barra laterale
   pl: Przenieś karty na pasek boczny
   uk: Перемістити вкладки до бічної панелі
+  fa: انتقال تب‌ها به نوار کناری
 sidebar.network:
   en: Network
   zh-TW: 網路
@@ -1083,6 +1149,7 @@ sidebar.network:
   it: Rete
   pl: Sieć
   uk: Мережа
+  fa: شبکه
 sidebar.network_hint:
   en: Shared folders you open show up here
   zh-TW: "開啟過的共用資料夾會顯示在這裡"
@@ -1099,6 +1166,7 @@ sidebar.network_hint:
   it: Le cartelle condivise che apri compaiono qui
   pl: Otwarte foldery udostępnione pojawią się tutaj
   uk: Спільні папки, які ви відкриваєте, з’являться тут
+  fa: پوشه‌های اشتراکی که باز می‌کنید اینجا نمایش داده می‌شوند
 sidebar.share_label:
   en: "%{share} (%{server})"
   zh-TW: "%{share}（%{server}）"
@@ -1115,6 +1183,7 @@ sidebar.share_label:
   it: "%{share} (%{server})"
   pl: "%{share} (%{server})"
   uk: "%{share} (%{server})"
+  fa: "%{share} (%{server})"
 sidebar.map_drive:
   en: Map network drive…
   zh-TW: "連線網路磁碟機…"
@@ -1131,6 +1200,7 @@ sidebar.map_drive:
   it: Connetti unità di rete…
   pl: Mapuj dysk sieciowy…
   uk: Підключити мережевий диск…
+  fa: اتصال درایو شبکه…
 sidebar.disconnect_drive:
   en: Disconnect network drive
   zh-TW: "中斷網路磁碟機連線"
@@ -1147,6 +1217,7 @@ sidebar.disconnect_drive:
   it: Disconnetti unità di rete
   pl: Odłącz dysk sieciowy
   uk: Відключити мережевий диск
+  fa: قطع اتصال درایو شبکه
 sidebar.require_secure:
   en: "Require a secure connection"
   zh-TW: "改回只用加密連線"
@@ -1163,6 +1234,7 @@ sidebar.require_secure:
   it: Richiedi una connessione sicura
   pl: Wymagaj bezpiecznego połączenia
   uk: Вимагати захищене підключення
+  fa: نیاز به اتصال امن
 sidebar.forget_share:
   en: Remove from this list
   zh-TW: 從清單移除
@@ -1179,6 +1251,7 @@ sidebar.forget_share:
   it: Rimuovi da questo elenco
   pl: Usuń z tej listy
   uk: Вилучити з цього списку
+  fa: حذف از این فهرست
 palette.workspace:
   en: Workspace
   zh-TW: 工作區
@@ -1195,6 +1268,7 @@ palette.workspace:
   it: Area di lavoro
   pl: Obszar roboczy
   uk: Робоча область
+  fa: فضای کاری
 sidebar.pin_tab:
   en: Pin tab
   zh-TW: 釘選分頁
@@ -1211,6 +1285,7 @@ sidebar.pin_tab:
   it: Fissa scheda
   pl: Przypnij kartę
   uk: Закріпити вкладку
+  fa: سنجاق کردن تب
 sidebar.unpin_tab:
   en: Unpin tab
   zh-TW: 取消釘選分頁
@@ -1227,6 +1302,7 @@ sidebar.unpin_tab:
   it: Rimuovi scheda fissata
   pl: Odepnij kartę
   uk: Відкріпити вкладку
+  fa: برداشتن سنجاق تب
 sidebar.tab_pinned:
   en: Pinned
   zh-TW: 已釘選
@@ -1243,6 +1319,7 @@ sidebar.tab_pinned:
   it: Fissato
   pl: Przypięte
   uk: Закріплені
+  fa: سنجاق‌شده
 sidebar.add_favorite:
   en: Add to favorites
   zh-TW: 加入最愛
@@ -1259,6 +1336,7 @@ sidebar.add_favorite:
   it: Aggiungi ai preferiti
   pl: Dodaj do ulubionych
   uk: Додати до вибраного
+  fa: افزودن به علاقه‌مندی‌ها
 sidebar.follow_folder:
   en: Expand to open folder
   zh-TW: 展開到目前資料夾
@@ -1275,6 +1353,7 @@ sidebar.follow_folder:
   it: Espandi fino alla cartella aperta
   pl: Rozwiń do otwartego folderu
   uk: Розгорнути до відкритої папки
+  fa: گسترش تا پوشه باز
 # The section of the Windows folders that aren't favorites: Desktop, Downloads, Documents,
 # Pictures, Music, Videos (#1081).
 sidebar.add_back_defaults:
@@ -1293,6 +1372,7 @@ sidebar.add_back_defaults:
   it: Aggiungi di nuovo le cartelle predefinite
   pl: Dodaj z powrotem foldery domyślne
   uk: Повернути типові папки
+  fa: افزودن دوباره پوشه‌های پیش‌فرض
 sidebar.remove_favorite:
   en: Remove from favorites
   zh-TW: 從最愛移除
@@ -1309,6 +1389,7 @@ sidebar.remove_favorite:
   it: Rimuovi dai preferiti
   pl: Usuń z ulubionych
   uk: Вилучити з вибраного
+  fa: حذف از علاقه‌مندی‌ها
 sidebar.drop_to_pin_tab:
   en: Drop here to pin
   zh-TW: 放到這裡以釘選
@@ -1325,6 +1406,7 @@ sidebar.drop_to_pin_tab:
   it: Rilascia qui per fissare
   pl: Upuść tutaj, aby przypiąć
   uk: Перетягніть сюди, щоб закріпити
+  fa: برای سنجاق کردن اینجا رها کنید
 sidebar.close_all_tabs:
   en: Close all tabs
   zh-TW: 關閉所有分頁
@@ -1341,6 +1423,7 @@ sidebar.close_all_tabs:
   it: Chiudi tutte le schede
   pl: Zamknij wszystkie karty
   uk: Закрити всі вкладки
+  fa: بستن همه تب‌ها
 workspaces.title:
   en: Workspaces
   zh-TW: 工作區
@@ -1357,6 +1440,7 @@ workspaces.title:
   it: Aree di lavoro
   pl: Obszary robocze
   uk: Робочі області
+  fa: فضاهای کاری
 workspaces.intro:
   en: Save these tabs to come back to them later. Opening a workspace replaces the open tabs; pinned tabs stay.
   zh-TW: 儲存目前的分頁，之後隨時回來。開啟工作區會取代目前的分頁，釘選的分頁會保留。
@@ -1373,6 +1457,7 @@ workspaces.intro:
   it: Salva queste schede per tornarci più tardi. Aprire un’area di lavoro sostituisce le schede aperte; quelle fissate restano.
   pl: Zapisz te karty, aby później do nich wrócić. Otwarcie obszaru roboczego zastępuje otwarte karty; przypięte karty pozostają.
   uk: Збережіть ці вкладки, щоб повернутися до них пізніше. Відкриття робочої області замінює відкриті вкладки; закріплені вкладки лишаються.
+  fa: این تب‌ها را ذخیره کنید تا بعداً به آن‌ها برگردید. باز کردن یک فضای کاری جایگزین تب‌های باز می‌شود؛ تب‌های سنجاق‌شده باقی می‌مانند.
 workspaces.name_hint:
   en: Name
   zh-TW: 名稱
@@ -1389,6 +1474,7 @@ workspaces.name_hint:
   it: Nome
   pl: Nazwa
   uk: Ім’я
+  fa: نام
 workspaces.default_name:
   en: Workspace
   zh-TW: 工作區
@@ -1405,6 +1491,7 @@ workspaces.default_name:
   it: Area di lavoro
   pl: Obszar roboczy
   uk: Робоча область
+  fa: فضای کاری
 workspaces.save:
   en: Save
   zh-TW: 儲存
@@ -1421,6 +1508,7 @@ workspaces.save:
   it: Salva
   pl: Zapisz
   uk: Зберегти
+  fa: ذخیره
 workspaces.replace:
   en: Replace
   zh-TW: 取代
@@ -1437,6 +1525,7 @@ workspaces.replace:
   it: Sostituisci
   pl: Zamień
   uk: Замінити
+  fa: جایگزینی
 workspaces.saved:
   en: Saved
   zh-TW: 已儲存
@@ -1453,6 +1542,7 @@ workspaces.saved:
   it: Salvata
   pl: Zapisano
   uk: Збережено
+  fa: ذخیره شد
 workspaces.none:
   en: No saved workspaces yet
   zh-TW: 還沒有儲存的工作區
@@ -1469,6 +1559,7 @@ workspaces.none:
   it: Ancora nessuna area di lavoro salvata
   pl: Brak zapisanych obszarów roboczych
   uk: Збережених робочих областей ще немає
+  fa: هنوز فضای کاری ذخیره‌شده‌ای وجود ندارد
 workspaces.rename:
   en: Rename
   zh-TW: 重新命名
@@ -1485,6 +1576,7 @@ workspaces.rename:
   it: Rinomina
   pl: Zmień nazwę
   uk: Перейменувати
+  fa: تغییر نام
 workspaces.delete:
   en: Delete
   zh-TW: 刪除
@@ -1501,6 +1593,7 @@ workspaces.delete:
   it: Elimina
   pl: Usuń
   uk: Видалити
+  fa: حذف
 workspaces.deleted:
   en: Deleted workspace “%{name}”
   zh-TW: 已刪除工作區「%{name}」
@@ -1517,6 +1610,7 @@ workspaces.deleted:
   it: Area di lavoro “%{name}” eliminata
   pl: Usunięto obszar roboczy „%{name}”
   uk: Видалено робочу область «%{name}»
+  fa: فضای کاری «%{name}» حذف شد
 workspaces.name_empty:
   en: Type a name
   zh-TW: 請輸入名稱
@@ -1533,6 +1627,7 @@ workspaces.name_empty:
   it: Digita un nome
   pl: Wpisz nazwę
   uk: Введіть ім’я
+  fa: یک نام تایپ کنید
 workspaces.name_taken:
   en: Another workspace has this name
   zh-TW: 已有同名的工作區
@@ -1549,6 +1644,7 @@ workspaces.name_taken:
   it: Un’altra area di lavoro ha questo nome
   pl: Inny obszar roboczy ma tę nazwę
   uk: Робоча область з таким іменем уже є
+  fa: فضای کاری دیگری با این نام وجود دارد
 workspaces.tabs_one:
   en: 1 tab
   zh-TW: "%{count} 個分頁"
@@ -1565,6 +1661,7 @@ workspaces.tabs_one:
   it: 1 scheda
   pl: 1 karta
   uk: 1 вкладка
+  fa: "%{count} تب"
 workspaces.tabs_other:
   en: "%{count} tabs"
   zh-TW: "%{count} 個分頁"
@@ -1581,6 +1678,7 @@ workspaces.tabs_other:
   it: "%{count} schede"
   pl: "Karty: %{count}"
   uk: "Вкладки: %{count}"
+  fa: "%{count} تب"
 workspaces.tabs_split_one:
   en: "1 tab, %{panes} panes"
   zh-TW: "%{count} 個分頁，%{panes} 個窗格"
@@ -1597,6 +1695,7 @@ workspaces.tabs_split_one:
   it: 1 scheda, %{panes} riquadri
   pl: "1 karta, okienka: %{panes}"
   uk: "1 вкладка, панелі: %{panes}"
+  fa: "%{count} تب، %{panes} پنل"
 workspaces.tabs_split_other:
   en: "%{count} tabs, %{panes} panes"
   zh-TW: "%{count} 個分頁，%{panes} 個窗格"
@@ -1613,6 +1712,7 @@ workspaces.tabs_split_other:
   it: "%{count} schede, %{panes} riquadri"
   pl: "Karty: %{count}, okienka: %{panes}"
   uk: "Вкладки: %{count}, панелі: %{panes}"
+  fa: "%{count} تب، %{panes} پنل"
 workspaces.save_tabs:
   en: "Save tabs as workspace…"
   zh-TW: "將分頁儲存為工作區…"
@@ -1629,6 +1729,7 @@ workspaces.save_tabs:
   it: Salva schede come area di lavoro…
   pl: Zapisz karty jako obszar roboczy…
   uk: Зберегти вкладки як робочу область…
+  fa: ذخیره تب‌ها به‌عنوان فضای کاری…
 workspaces.more:
   en: "More workspaces…"
   zh-TW: "更多工作區…"
@@ -1645,6 +1746,7 @@ workspaces.more:
   it: Altre aree di lavoro…
   pl: Więcej obszarów roboczych…
   uk: Інші робочі області…
+  fa: فضاهای کاری بیشتر…
 workspaces.update:
   en: "Update with current tabs"
   zh-TW: "用目前的分頁更新"
@@ -1661,6 +1763,7 @@ workspaces.update:
   it: Aggiorna con le schede correnti
   pl: Aktualizuj za pomocą bieżących kart
   uk: Оновити за поточними вкладками
+  fa: به‌روزرسانی با تب‌های فعلی
 workspaces.updated:
   en: "Updated workspace “%{name}” with the current tabs"
   zh-TW: "已用目前的分頁更新工作區「%{name}」"
@@ -1677,6 +1780,7 @@ workspaces.updated:
   it: Area di lavoro “%{name}” aggiornata con le schede correnti
   pl: Zaktualizowano obszar roboczy „%{name}” za pomocą bieżących kart
   uk: Робочу область «%{name}» оновлено за поточними вкладками
+  fa: فضای کاری «%{name}» با تب‌های فعلی به‌روزرسانی شد
 # The name offered for the open tabs: the first tab's folder and how many tabs come with it
 # ("Downloads + 2").
 workspaces.name_more:
@@ -1695,6 +1799,7 @@ workspaces.name_more:
   it: "%{name} + %{count}"
   pl: "%{name} + %{count}"
   uk: "%{name} + %{count}"
+  fa: "%{name} + %{count}"
 # ─── Screen reader names (read out, never shown)
 a11y.sidebar:
   en: Navigation pane
@@ -1712,6 +1817,7 @@ a11y.sidebar:
   it: Riquadro di spostamento
   pl: Okienko nawigacji
   uk: Область переходів
+  fa: پنل ناوبری
 a11y.address:
   en: Address
   zh-TW: 網址列
@@ -1728,6 +1834,7 @@ a11y.address:
   it: Indirizzo
   pl: Adres
   uk: Адреса
+  fa: آدرس
 a11y.toolbar:
   en: Command bar
   zh-TW: 命令列
@@ -1744,6 +1851,7 @@ a11y.toolbar:
   it: Barra dei comandi
   pl: Pasek poleceń
   uk: Панель команд
+  fa: نوار فرمان
 a11y.context_menu:
   en: Context menu
   zh-TW: 右鍵選單
@@ -1760,6 +1868,7 @@ a11y.context_menu:
   it: Menu di scelta rapida
   pl: Menu kontekstowe
   uk: Контекстне меню
+  fa: منوی زمینه
 a11y.results:
   en: Results
   zh-TW: 結果
@@ -1776,6 +1885,7 @@ a11y.results:
   it: Risultati
   pl: Wyniki
   uk: Результати
+  fa: نتایج
 a11y.subfolders_of:
   en: "Subfolders of %{name}"
   zh-TW: "%{name} 的子資料夾"
@@ -1792,6 +1902,7 @@ a11y.subfolders_of:
   it: Sottocartelle di %{name}
   pl: "Podfoldery: %{name}"
   uk: Вкладені папки «%{name}»
+  fa: زیرپوشه‌های %{name}
 a11y.subfolders:
   en: Subfolders
   zh-TW: 子資料夾
@@ -1808,6 +1919,7 @@ a11y.subfolders:
   it: Sottocartelle
   pl: Podfoldery
   uk: Вкладені папки
+  fa: زیرپوشه‌ها
 a11y.roots:
   en: Drives and places
   zh-TW: 磁碟機與位置
@@ -1824,6 +1936,7 @@ a11y.roots:
   it: Unità e percorsi
   pl: Dyski i lokalizacje
   uk: Диски та розташування
+  fa: درایوها و مکان‌ها
 a11y.more_folders:
   en: Hidden levels
   zh-TW: 隱藏的層級
@@ -1840,6 +1953,7 @@ a11y.more_folders:
   it: Livelli nascosti
   pl: Ukryte poziomy
   uk: Приховані рівні
+  fa: سطوح پنهان
 a11y.position:
   en: "%{position} of %{count}"
   zh-TW: "第 %{position} 個，共 %{count} 個"
@@ -1856,6 +1970,7 @@ a11y.position:
   it: "%{position} di %{count}"
   pl: "%{position} z %{count}"
   uk: "%{position} із %{count}"
+  fa: "%{position} از %{count}"
 a11y.clear_filter:
   en: Clear
   zh-TW: 清除
@@ -1872,6 +1987,7 @@ a11y.clear_filter:
   it: Cancella
   pl: Wyczyść
   uk: Очистити
+  fa: پاک کردن
 a11y.select_item:
   en: Select
   zh-TW: 選取
@@ -1888,6 +2004,7 @@ a11y.select_item:
   it: Seleziona
   pl: Wybierz
   uk: Виділити
+  fa: انتخاب
 # ─── Command palette (Ctrl+Shift+P) and Settings > Keyboard shortcuts
 palette.hint_run:
   en: Run
@@ -1905,6 +2022,7 @@ palette.hint_run:
   it: Esegui
   pl: Uruchom
   uk: Запустити
+  fa: اجرا
 cmd.command_palette:
   en: Show all commands
   zh-TW: 顯示所有命令
@@ -1921,6 +2039,7 @@ cmd.command_palette:
   it: Mostra tutti i comandi
   pl: Pokaż wszystkie polecenia
   uk: Показати всі команди
+  fa: نمایش همه دستورات
 cmd.go_to_folder:
   en: Go to folder
   zh-TW: 前往資料夾
@@ -1937,6 +2056,7 @@ cmd.go_to_folder:
   it: Vai alla cartella
   pl: Przejdź do folderu
   uk: Перейти до папки
+  fa: رفتن به پوشه
 cmd.new_tab:
   en: New tab
   zh-TW: 新增分頁
@@ -1953,6 +2073,7 @@ cmd.new_tab:
   it: Nuova scheda
   pl: Nowa karta
   uk: Нова вкладка
+  fa: تب جدید
 cmd.duplicate_tab:
   en: Duplicate tab
   zh-TW: 複製分頁
@@ -1969,6 +2090,7 @@ cmd.duplicate_tab:
   it: Duplica scheda
   pl: Duplikuj kartę
   uk: Дублювати вкладку
+  fa: تکثیر تب
 cmd.open_terminal:
   en: Open in Terminal
   zh-TW: 在終端機開啟
@@ -1985,6 +2107,7 @@ cmd.open_terminal:
   it: Apri nel Terminale
   pl: Otwórz w terminalu
   uk: Відкрити в терміналі
+  fa: باز کردن در ترمینال
 cmd.new_window:
   en: New window
   zh-TW: 新增視窗
@@ -2001,6 +2124,7 @@ cmd.new_window:
   it: Nuova finestra
   pl: Nowe okno
   uk: Створити вікно
+  fa: پنجره جدید
 cmd.close_tab:
   en: Close tab
   zh-TW: 關閉分頁
@@ -2017,6 +2141,7 @@ cmd.close_tab:
   it: Chiudi scheda
   pl: Zamknij kartę
   uk: Закрити вкладку
+  fa: بستن تب
 cmd.reopen_closed_tab:
   en: Reopen closed tab
   zh-TW: 重新開啟已關閉的分頁
@@ -2033,6 +2158,7 @@ cmd.reopen_closed_tab:
   it: Riapri scheda chiusa
   pl: Otwórz ponownie zamkniętą kartę
   uk: Повторно відкрити закриту вкладку
+  fa: بازگشایی تب بسته‌شده
 cmd.next_tab:
   en: Next tab
   zh-TW: 下一個分頁
@@ -2049,6 +2175,7 @@ cmd.next_tab:
   it: Scheda successiva
   pl: Następna zakładka
   uk: Наступна вкладка
+  fa: تب بعدی
 cmd.prev_tab:
   en: Previous tab
   zh-TW: 上一個分頁
@@ -2065,6 +2192,7 @@ cmd.prev_tab:
   it: Scheda precedente
   pl: Poprzednia karta
   uk: Попередня вкладка
+  fa: تب قبلی
 cmd.toggle_sync_browsing:
   en: Synchronized browsing
   zh-TW: 同步瀏覽
@@ -2081,6 +2209,7 @@ cmd.toggle_sync_browsing:
   it: Esplorazione sincronizzata
   pl: Przeglądanie synchroniczne
   uk: Синхронний перегляд
+  fa: مرور همگام
 cmd.compare_folders:
   en: Compare folders
   zh-TW: 比較資料夾
@@ -2097,6 +2226,7 @@ cmd.compare_folders:
   it: Confronta cartelle
   pl: Porównaj foldery
   uk: Порівняти папки
+  fa: مقایسه پوشه‌ها
 cmd.toggle_sidebar:
   en: Collapse or expand the sidebar
   zh-TW: 收合或展開側邊欄
@@ -2113,6 +2243,7 @@ cmd.toggle_sidebar:
   it: Comprimi o espandi la barra laterale
   pl: Zwiń lub rozwiń pasek boczny
   uk: Згорнути або розгорнути бічну панель
+  fa: جمع یا گسترده کردن نوار کناری
 cmd.focus_next_region:
   en: Move to the next part of the window
   zh-TW: 移到視窗的下一個區域
@@ -2129,6 +2260,7 @@ cmd.focus_next_region:
   it: Vai alla parte successiva della finestra
   pl: Przejdź do następnej części okna
   uk: Перейти до наступної частини вікна
+  fa: انتقال به بخش بعدی پنجره
 cmd.focus_prev_region:
   en: Move to the previous part of the window
   zh-TW: 移到視窗的上一個區域
@@ -2145,6 +2277,7 @@ cmd.focus_prev_region:
   it: Vai alla parte precedente della finestra
   pl: Przejdź do poprzedniej części okna
   uk: Перейти до попередньої частини вікна
+  fa: انتقال به بخش قبلی پنجره
 cmd.open_workspaces:
   en: Workspaces
   zh-TW: 工作區
@@ -2161,6 +2294,7 @@ cmd.open_workspaces:
   it: Aree di lavoro
   pl: Obszary robocze
   uk: Робочі області
+  fa: فضاهای کاری
 cmd.open_settings:
   en: Settings
   zh-TW: 設定
@@ -2177,6 +2311,7 @@ cmd.open_settings:
   it: Impostazioni
   pl: Ustawienia
   uk: Налаштування
+  fa: تنظیمات
 cmd.open_setup_guide:
   en: Welcome page
   zh-TW: 歡迎頁
@@ -2193,6 +2328,7 @@ cmd.open_setup_guide:
   it: Pagina di benvenuto
   pl: Strona powitalna
   uk: Вітальна сторінка
+  fa: صفحه خوش‌آمدگویی
 cmd.edit_layout:
   en: Edit layout
   zh-TW: 編輯版面
@@ -2209,6 +2345,7 @@ cmd.edit_layout:
   it: Modifica layout
   pl: Edytuj układ
   uk: Редагувати макет
+  fa: ویرایش چیدمان
 cmd.read_status_line:
   en: Read status line
   zh-TW: 朗讀狀態列
@@ -2225,6 +2362,7 @@ cmd.read_status_line:
   it: Leggi la barra di stato
   pl: Odczytaj pasek stanu
   uk: Прочитати рядок стану
+  fa: خواندن نوار وضعیت
 status.nothing_to_read:
   en: Nothing to read here
   zh-TW: 這裡沒有可朗讀的狀態
@@ -2241,6 +2379,7 @@ status.nothing_to_read:
   it: Niente da leggere qui
   pl: Nie ma tu nic do odczytania
   uk: Тут нічого читати
+  fa: چیزی برای خواندن اینجا نیست
 cmd.go_up:
   en: Up one level
   zh-TW: 上一層
@@ -2257,6 +2396,7 @@ cmd.go_up:
   it: Livello superiore
   pl: W górę o jeden poziom
   uk: На рівень вище
+  fa: یک سطح بالاتر
 cmd.go_home:
   en: Go to Home
   zh-TW: 前往首頁
@@ -2273,6 +2413,7 @@ cmd.go_home:
   it: Vai a Home
   pl: Przejdź do strony głównej
   uk: Перейти на Головну
+  fa: رفتن به خانه
 cmd.go_back:
   en: Back
   zh-TW: 上一頁
@@ -2289,6 +2430,7 @@ cmd.go_back:
   it: Indietro
   pl: Wstecz
   uk: Назад
+  fa: عقب
 cmd.go_forward:
   en: Forward
   zh-TW: 下一頁
@@ -2305,6 +2447,7 @@ cmd.go_forward:
   it: Avanti
   pl: Naprzód
   uk: Вперед
+  fa: جلو
 cmd.focus_path_bar:
   en: Edit the path
   zh-TW: 編輯路徑
@@ -2321,6 +2464,7 @@ cmd.focus_path_bar:
   it: Modifica percorso
   pl: Edytuj ścieżkę
   uk: Редагувати шлях
+  fa: ویرایش مسیر
 cmd.focus_filter:
   en: Filter this folder
   zh-TW: 篩選此資料夾
@@ -2337,6 +2481,7 @@ cmd.focus_filter:
   it: Filtra questa cartella
   pl: Filtruj ten folder
   uk: Фільтрувати цю папку
+  fa: فیلتر کردن این پوشه
 cmd.focus_search:
   en: Search subfolders
   zh-TW: 搜尋子資料夾
@@ -2353,6 +2498,7 @@ cmd.focus_search:
   it: Cerca nelle sottocartelle
   pl: Szukaj w podfolderach
   uk: Пошук у вкладених папках
+  fa: جستجو در زیرپوشه‌ها
 cmd.focus_computer_search:
   en: Search this PC
   zh-TW: 搜尋這台電腦
@@ -2369,6 +2515,7 @@ cmd.focus_computer_search:
   it: Cerca in Questo PC
   pl: Szukaj na tym komputerze
   uk: Пошук на цьому ПК
+  fa: جستجو در این رایانه
 cmd.global_search:
   en: Bring Arke forward and search this PC
   zh-TW: 叫出 Arke 並搜尋這台電腦
@@ -2385,6 +2532,7 @@ cmd.global_search:
   it: Porta Arke in primo piano e cerca in Questo PC
   pl: Przywołaj Arke i szukaj na tym komputerze
   uk: Показати Arke й шукати на цьому ПК
+  fa: نمایش Arke و جستجو در این رایانه
 cmd.refresh:
   en: Refresh
   zh-TW: 重新整理
@@ -2401,6 +2549,7 @@ cmd.refresh:
   it: Aggiorna
   pl: Odśwież
   uk: Оновити
+  fa: تازه‌سازی
 cmd.toggle_search_mode:
   en: Switch search mode
   zh-TW: 切換搜尋模式
@@ -2417,6 +2566,7 @@ cmd.toggle_search_mode:
   it: Cambia modalità di ricerca
   pl: Przełącz tryb wyszukiwania
   uk: Перемкнути режим пошуку
+  fa: تغییر حالت جستجو
 cmd.toggle_hidden:
   en: Show or hide hidden files
   zh-TW: 顯示或隱藏隱藏檔案
@@ -2433,6 +2583,7 @@ cmd.toggle_hidden:
   it: Mostra o nascondi i file nascosti
   pl: Pokaż lub ukryj ukryte pliki
   uk: Показати або сховати приховані файли
+  fa: نمایش یا پنهان کردن فایل‌های مخفی
 cmd.toggle_extensions:
   en: Show or hide file name extensions
   zh-TW: 顯示或隱藏副檔名
@@ -2449,6 +2600,7 @@ cmd.toggle_extensions:
   it: Mostra o nascondi le estensioni dei nomi file
   pl: Pokaż lub ukryj rozszerzenia nazw plików
   uk: Показати або сховати розширення імен файлів
+  fa: نمایش یا پنهان کردن پسوند نام فایل‌ها
 cmd.collapse_all_groups:
   en: Collapse all groups
   zh-TW: 摺疊所有分組
@@ -2465,6 +2617,7 @@ cmd.collapse_all_groups:
   it: Comprimi tutti i gruppi
   pl: Zwiń wszystkie grupy
   uk: Згорнути всі групи
+  fa: جمع کردن همه گروه‌ها
 cmd.expand_all_groups:
   en: Expand all groups
   zh-TW: 展開所有分組
@@ -2481,6 +2634,7 @@ cmd.expand_all_groups:
   it: Espandi tutti i gruppi
   pl: Rozwiń wszystkie grupy
   uk: Розгорнути всі групи
+  fa: گسترش همه گروه‌ها
 cmd.toggle_preview_details:
   en: Show or hide the preview's details
   zh-TW: 顯示或隱藏預覽的詳細資料
@@ -2497,6 +2651,7 @@ cmd.toggle_preview_details:
   it: Mostra o nascondi i dettagli dell’anteprima
   pl: Pokaż lub ukryj szczegóły podglądu
   uk: Показати або сховати подробиці попереднього перегляду
+  fa: نمایش یا پنهان کردن جزئیات پیش‌نمایش
 cmd.copy_as_path:
   en: Copy as path
   zh-TW: 複製為路徑
@@ -2513,6 +2668,7 @@ cmd.copy_as_path:
   it: Copia come percorso
   pl: Kopiuj jako ścieżkę
   uk: Копіювати як шлях
+  fa: کپی به‌عنوان مسیر
 cmd.add_to_shelf:
   en: Add to shelf
   zh-TW: 加到暫存架
@@ -2529,6 +2685,7 @@ cmd.add_to_shelf:
   it: Aggiungi allo scaffale
   pl: Dodaj do półki
   uk: Додати на полицю
+  fa: افزودن به قفسه
 cmd.copy:
   en: Copy
   zh-TW: 複製
@@ -2545,6 +2702,7 @@ cmd.copy:
   it: Copia
   pl: Kopiuj
   uk: Копіювати
+  fa: کپی
 cmd.cut:
   en: Cut
   zh-TW: 剪下
@@ -2561,6 +2719,7 @@ cmd.cut:
   it: Taglia
   pl: Wytnij
   uk: Вирізати
+  fa: برش
 cmd.paste:
   en: Paste
   zh-TW: 貼上
@@ -2577,6 +2736,7 @@ cmd.paste:
   it: Incolla
   pl: Wklej
   uk: Вставити
+  fa: چسباندن
 cmd.delete:
   en: Delete
   zh-TW: 刪除
@@ -2593,6 +2753,7 @@ cmd.delete:
   it: Elimina
   pl: Usuń
   uk: Видалити
+  fa: حذف
 cmd.delete_permanently:
   en: Delete permanently
   zh-TW: 永久刪除
@@ -2609,6 +2770,7 @@ cmd.delete_permanently:
   it: Elimina permanentemente
   pl: Usuń na stałe
   uk: Видалити безповоротно
+  fa: حذف دائمی
 cmd.rename:
   en: Rename
   zh-TW: 重新命名
@@ -2625,6 +2787,7 @@ cmd.rename:
   it: Rinomina
   pl: Zmień nazwę
   uk: Перейменувати
+  fa: تغییر نام
 cmd.new_folder:
   en: New folder
   zh-TW: 新增資料夾
@@ -2641,6 +2804,7 @@ cmd.new_folder:
   it: Nuova cartella
   pl: Nowy folder
   uk: Нова папка
+  fa: پوشه جدید
 cmd.undo:
   en: Undo
   zh-TW: 復原
@@ -2657,6 +2821,7 @@ cmd.undo:
   it: Annulla
   pl: Cofnij
   uk: Скасувати
+  fa: واگرد
 cmd.redo:
   en: Redo
   zh-TW: 重做
@@ -2673,6 +2838,7 @@ cmd.redo:
   it: Ripeti
   pl: Przywróć
   uk: Повторити
+  fa: ازنو
 cmd.view_details:
   en: Details view
   zh-TW: 詳細資料檢視
@@ -2689,6 +2855,7 @@ cmd.view_details:
   it: Visualizzazione Dettagli
   pl: Widok szczegółów
   uk: Докладне подання
+  fa: نمای جزئیات
 cmd.view_icons_extra_large:
   en: Extra large icons view
   zh-TW: 超大圖示檢視
@@ -2705,6 +2872,7 @@ cmd.view_icons_extra_large:
   it: Visualizzazione Icone molto grandi
   pl: Widok bardzo dużych ikon
   uk: Подання «Дуже великі значки»
+  fa: نمای آیکون‌های بسیار بزرگ
 cmd.view_icons:
   en: Large icons view
   zh-TW: 大圖示檢視
@@ -2721,6 +2889,7 @@ cmd.view_icons:
   it: Visualizzazione Icone grandi
   pl: Widok dużych ikon
   uk: Подання «Великі значки»
+  fa: نمای آیکون‌های بزرگ
 cmd.view_icons_medium:
   en: Medium icons view
   zh-TW: 中圖示檢視
@@ -2737,6 +2906,7 @@ cmd.view_icons_medium:
   it: Visualizzazione Icone medie
   pl: Widok średnich ikon
   uk: Подання «Середні значки»
+  fa: نمای آیکون‌های متوسط
 cmd.view_icons_small:
   en: Small icons view
   zh-TW: 小圖示檢視
@@ -2753,6 +2923,7 @@ cmd.view_icons_small:
   it: Visualizzazione Icone piccole
   pl: Widok małych ikon
   uk: Подання «Дрібні значки»
+  fa: نمای آیکون‌های کوچک
 cmd.view_list:
   en: "List view"
   zh-TW: "清單檢視"
@@ -2769,6 +2940,7 @@ cmd.view_list:
   it: Visualizzazione Elenco
   pl: Widok listy
   uk: Подання «Список»
+  fa: نمای فهرست
 cmd.view_columns:
   en: Columns view
   zh-TW: 欄位檢視
@@ -2785,6 +2957,7 @@ cmd.view_columns:
   it: Visualizzazione Colonne
   pl: Widok kolumn
   uk: Подання «Стовпці»
+  fa: نمای ستون‌ها
 cmd.view_photos:
   en: "Photos view"
   zh-TW: "相片檢視"
@@ -2801,6 +2974,7 @@ cmd.view_photos:
   it: Visualizzazione Foto
   pl: Widok zdjęć
   uk: Подання «Фотографії»
+  fa: نمای تصاویر
 cmd.toggle_tree:
   en: Expand folders in the list
   zh-TW: 在清單中展開資料夾
@@ -2817,6 +2991,7 @@ cmd.toggle_tree:
   it: Espandi le cartelle nell’elenco
   pl: Rozwijaj foldery na liście
   uk: Розгортати папки в списку
+  fa: گسترش پوشه‌ها در فهرست
 cmd.quick_look:
   en: Quick Look
   zh-TW: 快速預覽
@@ -2833,6 +3008,7 @@ cmd.quick_look:
   it: Anteprima rapida
   pl: Szybki podgląd
   uk: Швидкий перегляд
+  fa: پیش‌نمایش سریع
 cmd.select_all:
   en: Select all
   zh-TW: 全選
@@ -2849,6 +3025,7 @@ cmd.select_all:
   it: Seleziona tutti
   pl: Zaznacz wszystko
   uk: Вибрати все
+  fa: انتخاب همه
 cmd.fit_columns:
   en: Size all columns to fit
   zh-TW: 調整所有欄位寬度以符合內容
@@ -2865,6 +3042,7 @@ cmd.fit_columns:
   it: Adatta tutte le colonne
   pl: Dopasuj rozmiar wszystkich kolumn
   uk: Стовпці по розміру вмісту
+  fa: اندازه‌گذاری همه ستون‌ها برای جا شدن
 cmd.invert_selection:
   en: Invert selection
   zh-TW: 反向選取
@@ -2881,6 +3059,7 @@ cmd.invert_selection:
   it: Inverti selezione
   pl: Odwróć zaznaczenie
   uk: Інвертувати виділення
+  fa: معکوس کردن انتخاب
 cmd.open_in_split:
   en: Open folder in split pane
   zh-TW: 在分割窗格開啟資料夾
@@ -2897,6 +3076,7 @@ cmd.open_in_split:
   it: Apri cartella nel riquadro diviso
   pl: Otwórz folder w podzielonym okienku
   uk: Відкрити папку в розділеній панелі
+  fa: باز کردن پوشه در نمای تقسیم‌شده
 cmd.open_in_new_tab:
   en: Open in new tab
   zh-TW: 在新分頁開啟
@@ -2913,6 +3093,7 @@ cmd.open_in_new_tab:
   it: Apri in una nuova scheda
   pl: Otwórz w nowej karcie
   uk: Відкрити в новій вкладці
+  fa: باز کردن در تب جدید
 cmd.open_location:
   en: Open file location
   zh-TW: 開啟檔案位置
@@ -2929,6 +3110,7 @@ cmd.open_location:
   it: Apri percorso file
   pl: Otwórz lokalizację pliku
   uk: Відкрити розташування файлу
+  fa: باز کردن مکان فایل
 cmd.focus_next_stop:
   en: Move to the next control
   zh-TW: 移到下一個控制項
@@ -2945,6 +3127,7 @@ cmd.focus_next_stop:
   it: Vai al controllo successivo
   pl: Przejdź do następnej kontrolki
   uk: Перейти до наступного елемента керування
+  fa: انتقال به کنترل بعدی
 cmd.focus_prev_stop:
   en: Move to the previous control
   zh-TW: 移到上一個控制項
@@ -2961,6 +3144,7 @@ cmd.focus_prev_stop:
   it: Vai al controllo precedente
   pl: Przejdź do poprzedniej kontrolki
   uk: Перейти до попереднього елемента керування
+  fa: انتقال به کنترل قبلی
 cmd.focus_other_pane:
   en: Switch to the other pane
   zh-TW: 切換到另一側窗格
@@ -2977,6 +3161,7 @@ cmd.focus_other_pane:
   it: Passa all’altro riquadro
   pl: Przełącz na drugie okienko
   uk: Перемкнутися на іншу панель
+  fa: جابه‌جایی به پنل دیگر
 cmd.copy_to_peer:
   en: Copy to the other pane
   zh-TW: 複製到另一側窗格
@@ -2993,6 +3178,7 @@ cmd.copy_to_peer:
   it: Copia nell’altro riquadro
   pl: Kopiuj do drugiego okienka
   uk: Копіювати до іншої панелі
+  fa: کپی به پنل دیگر
 cmd.move_to_peer:
   en: Move to the other pane
   zh-TW: 移動到另一側窗格
@@ -3009,6 +3195,7 @@ cmd.move_to_peer:
   it: Sposta nell’altro riquadro
   pl: Przenieś do drugiego okienka
   uk: Перемістити до іншої панелі
+  fa: انتقال به پنل دیگر
 # ─── Arranging the window's regions (layout.rs): the navigation group, the pane bar, the sidebar
 layout.back:
   en: "Back"
@@ -3026,6 +3213,7 @@ layout.back:
   it: Indietro
   pl: Wstecz
   uk: Назад
+  fa: عقب
 layout.forward:
   en: "Forward"
   zh-TW: "前進"
@@ -3042,6 +3230,7 @@ layout.forward:
   it: Avanti
   pl: Naprzód
   uk: Вперед
+  fa: جلو
 layout.refresh:
   en: "Refresh"
   zh-TW: "重新整理"
@@ -3058,6 +3247,7 @@ layout.refresh:
   it: Aggiorna
   pl: Odśwież
   uk: Оновити
+  fa: تازه‌سازی
 layout.edit:
   en: "Edit layout"
   zh-TW: "編輯版面"
@@ -3074,6 +3264,7 @@ layout.edit:
   it: Modifica layout
   pl: Edytuj układ
   uk: Редагувати макет
+  fa: ویرایش چیدمان
 # The button that collapses and expands the sidebar, as the layout's menus name it (#948).
 layout.sidebar_toggle:
   en: "Sidebar button"
@@ -3091,6 +3282,7 @@ layout.sidebar_toggle:
   it: Pulsante della barra laterale
   pl: Przycisk paska bocznego
   uk: Кнопка бічної панелі
+  fa: دکمه نوار کناری
 layout.edit_menu:
   en: "Edit layout…"
   zh-TW: "編輯版面…"
@@ -3107,6 +3299,7 @@ layout.edit_menu:
   it: Modifica layout…
   pl: Edytuj układ…
   uk: Редагувати макет…
+  fa: ویرایش چیدمان…
 layout.done:
   en: "Done"
   zh-TW: "完成"
@@ -3123,6 +3316,7 @@ layout.done:
   it: Fine
   pl: Gotowe
   uk: Готово
+  fa: انجام شد
 layout.tip:
   en: "Drag the buttons to move them; Esc cancels."
   zh-TW: "拖曳按鈕就能移動它們；按 Esc 取消。"
@@ -3139,6 +3333,7 @@ layout.tip:
   it: Trascina i pulsanti per spostarli; Esc annulla.
   pl: Przeciągaj przyciski, aby je przenosić; Esc anuluje.
   uk: Перетягніть кнопки, щоб перемістити їх; Esc — скасувати.
+  fa: دکمه‌ها را بکشید تا جابه‌جا شوند؛ Esc لغو می‌کند.
 layout.keys:
   en: "Shift+Alt with an arrow key moves the item, Delete hides it, Enter shows it again; Esc cancels."
   zh-TW: "Shift+Alt 加方向鍵移動項目，Delete 隱藏，Enter 重新顯示；按 Esc 取消。"
@@ -3155,6 +3350,7 @@ layout.keys:
   it: Maiusc+Alt con un tasto freccia sposta l’elemento, Canc lo nasconde, Invio lo mostra di nuovo; Esc annulla.
   pl: Shift+Alt ze strzałką przesuwa element, Delete ukrywa go, Enter pokazuje go ponownie; Esc anuluje.
   uk: Shift+Alt зі стрілкою переміщує елемент, Delete ховає його, Enter показує знову; Esc — скасувати.
+  fa: Shift+Alt همراه با کلیدهای جهت‌نما مورد را جابه‌جا می‌کند، Delete آن را پنهان می‌کند، Enter دوباره نمایش می‌دهد؛ Esc لغو می‌کند.
 layout.unshown:
   en: "Not shown here now"
   zh-TW: "目前沒有顯示的"
@@ -3171,6 +3367,7 @@ layout.unshown:
   it: Non mostrati ora
   pl: Obecnie nie pokazano tutaj
   uk: Зараз тут не показано
+  fa: در حال حاضر اینجا نمایش داده نمی‌شود
 layout.tag_selection:
   en: "With a selection"
   zh-TW: "選取時"
@@ -3187,6 +3384,7 @@ layout.tag_selection:
   it: Con una selezione
   pl: Przy zaznaczeniu
   uk: З виділенням
+  fa: هنگام انتخاب مورد
 layout.tag_split:
   en: "In split view"
   zh-TW: "分割時"
@@ -3203,6 +3401,7 @@ layout.tag_split:
   it: Nella visualizzazione divisa
   pl: W widoku podzielonym
   uk: У розділеному поданні
+  fa: در نمای تقسیم‌شده
 layout.tag_paste:
   en: "With something to paste"
   zh-TW: "剪貼簿有東西時"
@@ -3219,6 +3418,7 @@ layout.tag_paste:
   it: Con qualcosa da incollare
   pl: Gdy jest coś do wklejenia
   uk: Коли є що вставити
+  fa: هنگام وجود مورد برای چسباندن
 layout.tag_more:
   en: "In “⋯” now"
   zh-TW: "目前在「⋯」裡"
@@ -3235,6 +3435,7 @@ layout.tag_more:
   it: Ora in “⋯”
   pl: Teraz w „⋯”
   uk: Зараз у «⋯»
+  fa: در «⋯» در حال حاضر
 layout.tray:
   en: "Hidden items"
   zh-TW: "隱藏的項目"
@@ -3251,6 +3452,7 @@ layout.tray:
   it: Elementi nascosti
   pl: Ukryte elementy
   uk: Приховані елементи
+  fa: موارد پنهان
 layout.tray_empty:
   en: "Drag an item here to hide it"
   zh-TW: "把項目拖到這裡就會隱藏"
@@ -3267,6 +3469,7 @@ layout.tray_empty:
   it: Trascina qui un elemento per nasconderlo
   pl: Przeciągnij tu element, aby go ukryć
   uk: Перетягніть елемент сюди, щоб сховати
+  fa: موردی را برای پنهان کردن اینجا بکشید
 layout.scene:
   en: "Preview the pane bar"
   zh-TW: "預覽窗格列"
@@ -3283,6 +3486,7 @@ layout.scene:
   it: Anteprima della barra dei riquadri
   pl: Podgląd paska okienka
   uk: Попередній перегляд панелі
+  fa: پیش‌نمایش نوار پنل
 layout.scene_all:
   en: "All buttons"
   zh-TW: "全部按鈕"
@@ -3299,6 +3503,7 @@ layout.scene_all:
   it: Tutti i pulsanti
   pl: Wszystkie przyciski
   uk: Усі кнопки
+  fa: همه دکمه‌ها
 layout.scene_plain:
   en: "Nothing selected"
   zh-TW: "沒有選取"
@@ -3315,6 +3520,7 @@ layout.scene_plain:
   it: Nulla di selezionato
   pl: Nic nie zaznaczono
   uk: Нічого не вибрано
+  fa: بدون انتخاب
 layout.scene_selected:
   en: "Files selected"
   zh-TW: "選取檔案時"
@@ -3331,6 +3537,7 @@ layout.scene_selected:
   it: File selezionati
   pl: Zaznaczone pliki
   uk: Вибрано файли
+  fa: فایل‌های انتخاب‌شده
 layout.scene_split:
   en: "Selected in split view"
   zh-TW: "雙窗格選取時"
@@ -3347,6 +3554,7 @@ layout.scene_split:
   it: Selezione nella visualizzazione divisa
   pl: Zaznaczenie w widoku podzielonym
   uk: Вибрано в розділеному поданні
+  fa: انتخاب‌شده در نمای تقسیم‌شده
 layout.hidden_tag:
   en: "Hidden, click to show"
   zh-TW: "已隱藏，點一下顯示"
@@ -3363,6 +3571,7 @@ layout.hidden_tag:
   it: "Nascosto: fai clic per mostrare"
   pl: Ukryte, kliknij, aby pokazać
   uk: Приховано, клацніть, щоб показати
+  fa: پنهان، برای نمایش کلیک کنید
 layout.path_box:
   en: "Path"
   zh-TW: "地址欄"
@@ -3379,6 +3588,7 @@ layout.path_box:
   it: Percorso
   pl: Ścieżka
   uk: Шлях
+  fa: مسیر
 layout.drop_here:
   en: "Drop here"
   zh-TW: "放到這裡"
@@ -3395,6 +3605,7 @@ layout.drop_here:
   it: Rilascia qui
   pl: Upuść tutaj
   uk: Перетягніть сюди
+  fa: اینجا رها کنید
 layout.cant_hide:
   en: "%{name} can't be hidden"
   zh-TW: "%{name}不能隱藏"
@@ -3411,6 +3622,7 @@ layout.cant_hide:
   it: Impossibile nascondere %{name}
   pl: "Nie można ukryć: %{name}"
   uk: "Не можна сховати: %{name}"
+  fa: "%{name} را نمی‌توان پنهان کرد"
 layout.reset_all:
   en: "Reset all"
   zh-TW: "全部重設"
@@ -3427,6 +3639,7 @@ layout.reset_all:
   it: Ripristina tutto
   pl: Resetuj wszystko
   uk: Скинути все
+  fa: بازنشانی همه
 layout.reset_all_done:
   en: "Layout reset"
   zh-TW: "版面已重設"
@@ -3443,6 +3656,7 @@ layout.reset_all_done:
   it: Layout reimpostato
   pl: Zresetowano układ
   uk: Макет скинуто
+  fa: چیدمان بازنشانی شد
 layout.strip_place:
   en: "Tabs"
   zh-TW: "分頁位置"
@@ -3459,6 +3673,7 @@ layout.strip_place:
   it: Schede
   pl: Karty
   uk: Вкладки
+  fa: تب‌ها
 layout.bin:
   en: "Drop here to hide"
   zh-TW: "拖到這裡隱藏"
@@ -3475,6 +3690,7 @@ layout.bin:
   it: Rilascia qui per nascondere
   pl: Upuść tutaj, aby ukryć
   uk: Перетягніть сюди, щоб сховати
+  fa: برای پنهان کردن اینجا رها کنید
 layout.nav_group:
   en: "Navigation buttons"
   zh-TW: "導覽按鈕"
@@ -3491,6 +3707,7 @@ layout.nav_group:
   it: Pulsanti di navigazione
   pl: Przyciski nawigacji
   uk: Кнопки навігації
+  fa: دکمه‌های ناوبری
 layout.region_sidebar:
   en: "Sidebar sections"
   zh-TW: "側邊欄區塊"
@@ -3507,6 +3724,7 @@ layout.region_sidebar:
   it: Sezioni della barra laterale
   pl: Sekcje paska bocznego
   uk: Розділи бічної панелі
+  fa: بخش‌های نوار کناری
 layout.region_actions:
   en: "Pane bar buttons"
   zh-TW: "窗格列的按鈕"
@@ -3523,6 +3741,7 @@ layout.region_actions:
   it: Pulsanti della barra dei riquadri
   pl: Przyciski paska okienka
   uk: Кнопки панелі
+  fa: دکمه‌های نوار پنل
 layout.region_tools:
   en: "View tools"
   zh-TW: "檢視工具"
@@ -3539,6 +3758,7 @@ layout.region_tools:
   it: Strumenti di visualizzazione
   pl: Narzędzia widoku
   uk: Інструменти подання
+  fa: ابزارهای نما
 layout.place_sidebar_top:
   en: "Sidebar's top row"
   zh-TW: "側邊欄頂端"
@@ -3555,6 +3775,7 @@ layout.place_sidebar_top:
   it: Riga superiore della barra laterale
   pl: Górny wiersz paska bocznego
   uk: Верхній рядок бічної панелі
+  fa: ردیف بالای نوار کناری
 layout.place_pane_bar:
   en: "Pane bar"
   zh-TW: "窗格列"
@@ -3571,6 +3792,7 @@ layout.place_pane_bar:
   it: Barra dei riquadri
   pl: Pasek okienka
   uk: Панель
+  fa: نوار پنل
 layout.place_title_bar:
   en: "Title bar"
   zh-TW: "標題列"
@@ -3587,6 +3809,7 @@ layout.place_title_bar:
   it: Barra del titolo
   pl: Pasek tytułu
   uk: Рядок заголовка
+  fa: نوار عنوان
 layout.place_own_row:
   en: "Row of their own"
   zh-TW: "獨立一列"
@@ -3603,6 +3826,7 @@ layout.place_own_row:
   it: Riga propria
   pl: Osobny wiersz
   uk: Окремий рядок
+  fa: ردیف جداگانه
 layout.peer:
   en: "Copy to and Move to the other side"
   zh-TW: "複製到、移動到另一側"
@@ -3619,6 +3843,7 @@ layout.peer:
   it: Copia nell’altro lato e Sposta nell’altro lato
   pl: Kopiuj do i Przenieś do drugiej strony
   uk: Копіювати до та Перемістити до іншої сторони
+  fa: کپی و انتقال به سمت دیگر
 layout.view:
   en: "View switcher"
   zh-TW: "檢視切換"
@@ -3635,6 +3860,7 @@ layout.view:
   it: Selettore di visualizzazione
   pl: Przełącznik widoku
   uk: Перемикач подання
+  fa: تغییردهنده نما
 layout.preview:
   en: "Preview pane"
   zh-TW: "預覽窗格"
@@ -3651,6 +3877,7 @@ layout.preview:
   it: Riquadro di anteprima
   pl: Okienko podglądu
   uk: Область перегляду
+  fa: پنل پیش‌نمایش
 layout.split:
   en: "Split view"
   zh-TW: "分割"
@@ -3667,6 +3894,7 @@ layout.split:
   it: Visualizzazione divisa
   pl: Widok podzielony
   uk: Розділене подання
+  fa: نمای تقسیم‌شده
 layout.move_up:
   en: "Move up"
   zh-TW: "上移"
@@ -3683,6 +3911,7 @@ layout.move_up:
   it: Sposta su
   pl: Przenieś w górę
   uk: Перемістити вгору
+  fa: انتقال به بالا
 layout.move_down:
   en: "Move down"
   zh-TW: "下移"
@@ -3699,6 +3928,7 @@ layout.move_down:
   it: Sposta giù
   pl: Przenieś w dół
   uk: Перемістити вниз
+  fa: انتقال به پایین
 layout.move_left:
   en: "Move left"
   zh-TW: "往左移"
@@ -3715,6 +3945,7 @@ layout.move_left:
   it: Sposta a sinistra
   pl: Przenieś w lewo
   uk: Перемістити ліворуч
+  fa: انتقال به چپ
 layout.move_right:
   en: "Move right"
   zh-TW: "往右移"
@@ -3731,6 +3962,7 @@ layout.move_right:
   it: Sposta a destra
   pl: Przenieś w prawo
   uk: Перемістити праворуч
+  fa: انتقال به راست
 layout.hide_item:
   en: "Hide “%{name}”"
   zh-TW: "隱藏「%{name}」"
@@ -3747,6 +3979,7 @@ layout.hide_item:
   it: Nascondi “%{name}”
   pl: Ukryj „%{name}”
   uk: Сховати «%{name}»
+  fa: پنهان کردن «%{name}»
 layout.show_hidden:
   en: "Show hidden items"
   zh-TW: "顯示隱藏的項目"
@@ -3763,6 +3996,7 @@ layout.show_hidden:
   it: Mostra elementi nascosti
   pl: Pokaż ukryte elementy
   uk: Показати приховані елементи
+  fa: نمایش موارد پنهان
 layout.reset_nav:
   en: "Reset navigation buttons"
   zh-TW: "重設導覽按鈕"
@@ -3779,6 +4013,7 @@ layout.reset_nav:
   it: Ripristina pulsanti di navigazione
   pl: Zresetuj przyciski nawigacji
   uk: Скинути кнопки навігації
+  fa: بازنشانی دکمه‌های ناوبری
 layout.reset_pane_bar:
   en: "Reset pane bar"
   zh-TW: "重設窗格列"
@@ -3795,6 +4030,7 @@ layout.reset_pane_bar:
   it: Ripristina barra dei riquadri
   pl: Zresetuj pasek okienka
   uk: Скинути панель
+  fa: بازنشانی نوار پنل
 layout.reset_sidebar:
   en: "Reset sidebar sections"
   zh-TW: "重設側邊欄區塊"
@@ -3811,6 +4047,7 @@ layout.reset_sidebar:
   it: Ripristina sezioni della barra laterale
   pl: Zresetuj sekcje paska bocznego
   uk: Скинути розділи бічної панелі
+  fa: بازنشانی بخش‌های نوار کناری
 layout.nav_reset:
   en: "Navigation buttons reset"
   zh-TW: "已重設導覽按鈕"
@@ -3827,6 +4064,7 @@ layout.nav_reset:
   it: Pulsanti di navigazione ripristinati
   pl: Zresetowano przyciski nawigacji
   uk: Кнопки навігації скинуто
+  fa: دکمه‌های ناوبری بازنشانی شدند
 layout.pane_bar_reset:
   en: "Pane bar reset"
   zh-TW: "已重設窗格列"
@@ -3843,6 +4081,7 @@ layout.pane_bar_reset:
   it: Barra dei riquadri ripristinata
   pl: Zresetowano pasek okienka
   uk: Панель скинуто
+  fa: نوار پنل بازنشانی شد
 layout.sidebar_reset:
   en: "Sidebar sections reset"
   zh-TW: "已重設側邊欄區塊"
@@ -3859,6 +4098,7 @@ layout.sidebar_reset:
   it: Sezioni della barra laterale ripristinate
   pl: Zresetowano sekcje paska bocznego
   uk: Розділи бічної панелі скинуто
+  fa: بخش‌های نوار کناری بازنشانی شدند
 layout.to_pane_bar:
   en: "Move to pane bar"
   zh-TW: "移到窗格列"
@@ -3875,6 +4115,7 @@ layout.to_pane_bar:
   it: Sposta nella barra dei riquadri
   pl: Przenieś do paska okienka
   uk: Перемістити на панель
+  fa: انتقال به نوار پنل
 layout.to_sidebar:
   en: "Move to sidebar"
   zh-TW: "移回側邊欄頂端"
@@ -3891,6 +4132,7 @@ layout.to_sidebar:
   it: Sposta nella barra laterale
   pl: Przenieś na pasek boczny
   uk: Перемістити до бічної панелі
+  fa: انتقال به نوار کناری
 layout.moved:
   en: "%{name}, %{position}"
   zh-TW: "%{name}，%{position}"
@@ -3907,6 +4149,7 @@ layout.moved:
   it: "%{name}, %{position}"
   pl: "%{name}, %{position}"
   uk: "%{name}, %{position}"
+  fa: "%{name}، %{position}"
 layout.hidden_done:
   en: "%{name} hidden"
   zh-TW: "已隱藏%{name}"
@@ -3923,6 +4166,7 @@ layout.hidden_done:
   it: "Nascosto: %{name}"
   pl: "Ukryto: %{name}"
   uk: "Сховано: %{name}"
+  fa: "%{name} پنهان شد"
 layout.shown_done:
   en: "%{name} shown"
   zh-TW: "已顯示%{name}"
@@ -3939,3 +4183,4 @@ layout.shown_done:
   it: "Mostrato: %{name}"
   pl: "Pokazano: %{name}"
   uk: "Показано: %{name}"
+  fa: "%{name} نمایش داده شد"

@@ -49,6 +49,7 @@ mod tests {
         assert_eq!(display_locale_for("it-CH"), Some("it"));
         assert_eq!(display_locale_for("pl-PL"), Some("pl"));
         assert_eq!(display_locale_for("uk-UA"), Some("uk"));
+        assert_eq!(display_locale_for("fa-IR"), Some("fa"));
         assert_eq!(display_locale_for("nl-NL"), None);
     }
 

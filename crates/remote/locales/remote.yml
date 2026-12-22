@@ -15,6 +15,7 @@ remote.no_host:
   it: Impossibile trovare il server %{host}
   pl: Nie można znaleźć serwera %{host}
   uk: Не вдалося знайти сервер %{host}
+  fa: سرور %{host} پیدا نشد
 remote.unreachable:
   en: "Can't connect to %{host}; check the address and port"
   zh-TW: "無法連線到 %{host}，請檢查位址和連接埠"
@@ -31,6 +32,7 @@ remote.unreachable:
   it: "Impossibile connettersi a %{host}: controlla l’indirizzo e la porta"
   pl: "Nie można połączyć się z: %{host}; sprawdź adres i port"
   uk: Не вдалося підключитися до %{host}; перевірте адресу й порт
+  fa: امکان اتصال به %{host} وجود ندارد؛ نشانی و پورت را بررسی کنید
 remote.elsewhere:
   en: "The server sends this on to another server, %{host}"
   zh-TW: "伺服器把這個轉到另一台伺服器 %{host}"
@@ -47,6 +49,7 @@ remote.elsewhere:
   it: Il server inoltra questo a un altro server, %{host}
   pl: "Serwer przekierowuje to na inny serwer: %{host}"
   uk: Сервер перенаправляє це на інший сервер, %{host}
+  fa: سرور این درخواست را به سرور دیگری با نام %{host} هدایت می‌کند
 remote.timeout:
   en: "The server isn't responding"
   zh-TW: "伺服器沒有回應"
@@ -63,6 +66,7 @@ remote.timeout:
   it: Il server non risponde
   pl: Serwer nie odpowiada
   uk: Сервер не відповідає
+  fa: سرور پاسخ نمی‌دهد
 remote.lost:
   en: The connection to the server was lost
   zh-TW: 與伺服器的連線中斷了
@@ -79,6 +83,7 @@ remote.lost:
   it: La connessione al server è stata persa
   pl: Utracono połączenie z serwerem
   uk: Підключення до сервера втрачено
+  fa: اتصال به سرور قطع شد
 remote.needs_login:
   en: You need to sign in to this server
   zh-TW: 需要登入這台伺服器
@@ -95,6 +100,7 @@ remote.needs_login:
   it: Devi accedere a questo server
   pl: Musisz zalogować się do tego serwera
   uk: Потрібно увійти на цей сервер
+  fa: باید به این سرور وارد شوید
 remote.no_agent_key:
   en: No SSH agent key is available. Start your SSH agent and add a key, enter a password, or choose a key file
   zh-TW: 沒有可用的 SSH 代理程式金鑰。請啟動 SSH 代理程式並加入金鑰、輸入密碼，或選擇金鑰檔
@@ -111,6 +117,7 @@ remote.no_agent_key:
   it: Nessuna chiave dell’agente SSH disponibile. Avvia l’agente SSH e aggiungi una chiave, immetti una password o scegli un file di chiave
   pl: Brak dostępnego klucza agenta SSH. Uruchom agenta SSH i dodaj klucz, wpisz hasło albo wybierz plik klucza
   uk: Немає доступного ключа агента SSH. Запустіть агент SSH і додайте ключ, введіть пароль або виберіть файл ключа
+  fa: هیچ کلید SSH agent در دسترس نیست. SSH agent خود را راه‌اندازی کرده و یک کلید اضافه کنید، رمز عبور وارد کنید، یا یک فایل کلید انتخاب کنید
 remote.agent_refused:
   en: The server accepted none of your SSH agent's keys. Enter a password or choose a key file
   zh-TW: 伺服器不接受 SSH 代理程式中的任何金鑰。請輸入密碼或選擇金鑰檔
@@ -127,6 +134,7 @@ remote.agent_refused:
   it: Il server non ha accettato nessuna chiave del tuo agente SSH. Immetti una password o scegli un file di chiave
   pl: Serwer nie zaakceptował żadnego z kluczy agenta SSH. Wpisz hasło lub wybierz plik klucza
   uk: Сервер не прийняв жодного з ключів вашого агента SSH. Введіть пароль або виберіть файл ключа
+  fa: سرور هیچ‌یک از کلیدهای SSH agent شما را نپذیرفت. رمز عبور وارد کنید یا یک فایل کلید انتخاب کنید
 remote.login_failed:
   en: The user name or password is incorrect
   zh-TW: 使用者名稱或密碼不正確
@@ -143,6 +151,7 @@ remote.login_failed:
   it: Il nome utente o la password non sono corretti
   pl: Nazwa użytkownika lub hasło jest nieprawidłowe
   uk: Неправильне ім’я користувача або пароль
+  fa: نام کاربری یا رمز عبور نادرست است
 remote.host_unknown:
   en: "First connection to this server. Check that its key fingerprint is %{fingerprint}"
   zh-TW: "第一次連線到這台伺服器，請確認它的金鑰指紋是 %{fingerprint}"
@@ -159,6 +168,7 @@ remote.host_unknown:
   it: Prima connessione a questo server. Verifica che l’impronta digitale della sua chiave sia %{fingerprint}
   pl: Pierwsze połączenie z tym serwerem. Sprawdź, czy odcisk palca jego klucza to %{fingerprint}
   uk: Перше підключення до цього сервера. Переконайтеся, що відбиток його ключа — %{fingerprint}
+  fa: نخستین اتصال به این سرور است. بررسی کنید که اثر انگشت کلید آن %{fingerprint} باشد
 remote.host_changed:
   en: "The key of %{host} has changed. Someone may be intercepting the connection; Arke did not connect"
   zh-TW: "%{host} 的金鑰變了，可能有人在攔截連線，Arke 沒有連線"
@@ -175,6 +185,7 @@ remote.host_changed:
   it: "La chiave di %{host} è cambiata. Qualcuno potrebbe intercettare la connessione: Arke non si è connesso"
   pl: Klucz serwera %{host} został zmieniony. Ktoś może przechwytywać połączenie; Arke nie połączył się
   uk: Ключ %{host} змінився. Підключення могли перехопити; Arke не підключився
+  fa: کلید %{host} تغییر کرده است. ممکن است کسی در حال شنود اتصال باشد؛ Arke متصل نشد
 remote.insecure:
   en: "This connection would not be encrypted; sign in to allow it"
   zh-TW: "這個連線不會加密，登入時可選擇允許"
@@ -191,6 +202,7 @@ remote.insecure:
   it: "Questa connessione non sarebbe crittografata: accedi per consentirla"
   pl: To połączenie nie byłoby szyfrowane; zaloguj się, aby na to zezwolić
   uk: Це підключення не буде зашифроване; увійдіть, щоб дозволити його
+  fa: این اتصال رمزگذاری نمی‌شود؛ برای اجازه دادن به آن وارد شوید
 remote.bad_key:
   en: "Can't use the key file: %{reason}"
   zh-TW: "無法使用金鑰檔：%{reason}"
@@ -207,6 +219,7 @@ remote.bad_key:
   it: "Impossibile usare il file della chiave: %{reason}"
   pl: "Nie można użyć pliku klucza: %{reason}"
   uk: "Не вдалося використати файл ключа: %{reason}"
+  fa: "امکان استفاده از فایل کلید وجود ندارد: %{reason}"
 remote.not_found:
   en: The item was not found on the server
   zh-TW: 伺服器上找不到這個項目
@@ -223,6 +236,7 @@ remote.not_found:
   it: Elemento non trovato sul server
   pl: Nie znaleziono elementu na serwerze
   uk: Елемент не знайдено на сервері
+  fa: مورد روی سرور پیدا نشد
 remote.denied:
   en: The server denied access
   zh-TW: 伺服器拒絕存取
@@ -239,6 +253,7 @@ remote.denied:
   it: Il server ha negato l’accesso
   pl: Serwer odmówił dostępu
   uk: Сервер відмовив у доступі
+  fa: سرور دسترسی را رد کرد
 remote.exists:
   en: An item with that name already exists
   zh-TW: 已有同名的項目
@@ -255,6 +270,7 @@ remote.exists:
   it: Esiste già un elemento con quel nome
   pl: Element o tej nazwie już istnieje
   uk: Елемент з таким іменем уже існує
+  fa: موردی با این نام از قبل وجود دارد
 remote.too_large:
   en: Too large to preview from the server
   zh-TW: 檔案太大，無法從伺服器預覽
@@ -271,6 +287,7 @@ remote.too_large:
   it: Troppo grande per l’anteprima dal server
   pl: Za duży, aby wyświetlić podgląd z serwera
   uk: Завеликий для перегляду із сервера
+  fa: برای پیش‌نمایش از سرور بیش از حد بزرگ است
 remote.cancelled:
   en: Cancelled
   zh-TW: 已取消
@@ -287,6 +304,7 @@ remote.cancelled:
   it: Annullato
   pl: Anulowano
   uk: Скасовано
+  fa: لغو شد
 remote.server:
   en: "The server reported an error: %{reason}"
   zh-TW: "伺服器回報錯誤：%{reason}"
@@ -303,6 +321,7 @@ remote.server:
   it: "Il server ha segnalato un errore: %{reason}"
   pl: "Serwer zgłosił błąd: %{reason}"
   uk: "Сервер повідомив про помилку: %{reason}"
+  fa: "سرور خطایی گزارش داد: %{reason}"
 remote.cert:
   en: "The server's certificate isn't trusted"
   zh-TW: 伺服器的憑證不受信任
@@ -319,6 +338,7 @@ remote.cert:
   it: Il certificato del server non è attendibile
   pl: Certyfikat serwera nie jest zaufany
   uk: Сертифікат сервера не є довіреним
+  fa: گواهی سرور مورد اعتماد نیست
 remote.read_only:
   en: The device doesn't allow this change
   zh-TW: 裝置不允許這項變更
@@ -335,6 +355,7 @@ remote.read_only:
   it: Il dispositivo non consente questa modifica
   pl: Urządzenie nie zezwala na tę zmianę
   uk: Пристрій не дозволяє цю зміну
+  fa: دستگاه اجازه این تغییر را نمی‌دهد
 remote.unsupported:
   en: The device can't do this itself
   zh-TW: 裝置本身無法執行這項操作
@@ -351,6 +372,7 @@ remote.unsupported:
   it: Il dispositivo non può eseguire questa operazione da solo
   pl: Urządzenie nie może tego zrobić samo
   uk: Пристрій не може виконати це самостійно
+  fa: دستگاه خودش نمی‌تواند این کار را انجام دهد
 remote.no_space:
   en: There isn't enough free space on the device
   zh-TW: 裝置上的可用空間不足
@@ -367,6 +389,7 @@ remote.no_space:
   it: Spazio libero insufficiente sul dispositivo
   pl: Na urządzeniu nie ma wystarczająco dużo wolnego miejsca
   uk: На пристрої недостатньо вільного місця
+  fa: فضای خالی کافی روی دستگاه وجود ندارد
 remote.incomplete:
   en: The copy came out incomplete and was removed. The original is unchanged
   zh-TW: 複本不完整，已刪除。原始檔案沒有變動
@@ -383,6 +406,7 @@ remote.incomplete:
   it: La copia è risultata incompleta ed è stata rimossa. L’originale è invariato
   pl: Kopia okazała się niekompletna i została usunięta. Oryginał pozostał bez zmian
   uk: Копія вийшла неповною й була видалена. Оригінал не змінено
+  fa: کپی ناقص انجام شد و حذف گردید. مورد اصلی بدون تغییر است
 remote.left_behind:
   en: "“%{name}” may be incomplete on the device and couldn't be removed. Delete it there"
   zh-TW: "裝置上的「%{name}」可能不完整，且無法刪除。請在裝置上刪除它"
@@ -399,6 +423,7 @@ remote.left_behind:
   it: "“%{name}” potrebbe essere incompleto sul dispositivo e non è stato possibile rimuoverlo. Eliminalo da lì"
   pl: Element „%{name}” może być niekompletny na urządzeniu i nie można go usunąć. Usuń go tam
   uk: "«%{name}» на пристрої може бути неповним, і його не вдалося видалити. Видаліть його там"
+  fa: ممکن است «%{name}» روی دستگاه ناقص باشد و امکان حذف آن وجود نداشت. آن را مستقیماً از دستگاه حذف کنید
 remote.locked:
   en: The phone denied access. Unlock it and choose File transfer on it
   zh-TW: 手機拒絕存取。請解鎖手機，並在手機上選擇「檔案傳輸」
@@ -415,6 +440,7 @@ remote.locked:
   it: Il telefono ha negato l’accesso. Sbloccalo e scegli Trasferimento file sul telefono
   pl: Telefon odmówił dostępu. Odblokuj go i wybierz na nim opcję Transfer plików
   uk: Телефон відмовив у доступі. Розблокуйте його й виберіть на ньому «Передавання файлів»
+  fa: تلفن دسترسی را رد کرد. قفل آن را باز کنید و گزینه انتقال فایل (File transfer) را انتخاب کنید
 remote.device_gone:
   en: The device was disconnected
   zh-TW: 裝置已中斷連線
@@ -431,6 +457,7 @@ remote.device_gone:
   it: Il dispositivo è stato disconnesso
   pl: Urządzenie zostało odłączone
   uk: Пристрій відключено
+  fa: اتصال دستگاه قطع شد
 remote.device_silent:
   en: The device isn't answering. Unlock it, then unplug it and plug it in again
   zh-TW: 裝置沒有回應。請解鎖裝置，拔掉傳輸線後再重新插上
@@ -447,3 +474,4 @@ remote.device_silent:
   it: Il dispositivo non risponde. Sbloccalo, poi scollegalo e ricollegalo
   pl: Urządzenie nie odpowiada. Odblokuj je, a następnie odłącz i podłącz ponownie
   uk: Пристрій не відповідає. Розблокуйте його, потім від’єднайте й під’єднайте знову
+  fa: دستگاه پاسخ نمی‌دهد. قفل آن را باز کنید، سپس آن را جدا کرده و دوباره متصل کنید
