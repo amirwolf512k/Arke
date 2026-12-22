@@ -1,0 +1,94 @@
+name: release-fa
+
+on:
+  workflow_dispatch:
+    inputs:
+      ref:
+        description: Branch or commit to build and release
+        type: string
+        default: main
+
+permissions:
+  contents: write
+
+concurrency:
+  group: release-fa
+  cancel-in-progress: false
+
+env:
+  CARGO_TARGET_X86_64_PC_WINDOWS_MSVC_LINKER: rust-lld
+
+jobs:
+  typos:
+    name: typos
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          ref: ${{ inputs.ref || github.ref }}
+          persist-credentials: false
+      - uses: taiki-e/install-action@cfdb7ed4ccc7c7dce37759eae89dc5674b469b39 # v2.90.3
+        with:
+          tool: typos-cli
+      - name: check spelling (typos)
+        run: typos
+
+  publish:
+    name: test · sign · build · release (x64)
+    needs: typos
+    runs-on: windows-latest
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          ref: ${{ inputs.ref || github.ref }}
+          fetch-depth: 0
+          persist-credentials: false
+
+      - uses: Swatinem/rust-cache@d1527c8f67ef9af357290475d4af4b0fab8f12e0 # v2.9.3
+        with:
+          shared-key: release-fa-x64
+
+      - uses: taiki-e/install-action@cfdb7ed4ccc7c7dce37759eae89dc5674b469b39 # v2.90.3
+        with:
+          tool: cargo-about
+
+      - name: check signing key
+        env:
+          MINISIGN_SECRET_KEY: ${{ secrets.MINISIGN_SECRET_KEY }}
+        run: cargo xtask sign-check
+
+      - name: check i18n
+        run: cargo xtask i18n check
+
+      - name: run language, locale & update-sig tests
+        run: |
+          cargo test --locked -p arke-lang
+          cargo test --locked -p arke-platform locale
+          cargo test --locked -p xtask i18n
+          cargo test --locked -p arke-app --lib access_tests
+          cargo test --locked -p arke-app --lib the_language_setting_keeps_its_names
+          cargo test --locked -p arke-app --lib the_built_in_key_is_a_key
+
+      - name: install Inno Setup
+        uses: ./.github/actions/install-inno-setup
+
+      - name: build & publish signed stable release (x64)
+        shell: bash
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          MINISIGN_SECRET_KEY: ${{ secrets.MINISIGN_SECRET_KEY }}
+          ARKE_REQUIRE_SETUP: "1"
+        run: |
+          cargo xtask publish stable --arch x64
+          ls -lh dist
+
+      - name: upload backup artifact
+        uses: actions/upload-artifact@v4
+        with:
+          name: arke-fa-release-x64
+          path: |
+            dist/arke-*.exe
+            dist/arke-*.exe.sha256
+            dist/arke-*.exe.minisig
+          if-no-files-found: error
+          retention-days: 14

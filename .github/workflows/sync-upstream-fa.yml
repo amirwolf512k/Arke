@@ -1,0 +1,270 @@
+name: sync-upstream-fa
+
+on:
+  schedule:
+    - cron: "0 4 * * *" # daily check against Koimsurai/Arke
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  issues: write
+
+concurrency:
+  group: sync-upstream-fa
+  cancel-in-progress: false
+
+env:
+  CARGO_TARGET_X86_64_PC_WINDOWS_MSVC_LINKER: rust-lld
+
+jobs:
+  check-and-sync:
+    name: check upstream & Persian keys
+    runs-on: ubuntu-latest
+    outputs:
+      ready_to_release: ${{ steps.sync.outputs.ready_to_release }}
+      target_tag: ${{ steps.check.outputs.latest_tag }}
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          ref: main
+          fetch-depth: 0
+          persist-credentials: true
+
+      - name: check latest upstream stable release
+        id: check
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          current=$(tr -d '[:space:]' < .github/upstream-version)
+          latest=$(gh api repos/Koimsurai/Arke/releases/latest --jq '.tag_name')
+          echo "current=$current"
+          echo "latest=$latest"
+          echo "current_tag=$current" >> "$GITHUB_OUTPUT"
+          echo "latest_tag=$latest" >> "$GITHUB_OUTPUT"
+          if [ "$current" = "$latest" ]; then
+            echo "needs_sync=false" >> "$GITHUB_OUTPUT"
+            echo "Up to date with $latest." >> "$GITHUB_STEP_SUMMARY"
+          else
+            echo "needs_sync=true" >> "$GITHUB_OUTPUT"
+          fi
+
+      - name: snapshot fa translations & try clean sync
+        id: sync
+        if: steps.check.outputs.needs_sync == 'true'
+        env:
+          LATEST_TAG: ${{ steps.check.outputs.latest_tag }}
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          set -euo pipefail
+          # 1. Save current Persian strings + custom fork files outside repo
+          mkdir -p /tmp/arke-sync
+          python3 .github/scripts/sync_fa.py snapshot /tmp/arke-sync/fa_snap.json
+          cp release.toml /tmp/arke-sync/release.toml
+          cp crates/app/src/update_sig.rs /tmp/arke-sync/update_sig.rs
+          cp -r .github/scripts /tmp/arke-sync/scripts
+          cp .github/workflows/release-fa.yml /tmp/arke-sync/release-fa.yml
+          cp .github/workflows/sync-upstream-fa.yml /tmp/arke-sync/sync-upstream-fa.yml
+
+          # 2. Fetch upstream tag and merge into a staging branch
+          git remote add upstream https://github.com/Koimsurai/Arke.git || true
+          git fetch upstream "refs/tags/${LATEST_TAG}:refs/tags/${LATEST_TAG}" --depth 1
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+
+          git checkout -B "sync-${LATEST_TAG}"
+          # Take upstream source for everything; we re-apply our small fork overlay below
+          if ! git merge --allow-unrelated-histories -X theirs --no-commit "refs/tags/${LATEST_TAG}"; then
+            # Accept upstream side for any remaining modify/delete conflict
+            git diff --name-only --diff-filter=U | while read -r f; do
+              if git cat-file -e "refs/tags/${LATEST_TAG}:$f" 2>/dev/null; then
+                git checkout --theirs -- "$f"
+                git add -- "$f"
+              else
+                git rm -f -- "$f" || true
+              fi
+            done
+          fi
+
+          # 3. Restore fork update identity & sync scripts
+          cp /tmp/arke-sync/release.toml release.toml
+          cp /tmp/arke-sync/update_sig.rs crates/app/src/update_sig.rs
+          mkdir -p .github/scripts .github/workflows
+          cp -r /tmp/arke-sync/scripts/. .github/scripts/
+          cp /tmp/arke-sync/release-fa.yml .github/workflows/release-fa.yml
+          cp /tmp/arke-sync/sync-upstream-fa.yml .github/workflows/sync-upstream-fa.yml
+          printf '%s\n' "${LATEST_TAG}" > .github/upstream-version
+
+          # 4. Ensure `fa` stays registered in crates/lang/src/lib.rs and .typos.toml
+          #    (skipped automatically if upstream officially added Persian!)
+          python3 - <<'PY'
+          from pathlib import Path
+
+          lib_path = Path("crates/lang/src/lib.rs")
+          lib = lib_path.read_text(encoding="utf-8")
+          if 'code: "fa"' not in lib:
+              marker = "    // xtask i18n add inserts a new language above this line."
+              entry = (
+                  '    Lang {\n'
+                  '        code: "fa",\n'
+                  '        native: "فارسی",\n'
+                  '        system: &["fa"],\n'
+                  '        system_scripts: &[],\n'
+                  '        // Persian letters join in words, so access keys follow the label as `(C)`.\n'
+                  '        keys: AccessKeys::AfterText,\n'
+                  '        plural: Plural::Single,\n'
+                  '        text_locale: None,\n'
+                  '        readme: false,\n'
+                  '    },\n'
+              )
+              assert marker in lib, "marker missing in crates/lang/src/lib.rs"
+              lib = lib.replace(marker, entry + marker, 1)
+              lib = lib.replace(
+                  '("uk-UA", "uk"),\n        ] {',
+                  '("uk-UA", "uk"),\n            ("fa-IR", "fa"),\n            ("fa-AF", "fa"),\n        ] {',
+                  1,
+              )
+              lib = lib.replace(
+                  'assert_eq!(after, ["zh-TW", "zh-CN", "ja", "ko", "th"]);',
+                  'assert_eq!(after, ["zh-TW", "zh-CN", "ja", "ko", "th", "fa"]);',
+                  1,
+              )
+              lib_path.write_text(lib, encoding="utf-8")
+
+          loc_path = Path("crates/platform/src/locale.rs")
+          loc = loc_path.read_text(encoding="utf-8")
+          if 'display_locale_for("fa-IR")' not in loc:
+              loc = loc.replace(
+                  'assert_eq!(display_locale_for("uk-UA"), Some("uk"));\n',
+                  'assert_eq!(display_locale_for("uk-UA"), Some("uk"));\n        assert_eq!(display_locale_for("fa-IR"), Some("fa"));\n',
+                  1,
+              )
+              loc_path.write_text(loc, encoding="utf-8")
+
+          typos_path = Path(".typos.toml")
+          typos = typos_path.read_text(encoding="utf-8")
+          needle = "(?m)^  ("
+          start = typos.index(needle) + len(needle)
+          end = typos.index("): ", start)
+          listed = typos[start:end].split("|")
+          if "fa" not in listed:
+              typos = typos[:end] + "|fa" + typos[end:]
+              typos_path.write_text(typos, encoding="utf-8")
+          PY
+
+          # 5. Reset locale files to exact upstream tag before re-applying Persian,
+          #    so changed English strings are always detected accurately.
+          git checkout "refs/tags/${LATEST_TAG}" -- 'crates/*/locales/*.yml'
+          python3 .github/scripts/sync_fa.py reapply /tmp/arke-sync/fa_snap.json /tmp/arke-sync/report.json
+          needs=$(python3 -c 'import json; print(json.load(open("/tmp/arke-sync/report.json"))["needs_translation"])')
+          echo "needs_translation=$needs"
+
+          if [ "$needs" = "0" ]; then
+            git add -A
+            git commit -m "chore(sync): merge upstream ${LATEST_TAG} (no new Persian keys)"
+            git push origin "HEAD:main"
+            echo "ready_to_release=true" >> "$GITHUB_OUTPUT"
+            echo "No new/changed keys for ${LATEST_TAG}. Merged into main and starting signed release build." >> "$GITHUB_STEP_SUMMARY"
+          else
+            echo "ready_to_release=false" >> "$GITHUB_OUTPUT"
+            echo "New/changed keys detected for ${LATEST_TAG}: ${needs}. Opening/updating issue." >> "$GITHUB_STEP_SUMMARY"
+            python3 - <<'PY' > /tmp/arke-sync/issue.md
+          import json, os
+          tag = os.environ["LATEST_TAG"]
+          r = json.load(open("/tmp/arke-sync/report.json", encoding="utf-8"))
+          lines = [
+              f"نسخه جدید **{tag}** در مخزن اصلی `Koimsurai/Arke` منتشر شده و **{r['needs_translation']} کلید** نیاز به ترجمه یا بازبینی فارسی دارد.",
+              "",
+              f"- کلیدهای بدون تغییر (حفظ‌شده): **{r['reapplied']}**",
+              f"- کلیدهای فارسی رسمی در upstream: **{r['kept_upstream_fa']}**",
+              f"- کلیدهای جدید: **{len(r['new_keys'])}**",
+              f"- کلیدهای تغییریافته: **{len(r['changed_keys'])}**",
+              "",
+              "تا وقتی این موارد ترجمه نشوند، شاخه `main` و Release جدید ساخته نمی‌شود.",
+              "",
+          ]
+          if r["new_keys"]:
+              lines.append("### کلیدهای جدید")
+              for item in r["new_keys"][:100]:
+                  en = item["en"].replace("\n", "⏎")
+                  lines.append(f"- `{item['file']}` — `{item['key']}`: `{en}`")
+              if len(r["new_keys"]) > 100:
+                  lines.append(f"- ... و {len(r['new_keys']) - 100} کلید دیگر (فایل artifact را ببینید)")
+              lines.append("")
+          if r["changed_keys"]:
+              lines.append("### کلیدهای تغییریافته")
+              for item in r["changed_keys"][:100]:
+                  old_en = item["old_en"].replace("\n", "⏎")
+                  new_en = item["new_en"].replace("\n", "⏎")
+                  lines.append(f"- `{item['file']}` — `{item['key']}`")
+                  lines.append(f"  - قبلی: `{old_en}`")
+                  lines.append(f"  - جدید: `{new_en}`")
+              if len(r["changed_keys"]) > 100:
+                  lines.append(f"- ... و {len(r['changed_keys']) - 100} کلید دیگر (فایل artifact را ببینید)")
+          print("\n".join(lines))
+          PY
+            title="New Persian translations needed for ${LATEST_TAG} (${needs} keys)"
+            existing=$(gh issue list --repo "${GITHUB_REPOSITORY}" --state open --search "\"for ${LATEST_TAG}\"" --json number --jq '.[0].number // empty')
+            if [ -n "$existing" ]; then
+              gh issue comment "$existing" --repo "${GITHUB_REPOSITORY}" --body-file /tmp/arke-sync/issue.md
+            else
+              gh issue create --repo "${GITHUB_REPOSITORY}" --title "$title" --body-file /tmp/arke-sync/issue.md
+            fi
+          fi
+
+      - name: upload translation diff report
+        if: steps.check.outputs.needs_sync == 'true'
+        uses: actions/upload-artifact@v4
+        with:
+          name: fa-sync-report-${{ steps.check.outputs.latest_tag }}
+          path: /tmp/arke-sync/report.json
+          retention-days: 30
+
+  release:
+    name: test · sign · build · release (${{ needs.check-and-sync.outputs.target_tag }})
+    needs: check-and-sync
+    if: needs.check-and-sync.outputs.ready_to_release == 'true'
+    runs-on: windows-latest
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          ref: main
+          fetch-depth: 0
+          persist-credentials: false
+
+      - uses: Swatinem/rust-cache@d1527c8f67ef9af357290475d4af4b0fab8f12e0 # v2.9.3
+        with:
+          shared-key: release-fa-x64
+
+      - uses: taiki-e/install-action@cfdb7ed4ccc7c7dce37759eae89dc5674b469b39 # v2.90.3
+        with:
+          tool: cargo-about
+
+      - name: check signing key
+        env:
+          MINISIGN_SECRET_KEY: ${{ secrets.MINISIGN_SECRET_KEY }}
+        run: cargo xtask sign-check
+
+      - name: check i18n
+        run: cargo xtask i18n check
+
+      - name: run language, locale & update-sig tests
+        run: |
+          cargo test --locked -p arke-lang
+          cargo test --locked -p arke-platform locale
+          cargo test --locked -p xtask i18n
+          cargo test --locked -p arke-app --lib access_tests
+          cargo test --locked -p arke-app --lib the_language_setting_keeps_its_names
+          cargo test --locked -p arke-app --lib the_built_in_key_is_a_key
+
+      - name: install Inno Setup
+        uses: ./.github/actions/install-inno-setup
+
+      - name: build & publish signed stable release (x64)
+        shell: bash
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          MINISIGN_SECRET_KEY: ${{ secrets.MINISIGN_SECRET_KEY }}
+          ARKE_REQUIRE_SETUP: "1"
+        run: |
+          cargo xtask publish stable --arch x64
+          ls -lh dist
