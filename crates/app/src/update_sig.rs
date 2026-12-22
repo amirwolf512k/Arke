@@ -15,7 +15,7 @@ use minisign_verify::{PublicKey, Signature};
 
 /// Arke's update keys (minisign public keys). While a key is being replaced, the old and the new
 /// one are both here for a few releases.
-const KEYS: [&str; 1] = ["RWQyfIr7hvYM6HNxE+sVVT7VC5hEJEd7DfY9RCvEEsoUVrNpC5kic511"];
+const KEYS: [&str; 1] = ["RWRsFnb41jUnwCIr86JAbv2iFJCwPUM9BNUcur8KUrIaGElVR3PFBpSt"];
 
 /// Why a download wasn't accepted.
 #[derive(Clone, Copy, Debug, PartialEq, Eq, thiserror::Error)]
