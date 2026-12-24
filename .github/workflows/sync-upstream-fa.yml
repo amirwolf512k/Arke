@@ -22,6 +22,7 @@ jobs:
     runs-on: ubuntu-latest
     outputs:
       ready_to_release: ${{ steps.sync.outputs.ready_to_release }}
+      handoff_to_upstream: ${{ steps.sync.outputs.handoff_to_upstream }}
       target_tag: ${{ steps.check.outputs.latest_tag }}
     steps:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
@@ -35,6 +36,11 @@ jobs:
         env:
           GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: |
+          if [ -f .github/handoff-done ]; then
+            echo "needs_sync=false" >> "$GITHUB_OUTPUT"
+            echo "Already handed off to official Koimsurai/Arke ($(cat .github/handoff-done))." >> "$GITHUB_STEP_SUMMARY"
+            exit 0
+          fi
           current=$(tr -d '[:space:]' < .github/upstream-version)
           latest=$(gh api repos/Koimsurai/Arke/releases/latest --jq '.tag_name')
           echo "current=$current"
@@ -84,6 +90,29 @@ jobs:
               fi
             done
           fi
+
+          # Detect if upstream officially added Persian (`code: "fa"` in crates/lang/src/lib.rs).
+          if git show "refs/tags/${LATEST_TAG}:crates/lang/src/lib.rs" | grep -q 'code: "fa"'; then
+            echo "Upstream ${LATEST_TAG} includes official Persian support! Preparing handoff bridge release."
+            # Restore only workflow/scripts so the release job can build an official-pointing exe
+            # and sign that one last bridge release with this fork's key.
+            mkdir -p .github/scripts .github/workflows .github/handoff
+            cp -r /tmp/arke-sync/scripts/. .github/scripts/
+            cp /tmp/arke-sync/release-fa.yml .github/workflows/release-fa.yml
+            cp /tmp/arke-sync/sync-upstream-fa.yml .github/workflows/sync-upstream-fa.yml
+            cp /tmp/arke-sync/release.toml .github/handoff/release.toml
+            cp /tmp/arke-sync/update_sig.rs .github/handoff/update_sig.rs
+            printf '%s\n' "${LATEST_TAG}" > .github/upstream-version
+            printf '%s\n' "${LATEST_TAG}" > .github/handoff-done
+            git add -A
+            git commit -m "chore(handoff): official Persian added in upstream ${LATEST_TAG}"
+            git push origin "HEAD:main"
+            echo "ready_to_release=true" >> "$GITHUB_OUTPUT"
+            echo "handoff_to_upstream=true" >> "$GITHUB_OUTPUT"
+            echo "Official Persian detected in ${LATEST_TAG}. Publishing one final bridge release that switches updates back to Koimsurai/Arke." >> "$GITHUB_STEP_SUMMARY"
+            exit 0
+          fi
+          echo "handoff_to_upstream=false" >> "$GITHUB_OUTPUT"
 
           # 3. Restore fork update identity & sync scripts
           cp /tmp/arke-sync/release.toml release.toml
@@ -244,6 +273,7 @@ jobs:
           tool: cargo-about
 
       - name: check signing key
+        if: needs.check-and-sync.outputs.handoff_to_upstream != 'true'
         env:
           MINISIGN_SECRET_KEY: ${{ secrets.MINISIGN_SECRET_KEY }}
         run: cargo xtask sign-check
@@ -264,6 +294,7 @@ jobs:
         uses: ./.github/actions/install-inno-setup
 
       - name: build & publish signed stable release (x64)
+        if: needs.check-and-sync.outputs.handoff_to_upstream != 'true'
         shell: bash
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
@@ -272,3 +303,36 @@ jobs:
         run: |
           cargo xtask publish stable --arch x64
           ls -lh dist
+
+      - name: build upstream-pointing bridge release & publish with fork key
+        if: needs.check-and-sync.outputs.handoff_to_upstream == 'true'
+        shell: bash
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          MINISIGN_SECRET_KEY: ${{ secrets.MINISIGN_SECRET_KEY }}
+          ARKE_REQUIRE_SETUP: "1"
+          TARGET_TAG: ${{ needs.check-and-sync.outputs.target_tag }}
+        run: |
+          set -euo pipefail
+          # Step 1: Build with UPSTREAM release.toml (Koimsurai/Arke) and UPSTREAM update_sig.rs key
+          # so the installed app permanently switches over to official releases after this update.
+          cargo xtask build stable --arch x64
+          # Step 2: Swap in fork release.toml & update_sig.rs on disk ONLY so xtask signs these
+          # already-built binaries with this fork's key and publishes them to this fork's Releases.
+          cp .github/handoff/release.toml release.toml
+          cp .github/handoff/update_sig.rs crates/app/src/update_sig.rs
+          cargo xtask publish stable --arch x64 --prebuilt
+          # Step 3: Notify the user so they can archive or delete the fork after updating once.
+          cat <<EOF > handoff-issue.md
+          زبان **فارسی** در نسخه رسمی **${TARGET_TAG}** مخزن اصلی \`Koimsurai/Arke\` اضافه شده است!
+
+          یک **نسخه پل (آخرین آپدیت از این مخزن)** روی همین Releases منتشر شده که:
+          - با کلید امضای این fork امضا شده تا برنامه فعلی شما بتواند از داخل خودش آپدیت بگیرد؛
+          - پس از نصب این نسخه، برنامه به‌صورت دائمی به مخزن اصلی \`Koimsurai/Arke\` و کلید رسمی آن متصل می‌شود.
+
+          پس از یک بار آپدیت داخل برنامه، دیگر نیازی به این fork ندارید و می‌توانید آن را از تنظیمات گیت‌هاب **Archive** یا **Delete** کنید.
+          EOF
+          gh issue create --repo "${GITHUB_REPOSITORY}" \
+            --title "Official Persian added in ${TARGET_TAG} — safe to delete fork after updating" \
+            --body-file handoff-issue.md
