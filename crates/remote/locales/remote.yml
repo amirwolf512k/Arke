@@ -15,6 +15,8 @@ remote.no_host:
   it: Impossibile trovare il server %{host}
   pl: Nie można znaleźć serwera %{host}
   uk: Не вдалося знайти сервер %{host}
+  sk: Server %{host} sa nenašiel
+  cs: Server %{host} nelze najít
   fa: سرور %{host} پیدا نشد
 remote.unreachable:
   en: "Can't connect to %{host}; check the address and port"
@@ -32,6 +34,8 @@ remote.unreachable:
   it: "Impossibile connettersi a %{host}: controlla l’indirizzo e la porta"
   pl: "Nie można połączyć się z: %{host}; sprawdź adres i port"
   uk: Не вдалося підключитися до %{host}; перевірте адресу й порт
+  sk: K %{host} sa nepodarilo pripojiť; skontrolujte adresu a port
+  cs: K serveru %{host} se nelze připojit; zkontrolujte adresu a port
   fa: امکان اتصال به %{host} وجود ندارد؛ نشانی و پورت را بررسی کنید
 remote.elsewhere:
   en: "The server sends this on to another server, %{host}"
@@ -49,6 +53,8 @@ remote.elsewhere:
   it: Il server inoltra questo a un altro server, %{host}
   pl: "Serwer przekierowuje to na inny serwer: %{host}"
   uk: Сервер перенаправляє це на інший сервер, %{host}
+  sk: Server to presmeruje na iný server, %{host}
+  cs: Server to přesměrovává na jiný server, %{host}
   fa: سرور این درخواست را به سرور دیگری با نام %{host} هدایت می‌کند
 remote.timeout:
   en: "The server isn't responding"
@@ -66,6 +72,8 @@ remote.timeout:
   it: Il server non risponde
   pl: Serwer nie odpowiada
   uk: Сервер не відповідає
+  sk: Server neodpovedá
+  cs: Server neodpovídá
   fa: سرور پاسخ نمی‌دهد
 remote.lost:
   en: The connection to the server was lost
@@ -83,6 +91,8 @@ remote.lost:
   it: La connessione al server è stata persa
   pl: Utracono połączenie z serwerem
   uk: Підключення до сервера втрачено
+  sk: Pripojenie k serveru sa stratilo
+  cs: Připojení k serveru bylo ztraceno
   fa: اتصال به سرور قطع شد
 remote.needs_login:
   en: You need to sign in to this server
@@ -100,6 +110,8 @@ remote.needs_login:
   it: Devi accedere a questo server
   pl: Musisz zalogować się do tego serwera
   uk: Потрібно увійти на цей сервер
+  sk: K tomuto serveru sa musíte prihlásiť
+  cs: K tomuto serveru se musíte přihlásit
   fa: باید به این سرور وارد شوید
 remote.no_agent_key:
   en: No SSH agent key is available. Start your SSH agent and add a key, enter a password, or choose a key file
@@ -117,6 +129,8 @@ remote.no_agent_key:
   it: Nessuna chiave dell’agente SSH disponibile. Avvia l’agente SSH e aggiungi una chiave, immetti una password o scegli un file di chiave
   pl: Brak dostępnego klucza agenta SSH. Uruchom agenta SSH i dodaj klucz, wpisz hasło albo wybierz plik klucza
   uk: Немає доступного ключа агента SSH. Запустіть агент SSH і додайте ключ, введіть пароль або виберіть файл ключа
+  sk: Nie je dostupný žiadny kľúč agenta SSH. Spustite agenta SSH a pridajte kľúč, zadajte heslo alebo vyberte súbor kľúča
+  cs: Není k dispozici žádný klíč agenta SSH. Spusťte agenta SSH a přidejte klíč, zadejte heslo nebo vyberte soubor klíče
   fa: هیچ کلید SSH agent در دسترس نیست. SSH agent خود را راه‌اندازی کرده و یک کلید اضافه کنید، رمز عبور وارد کنید، یا یک فایل کلید انتخاب کنید
 remote.agent_refused:
   en: The server accepted none of your SSH agent's keys. Enter a password or choose a key file
@@ -134,6 +148,8 @@ remote.agent_refused:
   it: Il server non ha accettato nessuna chiave del tuo agente SSH. Immetti una password o scegli un file di chiave
   pl: Serwer nie zaakceptował żadnego z kluczy agenta SSH. Wpisz hasło lub wybierz plik klucza
   uk: Сервер не прийняв жодного з ключів вашого агента SSH. Введіть пароль або виберіть файл ключа
+  sk: Server neprijal žiadny z kľúčov vášho agenta SSH. Zadajte heslo alebo vyberte súbor kľúča
+  cs: Server nepřijal žádný z klíčů vašeho agenta SSH. Zadejte heslo nebo vyberte soubor klíče
   fa: سرور هیچ‌یک از کلیدهای SSH agent شما را نپذیرفت. رمز عبور وارد کنید یا یک فایل کلید انتخاب کنید
 remote.login_failed:
   en: The user name or password is incorrect
@@ -151,6 +167,8 @@ remote.login_failed:
   it: Il nome utente o la password non sono corretti
   pl: Nazwa użytkownika lub hasło jest nieprawidłowe
   uk: Неправильне ім’я користувача або пароль
+  sk: Používateľské meno alebo heslo je nesprávne
+  cs: Uživatelské jméno nebo heslo je nesprávné
   fa: نام کاربری یا رمز عبور نادرست است
 remote.host_unknown:
   en: "First connection to this server. Check that its key fingerprint is %{fingerprint}"
@@ -168,6 +186,8 @@ remote.host_unknown:
   it: Prima connessione a questo server. Verifica che l’impronta digitale della sua chiave sia %{fingerprint}
   pl: Pierwsze połączenie z tym serwerem. Sprawdź, czy odcisk palca jego klucza to %{fingerprint}
   uk: Перше підключення до цього сервера. Переконайтеся, що відбиток його ключа — %{fingerprint}
+  sk: Prvé pripojenie k tomuto serveru. Skontrolujte, či odtlačok jeho kľúča je %{fingerprint}
+  cs: První připojení k tomuto serveru. Ověřte, že otisk jeho klíče je %{fingerprint}
   fa: نخستین اتصال به این سرور است. بررسی کنید که اثر انگشت کلید آن %{fingerprint} باشد
 remote.host_changed:
   en: "The key of %{host} has changed. Someone may be intercepting the connection; Arke did not connect"
@@ -185,7 +205,28 @@ remote.host_changed:
   it: "La chiave di %{host} è cambiata. Qualcuno potrebbe intercettare la connessione: Arke non si è connesso"
   pl: Klucz serwera %{host} został zmieniony. Ktoś może przechwytywać połączenie; Arke nie połączył się
   uk: Ключ %{host} змінився. Підключення могли перехопити; Arke не підключився
+  sk: Kľúč servera %{host} sa zmenil. Niekto môže zachytávať pripojenie; Arke sa nepripojil
+  cs: Klíč serveru %{host} se změnil. Připojení může někdo odposlouchávat; Arke se nepřipojil
   fa: کلید %{host} تغییر کرده است. ممکن است کسی در حال شنود اتصال باشد؛ Arke متصل نشد
+remote.old_host_key:
+  en: "This server only signs with SHA-1, which is outdated; sign in to allow it"
+  zh-TW: "這台伺服器只支援過時的 SHA-1 簽章，登入時可選擇允許"
+  zh-CN: "此服务器只支持过时的 SHA-1 签名，登录时可选择允许"
+  de: "Dieser Server signiert nur mit dem veralteten SHA-1; melden Sie sich an, um dies zu erlauben"
+  es: "Este servidor solo firma con SHA-1, que está obsoleto; inicie sesión para permitirlo"
+  pt-BR: "Este servidor só assina com SHA-1, que está desatualizado; entre para permitir"
+  ja: "このサーバーは古い SHA-1 の署名にしか対応していません。許可するにはサインインしてください"
+  ru: "Этот сервер подписывает только устаревшим SHA-1; войдите, чтобы разрешить это"
+  fr: "Ce serveur ne signe qu'avec SHA-1, qui est obsolète ; connectez-vous pour l'autoriser"
+  ko: "이 서버는 오래된 SHA-1 서명만 지원합니다. 허용하려면 로그인하세요"
+  th: "เซิร์ฟเวอร์นี้ลงลายเซ็นด้วย SHA-1 ที่ล้าสมัยเท่านั้น ลงชื่อเข้าใช้เพื่ออนุญาต"
+  vi: "Máy chủ này chỉ ký bằng SHA-1 đã lỗi thời; hãy đăng nhập để cho phép"
+  it: "Questo server firma solo con SHA-1, che è obsoleto: accedi per consentirlo"
+  pl: "Ten serwer podpisuje tylko przestarzałym SHA-1; zaloguj się, aby na to zezwolić"
+  uk: "Цей сервер підписує лише застарілим SHA-1; увійдіть, щоб дозволити це"
+  sk: "Tento server podpisuje len zastaraným SHA-1; prihláste sa, aby ste to povolili"
+  cs: "Tento server podepisuje jen zastaralým SHA-1; chcete-li to povolit, přihlaste se"
+  fa: این سرور فقط با SHA-1 امضا می‌کند که قدیمی است؛ برای اجازه دادن به آن وارد شوید
 remote.insecure:
   en: "This connection would not be encrypted; sign in to allow it"
   zh-TW: "這個連線不會加密，登入時可選擇允許"
@@ -202,6 +243,8 @@ remote.insecure:
   it: "Questa connessione non sarebbe crittografata: accedi per consentirla"
   pl: To połączenie nie byłoby szyfrowane; zaloguj się, aby na to zezwolić
   uk: Це підключення не буде зашифроване; увійдіть, щоб дозволити його
+  sk: Toto pripojenie by nebolo šifrované; prihláste sa, aby ste ho povolili
+  cs: Toto připojení by nebylo šifrované; chcete-li to povolit, přihlaste se
   fa: این اتصال رمزگذاری نمی‌شود؛ برای اجازه دادن به آن وارد شوید
 remote.bad_key:
   en: "Can't use the key file: %{reason}"
@@ -219,6 +262,8 @@ remote.bad_key:
   it: "Impossibile usare il file della chiave: %{reason}"
   pl: "Nie można użyć pliku klucza: %{reason}"
   uk: "Не вдалося використати файл ключа: %{reason}"
+  sk: "Súbor kľúča sa nedá použiť: %{reason}"
+  cs: "Soubor klíče nelze použít: %{reason}"
   fa: "امکان استفاده از فایل کلید وجود ندارد: %{reason}"
 remote.not_found:
   en: The item was not found on the server
@@ -236,6 +281,8 @@ remote.not_found:
   it: Elemento non trovato sul server
   pl: Nie znaleziono elementu na serwerze
   uk: Елемент не знайдено на сервері
+  sk: Položka sa na serveri nenašla
+  cs: Položka nebyla na serveru nalezena
   fa: مورد روی سرور پیدا نشد
 remote.denied:
   en: The server denied access
@@ -253,6 +300,8 @@ remote.denied:
   it: Il server ha negato l’accesso
   pl: Serwer odmówił dostępu
   uk: Сервер відмовив у доступі
+  sk: Server odmietol prístup
+  cs: Server odepřel přístup
   fa: سرور دسترسی را رد کرد
 remote.exists:
   en: An item with that name already exists
@@ -270,6 +319,8 @@ remote.exists:
   it: Esiste già un elemento con quel nome
   pl: Element o tej nazwie już istnieje
   uk: Елемент з таким іменем уже існує
+  sk: Položka s týmto názvom už existuje
+  cs: Položka s tímto názvem již existuje
   fa: موردی با این نام از قبل وجود دارد
 remote.too_large:
   en: Too large to preview from the server
@@ -287,6 +338,8 @@ remote.too_large:
   it: Troppo grande per l’anteprima dal server
   pl: Za duży, aby wyświetlić podgląd z serwera
   uk: Завеликий для перегляду із сервера
+  sk: Príliš veľký na ukážku zo servera
+  cs: Příliš velké pro náhled ze serveru
   fa: برای پیش‌نمایش از سرور بیش از حد بزرگ است
 remote.cancelled:
   en: Cancelled
@@ -304,6 +357,8 @@ remote.cancelled:
   it: Annullato
   pl: Anulowano
   uk: Скасовано
+  sk: Zrušené
+  cs: Zrušeno
   fa: لغو شد
 remote.server:
   en: "The server reported an error: %{reason}"
@@ -321,6 +376,8 @@ remote.server:
   it: "Il server ha segnalato un errore: %{reason}"
   pl: "Serwer zgłosił błąd: %{reason}"
   uk: "Сервер повідомив про помилку: %{reason}"
+  sk: "Server ohlásil chybu: %{reason}"
+  cs: "Server ohlásil chybu: %{reason}"
   fa: "سرور خطایی گزارش داد: %{reason}"
 remote.cert:
   en: "The server's certificate isn't trusted"
@@ -338,6 +395,8 @@ remote.cert:
   it: Il certificato del server non è attendibile
   pl: Certyfikat serwera nie jest zaufany
   uk: Сертифікат сервера не є довіреним
+  sk: Certifikátu servera sa nedôveruje
+  cs: Certifikát serveru není důvěryhodný
   fa: گواهی سرور مورد اعتماد نیست
 remote.read_only:
   en: The device doesn't allow this change
@@ -355,6 +414,8 @@ remote.read_only:
   it: Il dispositivo non consente questa modifica
   pl: Urządzenie nie zezwala na tę zmianę
   uk: Пристрій не дозволяє цю зміну
+  sk: Zariadenie túto zmenu nepovoľuje
+  cs: Zařízení tuto změnu nepovoluje
   fa: دستگاه اجازه این تغییر را نمی‌دهد
 remote.unsupported:
   en: The device can't do this itself
@@ -372,6 +433,8 @@ remote.unsupported:
   it: Il dispositivo non può eseguire questa operazione da solo
   pl: Urządzenie nie może tego zrobić samo
   uk: Пристрій не може виконати це самостійно
+  sk: Zariadenie to samo nedokáže
+  cs: Zařízení to samo nedokáže
   fa: دستگاه خودش نمی‌تواند این کار را انجام دهد
 remote.no_space:
   en: There isn't enough free space on the device
@@ -389,6 +452,8 @@ remote.no_space:
   it: Spazio libero insufficiente sul dispositivo
   pl: Na urządzeniu nie ma wystarczająco dużo wolnego miejsca
   uk: На пристрої недостатньо вільного місця
+  sk: V zariadení nie je dostatok voľného miesta
+  cs: Na zařízení není dostatek volného místa
   fa: فضای خالی کافی روی دستگاه وجود ندارد
 remote.incomplete:
   en: The copy came out incomplete and was removed. The original is unchanged
@@ -406,6 +471,8 @@ remote.incomplete:
   it: La copia è risultata incompleta ed è stata rimossa. L’originale è invariato
   pl: Kopia okazała się niekompletna i została usunięta. Oryginał pozostał bez zmian
   uk: Копія вийшла неповною й була видалена. Оригінал не змінено
+  sk: Kópia vyšla neúplná a bola odstránená. Originál zostal nezmenený
+  cs: Kopie byla neúplná a byla odstraněna. Originál zůstal beze změny
   fa: کپی ناقص انجام شد و حذف گردید. مورد اصلی بدون تغییر است
 remote.left_behind:
   en: "“%{name}” may be incomplete on the device and couldn't be removed. Delete it there"
@@ -423,6 +490,8 @@ remote.left_behind:
   it: "“%{name}” potrebbe essere incompleto sul dispositivo e non è stato possibile rimuoverlo. Eliminalo da lì"
   pl: Element „%{name}” może być niekompletny na urządzeniu i nie można go usunąć. Usuń go tam
   uk: "«%{name}» на пристрої може бути неповним, і його не вдалося видалити. Видаліть його там"
+  sk: "„%{name}“ môže byť v zariadení neúplný a nepodarilo sa ho odstrániť. Odstráňte ho tam"
+  cs: Položka „%{name}“ může být na zařízení neúplná a nepodařilo se ji odstranit. Odstraňte ji tam
   fa: ممکن است «%{name}» روی دستگاه ناقص باشد و امکان حذف آن وجود نداشت. آن را مستقیماً از دستگاه حذف کنید
 remote.locked:
   en: The phone denied access. Unlock it and choose File transfer on it
@@ -440,6 +509,8 @@ remote.locked:
   it: Il telefono ha negato l’accesso. Sbloccalo e scegli Trasferimento file sul telefono
   pl: Telefon odmówił dostępu. Odblokuj go i wybierz na nim opcję Transfer plików
   uk: Телефон відмовив у доступі. Розблокуйте його й виберіть на ньому «Передавання файлів»
+  sk: Telefón odmietol prístup. Odomknite ho a vyberte na ňom Prenos súborov
+  cs: Telefon odepřel přístup. Odemkněte jej a vyberte na něm Přenos souborů
   fa: تلفن دسترسی را رد کرد. قفل آن را باز کنید و گزینه انتقال فایل (File transfer) را انتخاب کنید
 remote.device_gone:
   en: The device was disconnected
@@ -457,6 +528,8 @@ remote.device_gone:
   it: Il dispositivo è stato disconnesso
   pl: Urządzenie zostało odłączone
   uk: Пристрій відключено
+  sk: Zariadenie bolo odpojené
+  cs: Zařízení bylo odpojeno
   fa: اتصال دستگاه قطع شد
 remote.device_silent:
   en: The device isn't answering. Unlock it, then unplug it and plug it in again
@@ -474,4 +547,6 @@ remote.device_silent:
   it: Il dispositivo non risponde. Sbloccalo, poi scollegalo e ricollegalo
   pl: Urządzenie nie odpowiada. Odblokuj je, a następnie odłącz i podłącz ponownie
   uk: Пристрій не відповідає. Розблокуйте його, потім від’єднайте й під’єднайте знову
+  sk: Zariadenie neodpovedá. Odomknite ho, potom ho odpojte a znova pripojte
+  cs: Zařízení neodpovídá. Odemkněte je, poté odpojte a znovu připojte
   fa: دستگاه پاسخ نمی‌دهد. قفل آن را باز کنید، سپس آن را جدا کرده و دوباره متصل کنید

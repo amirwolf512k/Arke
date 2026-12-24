@@ -118,11 +118,15 @@ jobs:
               )
               assert marker in lib, "marker missing in crates/lang/src/lib.rs"
               lib = lib.replace(marker, entry + marker, 1)
-              lib = lib.replace(
-                  '("uk-UA", "uk"),\n        ] {',
-                  '("uk-UA", "uk"),\n            ("fa-IR", "fa"),\n            ("fa-AF", "fa"),\n        ] {',
-                  1,
-              )
+              if '("fa-IR", "fa")' not in lib:
+                  import re
+                  lib, n = re.subn(
+                      r'(\n        \] \{)',
+                      '\n            ("fa-IR", "fa"),\n            ("fa-AF", "fa"),\\1',
+                      lib,
+                      count=1,
+                  )
+                  assert n == 1, "could not insert fa-IR test into crates/lang/src/lib.rs"
               lib = lib.replace(
                   'assert_eq!(after, ["zh-TW", "zh-CN", "ja", "ko", "th"]);',
                   'assert_eq!(after, ["zh-TW", "zh-CN", "ja", "ko", "th", "fa"]);',

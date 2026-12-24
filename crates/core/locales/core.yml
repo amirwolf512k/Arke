@@ -16,6 +16,8 @@ type.folder:
   it: Cartella
   pl: Folder
   uk: Папка
+  sk: Priečinok
+  cs: Složka
   fa: پوشه
 type.folder_link:
   en: Folder shortcut
@@ -33,6 +35,8 @@ type.folder_link:
   it: Collegamento a cartella
   pl: Skrót do folderu
   uk: Ярлик папки
+  sk: Odkaz na priečinok
+  cs: Zástupce složky
   fa: میانبر پوشه
 type.file:
   en: File
@@ -50,6 +54,8 @@ type.file:
   it: File
   pl: Plik
   uk: Файл
+  sk: Súbor
+  cs: Soubor
   fa: فایل
 type.ext_file:
   en: "%{ext} File"
@@ -67,6 +73,8 @@ type.ext_file:
   it: File %{ext}
   pl: Plik %{ext}
   uk: Файл %{ext}
+  sk: Súbor %{ext}
+  cs: Soubor %{ext}
   fa: فایل %{ext}
 type.text:
   en: Text Document
@@ -84,6 +92,8 @@ type.text:
   it: Documento di testo
   pl: Dokument tekstowy
   uk: Текстовий документ
+  sk: Textový dokument
+  cs: Textový dokument
   fa: سند متنی
 type.markdown:
   en: Markdown Document
@@ -101,6 +111,8 @@ type.markdown:
   it: Documento Markdown
   pl: Dokument Markdown
   uk: Документ Markdown
+  sk: Dokument Markdown
+  cs: Dokument Markdown
   fa: سند Markdown
 type.exe:
   en: Application
@@ -118,6 +130,8 @@ type.exe:
   it: Applicazione
   pl: Aplikacja
   uk: За замовчуванням
+  sk: Aplikácia
+  cs: Aplikace
   fa: برنامه
 type.msi:
   en: Windows Installer
@@ -135,6 +149,8 @@ type.msi:
   it: Windows Installer
   pl: Instalator Windows
   uk: Інсталятор Windows
+  sk: Inštalátor Windows
+  cs: Instalační program Windows
   fa: نصب‌کننده Windows
 type.dll:
   en: Application Extension
@@ -152,6 +168,8 @@ type.dll:
   it: Estensione dell’applicazione
   pl: Rozszerzenie aplikacji
   uk: Розширення програми
+  sk: Rozšírenie aplikácie
+  cs: Rozšíření aplikace
   fa: افزونه برنامه
 type.lnk:
   en: Shortcut
@@ -169,6 +187,8 @@ type.lnk:
   it: Collegamento
   pl: Skrót
   uk: Ярлик
+  sk: Odkaz
+  cs: Zástupce
   fa: میانبر
 type.url:
   en: Internet Shortcut
@@ -186,6 +206,8 @@ type.url:
   it: Collegamento a Internet
   pl: Skrót internetowy
   uk: Ярлик інтернету
+  sk: Internetový odkaz
+  cs: Internetový zástupce
   fa: میانبر اینترنتی
 type.batch:
   en: Batch File
@@ -203,6 +225,8 @@ type.batch:
   it: File batch
   pl: Plik wsadowy
   uk: Пакетний файл
+  sk: Dávkový súbor
+  cs: Dávkový soubor
   fa: فایل Batch
 type.ps1:
   en: PowerShell Script
@@ -220,6 +244,8 @@ type.ps1:
   it: Script PowerShell
   pl: Skrypt PowerShell
   uk: Скрипт PowerShell
+  sk: Skript PowerShell
+  cs: Skript PowerShellu
   fa: اسکریپت PowerShell
 type.zip:
   en: ZIP Archive
@@ -237,6 +263,8 @@ type.zip:
   it: Archivio ZIP
   pl: Archiwum ZIP
   uk: Архів ZIP
+  sk: Archív ZIP
+  cs: Archiv ZIP
   fa: آرشیو ZIP
 type.7z:
   en: 7-Zip Archive
@@ -254,6 +282,8 @@ type.7z:
   it: Archivio 7-Zip
   pl: Archiwum 7-Zip
   uk: Архів 7-Zip
+  sk: Archív 7-Zip
+  cs: Archiv 7-Zip
   fa: آرشیو 7-Zip
 type.rar:
   en: RAR Archive
@@ -271,6 +301,8 @@ type.rar:
   it: Archivio RAR
   pl: Archiwum RAR
   uk: Архів RAR
+  sk: Archív RAR
+  cs: Archiv RAR
   fa: آرشیو RAR
 type.jpeg:
   en: JPEG Image
@@ -288,6 +320,8 @@ type.jpeg:
   it: Immagine JPEG
   pl: Obraz JPEG
   uk: Зображення JPEG
+  sk: Obrázok JPEG
+  cs: Obrázek JPEG
   fa: تصویر JPEG
 type.png:
   en: PNG Image
@@ -305,6 +339,8 @@ type.png:
   it: Immagine PNG
   pl: Obraz PNG
   uk: Зображення PNG
+  sk: Obrázok PNG
+  cs: Obrázek PNG
   fa: تصویر PNG
 type.gif:
   en: GIF Image
@@ -322,6 +358,8 @@ type.gif:
   it: Immagine GIF
   pl: Obraz GIF
   uk: Зображення GIF
+  sk: Obrázok GIF
+  cs: Obrázek GIF
   fa: تصویر GIF
 type.webp:
   en: WebP Image
@@ -339,6 +377,8 @@ type.webp:
   it: Immagine WebP
   pl: Obraz WebP
   uk: Зображення WebP
+  sk: Obrázok WebP
+  cs: Obrázek WebP
   fa: تصویر WebP
 type.svg:
   en: SVG Image
@@ -356,6 +396,8 @@ type.svg:
   it: Immagine SVG
   pl: Obraz SVG
   uk: Зображення SVG
+  sk: Obrázok SVG
+  cs: Obrázek SVG
   fa: تصویر SVG
 type.ico:
   en: Icon
@@ -373,6 +415,8 @@ type.ico:
   it: Icona
   pl: Ikona
   uk: Значок
+  sk: Ikona
+  cs: Ikona
   fa: آیکون
 type.mp3:
   en: MP3 Audio
@@ -390,6 +434,8 @@ type.mp3:
   it: File audio MP3
   pl: Dźwięk MP3
   uk: Аудіо MP3
+  sk: Zvuk MP3
+  cs: Zvuk MP3
   fa: صوت MP3
 type.wav:
   en: WAV Audio
@@ -407,6 +453,8 @@ type.wav:
   it: File audio WAV
   pl: Dźwięk WAV
   uk: Аудіо WAV
+  sk: Zvuk WAV
+  cs: Zvuk WAV
   fa: صوت WAV
 type.flac:
   en: FLAC Audio
@@ -424,6 +472,8 @@ type.flac:
   it: File audio FLAC
   pl: Dźwięk FLAC
   uk: Аудіо FLAC
+  sk: Zvuk FLAC
+  cs: Zvuk FLAC
   fa: صوت FLAC
 type.mp4:
   en: MP4 Video
@@ -441,6 +491,8 @@ type.mp4:
   it: File video MP4
   pl: Wideo MP4
   uk: Відео MP4
+  sk: Video MP4
+  cs: Video MP4
   fa: ویدیوی MP4
 type.mkv:
   en: MKV Video
@@ -458,6 +510,8 @@ type.mkv:
   it: File video MKV
   pl: Wideo MKV
   uk: Відео MKV
+  sk: Video MKV
+  cs: Video MKV
   fa: ویدیوی MKV
 type.mov:
   en: QuickTime Video
@@ -475,6 +529,8 @@ type.mov:
   it: File video QuickTime
   pl: Wideo QuickTime
   uk: Відео QuickTime
+  sk: Video QuickTime
+  cs: Video QuickTime
   fa: ویدیوی QuickTime
 type.pdf:
   en: PDF Document
@@ -492,6 +548,8 @@ type.pdf:
   it: Documento PDF
   pl: Dokument PDF
   uk: Документ PDF
+  sk: Dokument PDF
+  cs: Dokument PDF
   fa: سند PDF
 type.word:
   en: Word Document
@@ -509,6 +567,8 @@ type.word:
   it: Documento Word
   pl: Dokument programu Word
   uk: Документ Word
+  sk: Dokument programu Word
+  cs: Dokument aplikace Word
   fa: سند Word
 type.excel:
   en: Excel Spreadsheet
@@ -526,6 +586,8 @@ type.excel:
   it: Foglio di calcolo Excel
   pl: Arkusz programu Excel
   uk: Таблиця Excel
+  sk: Zošit programu Excel
+  cs: List aplikace Excel
   fa: صفحه‌گسترده Excel
 type.powerpoint:
   en: PowerPoint Presentation
@@ -543,6 +605,8 @@ type.powerpoint:
   it: Presentazione PowerPoint
   pl: Prezentacja programu PowerPoint
   uk: Презентація PowerPoint
+  sk: Prezentácia programu PowerPoint
+  cs: Prezentace aplikace PowerPoint
   fa: ارائه PowerPoint
 type.csv:
   en: CSV File
@@ -560,6 +624,8 @@ type.csv:
   it: File CSV
   pl: Plik CSV
   uk: Файл CSV
+  sk: Súbor CSV
+  cs: Soubor CSV
   fa: فایل CSV
 type.json:
   en: JSON File
@@ -577,6 +643,8 @@ type.json:
   it: File JSON
   pl: Plik JSON
   uk: Файл JSON
+  sk: Súbor JSON
+  cs: Soubor JSON
   fa: فایل JSON
 type.xml:
   en: XML File
@@ -594,6 +662,8 @@ type.xml:
   it: File XML
   pl: Plik XML
   uk: Файл XML
+  sk: Súbor XML
+  cs: Soubor XML
   fa: فایل XML
 type.html:
   en: HTML Document
@@ -611,6 +681,8 @@ type.html:
   it: Documento HTML
   pl: Dokument HTML
   uk: Документ HTML
+  sk: Dokument HTML
+  cs: Dokument HTML
   fa: سند HTML
 type.rust:
   en: Rust Source
@@ -628,6 +700,8 @@ type.rust:
   it: Codice sorgente Rust
   pl: Kod źródłowy Rust
   uk: Вихідний код Rust
+  sk: Zdrojový kód Rust
+  cs: Zdrojový kód Rust
   fa: کد منبع Rust
 type.python:
   en: Python Source
@@ -645,6 +719,8 @@ type.python:
   it: Codice sorgente Python
   pl: Kod źródłowy Python
   uk: Вихідний код Python
+  sk: Zdrojový kód Python
+  cs: Zdrojový kód Python
   fa: کد منبع Python
 type.javascript:
   en: JavaScript File
@@ -662,6 +738,8 @@ type.javascript:
   it: File JavaScript
   pl: Plik JavaScript
   uk: Файл JavaScript
+  sk: Súbor JavaScript
+  cs: Soubor JavaScript
   fa: فایل JavaScript
 type.typescript:
   en: TypeScript File
@@ -679,6 +757,8 @@ type.typescript:
   it: File TypeScript
   pl: Plik TypeScript
   uk: Файл TypeScript
+  sk: Súbor TypeScript
+  cs: Soubor TypeScript
   fa: فایل TypeScript
 type.toml:
   en: TOML File
@@ -696,6 +776,8 @@ type.toml:
   it: File TOML
   pl: Plik TOML
   uk: Файл TOML
+  sk: Súbor TOML
+  cs: Soubor TOML
   fa: فایل TOML
 type.yaml:
   en: YAML File
@@ -713,6 +795,8 @@ type.yaml:
   it: File YAML
   pl: Plik YAML
   uk: Файл YAML
+  sk: Súbor YAML
+  cs: Soubor YAML
   fa: فایل YAML
 type.iso:
   en: Disc Image
@@ -730,6 +814,8 @@ type.iso:
   it: Immagine disco
   pl: Obraz dysku
   uk: Образ диска
+  sk: Obraz disku
+  cs: Obraz disku
   fa: تصویر دیسک
 # ─── File name validation (path::validate_file_name)
 name.empty:
@@ -748,6 +834,8 @@ name.empty:
   it: Il nome non può essere vuoto
   pl: Nazwa nie może być pusta
   uk: Ім’я не може бути порожнім
+  sk: Názov nemôže byť prázdny
+  cs: Název nesmí být prázdný
   fa: نام نمی‌تواند خالی باشد
 name.bad_chars:
   en: 'A name can''t contain any of these characters: \ / : * ? " < > |'
@@ -765,6 +853,8 @@ name.bad_chars:
   it: "Un nome non può contenere nessuno di questi caratteri: \\ / : * ? \" < > |"
   pl: "Nazwa nie może zawierać żadnego z tych znaków: \\ / : * ? \" < > |"
   uk: "Ім’я не може містити жодного з таких символів: \\ / : * ? \" < > |"
+  sk: "Názov nemôže obsahovať žiadny z týchto znakov: \\ / : * ? \" < > |"
+  cs: "Název nesmí obsahovat žádný z těchto znaků: \\ / : * ? \" < > |"
   fa: "نام نمی‌تواند شامل هیچ‌یک از این نویسه‌ها باشد: \\ / : * ? \" < > |"
 name.trailing:
   en: A name can't end with a period or a space
@@ -782,6 +872,8 @@ name.trailing:
   it: Un nome non può terminare con un punto o uno spazio
   pl: Nazwa nie może kończyć się kropką ani spacją
   uk: Ім’я не може закінчуватися крапкою чи пробілом
+  sk: Názov nemôže končiť bodkou ani medzerou
+  cs: Název nesmí končit tečkou ani mezerou
   fa: نام نمی‌تواند با نقطه یا فاصله پایان یابد
 name.too_long:
   en: The name is too long
@@ -799,6 +891,8 @@ name.too_long:
   it: Il nome è troppo lungo
   pl: Nazwa jest za długa
   uk: Ім’я задовге
+  sk: Názov je príliš dlhý
+  cs: Název je příliš dlouhý
   fa: نام بیش از حد طولانی است
 name.reserved:
   en: This name is reserved by Windows
@@ -816,6 +910,8 @@ name.reserved:
   it: Questo nome è riservato da Windows
   pl: Ta nazwa jest zarezerwowana przez system Windows
   uk: Це ім’я зарезервовано Windows
+  sk: Tento názov je vyhradený systémom Windows
+  cs: Tento název je ve Windows vyhrazen
   fa: این نام توسط Windows رزرو شده است
 # ─── Listing errors (service)
 io.internal:
@@ -834,6 +930,8 @@ io.internal:
   it: "Errore interno (registrato): segnalalo"
   pl: Błąd wewnętrzny (zapisany w dzienniku); zgłoś go
   uk: Внутрішня помилка (записано в журнал); повідомте про неї
+  sk: Vnútorná chyba (zapísaná do záznamu); nahláste ju
+  cs: Vnitřní chyba (zaznamenána do protokolu); nahlaste ji prosím
   fa: خطای داخلی (ثبت شد)؛ لطفاً آن را گزارش دهید
 io.not_found:
   en: This location can't be found
@@ -851,6 +949,8 @@ io.not_found:
   it: Impossibile trovare questa posizione
   pl: Nie można znaleźć tej lokalizacji
   uk: Не вдалося знайти це розташування
+  sk: Toto umiestnenie sa nenašlo
+  cs: Toto umístění nelze najít
   fa: این مکان پیدا نشد
 io.denied:
   en: Access denied
@@ -868,6 +968,8 @@ io.denied:
   it: Accesso negato
   pl: Odmowa dostępu
   uk: Доступ заборонено
+  sk: Prístup bol odmietnutý
+  cs: Přístup byl odepřen
   fa: دسترسی رد شد
 io.not_dir:
   en: "This isn't a folder"
@@ -885,6 +987,8 @@ io.not_dir:
   it: Questa non è una cartella
   pl: To nie jest folder
   uk: Це не папка
+  sk: Toto nie je priečinok
+  cs: Toto není složka
   fa: این یک پوشه نیست
 io.too_large:
   en: The file is too large
@@ -902,6 +1006,8 @@ io.too_large:
   it: Il file è troppo grande
   pl: Plik jest za duży
   uk: Файл завеликий
+  sk: Súbor je príliš veľký
+  cs: Soubor je příliš velký
   fa: فایل بیش از حد بزرگ است
 io.not_in_archive:
   en: Not available inside an archive
@@ -919,6 +1025,8 @@ io.not_in_archive:
   it: Non disponibile all’interno di un archivio
   pl: Niedostępne wewnątrz archiwum
   uk: Недоступно всередині архіву
+  sk: Vnútri archívu nie je dostupné
+  cs: Uvnitř archivu není k dispozici
   fa: در داخل آرشیو در دسترس نیست
 # ─── Extraction (archive)
 archive.folder_fallback:
@@ -937,6 +1045,8 @@ archive.folder_fallback:
   it: Estratto
   pl: Wypakowano
   uk: Видобуто
+  sk: Extrahované
+  cs: Extrahováno
   fa: استخراج‌شده
 archive.exists:
   en: "%{path} already exists"
@@ -954,6 +1064,8 @@ archive.exists:
   it: "%{path} esiste già"
   pl: "%{path} już istnieje"
   uk: "%{path} уже існує"
+  sk: "%{path} už existuje"
+  cs: "%{path} již existuje"
   fa: "%{path} از قبل وجود دارد"
 archive.zip_failed:
   en: "Couldn't create the zip file: %{error}"
@@ -971,6 +1083,8 @@ archive.zip_failed:
   it: "Impossibile creare il file zip: %{error}"
   pl: "Nie można utworzyć pliku zip: %{error}"
   uk: "Не вдалося створити файл zip: %{error}"
+  sk: "Súbor zip sa nepodarilo vytvoriť: %{error}"
+  cs: "Soubor zip se nepodařilo vytvořit: %{error}"
   fa: "ایجاد فایل zip انجام نشد: %{error}"
 archive.create_failed:
   en: "Couldn't create %{path}: %{error}"
@@ -988,6 +1102,8 @@ archive.create_failed:
   it: "Impossibile creare %{path}: %{error}"
   pl: "Nie można utworzyć: %{path}: %{error}"
   uk: "Не вдалося створити %{path}: %{error}"
+  sk: "Nepodarilo sa vytvoriť %{path}: %{error}"
+  cs: "Nelze vytvořit: %{path}: %{error}"
   fa: "ایجاد %{path} انجام نشد: %{error}"
 archive.open_failed:
   en: "Couldn't open the archive: %{error}"
@@ -1005,6 +1121,8 @@ archive.open_failed:
   it: "Impossibile aprire l’archivio: %{error}"
   pl: "Nie można otworzyć archiwum: %{error}"
   uk: "Не вдалося відкрити архів: %{error}"
+  sk: "Archív sa nepodarilo otvoriť: %{error}"
+  cs: "Archiv se nepodařilo otevřít: %{error}"
   fa: "باز کردن آرشیو انجام نشد: %{error}"
 archive.write_failed:
   en: "Couldn't write %{path}: %{error}"
@@ -1022,6 +1140,8 @@ archive.write_failed:
   it: "Impossibile scrivere %{path}: %{error}"
   pl: "Nie można zapisać: %{path}: %{error}"
   uk: "Не вдалося записати %{path}: %{error}"
+  sk: "Nepodarilo sa zapísať %{path}: %{error}"
+  cs: "Nelze zapsat: %{path}: %{error}"
   fa: "نوشتن %{path} انجام نشد: %{error}"
 archive.read_failed:
   en: "Couldn't read the archive (%{name}): %{error}"
@@ -1039,6 +1159,8 @@ archive.read_failed:
   it: "Impossibile leggere l’archivio (%{name}): %{error}"
   pl: "Nie można odczytać archiwum (%{name}): %{error}"
   uk: "Не вдалося прочитати архів (%{name}): %{error}"
+  sk: "Archív sa nepodarilo prečítať (%{name}): %{error}"
+  cs: "Archiv se nepodařilo přečíst (%{name}): %{error}"
   fa: "خواندن آرشیو (%{name}) انجام نشد: %{error}"
 archive.not_zip:
   en: "Not a valid zip file: %{error}"
@@ -1056,6 +1178,8 @@ archive.not_zip:
   it: "Non è un file zip valido: %{error}"
   pl: "To nie jest prawidłowy plik zip: %{error}"
   uk: "Недійсний файл zip: %{error}"
+  sk: "Nie je platný súbor zip: %{error}"
+  cs: "Neplatný soubor zip: %{error}"
   fa: "فایل zip معتبری نیست: %{error}"
 archive.not_tar:
   en: "Not a valid tar file: %{error}"
@@ -1073,6 +1197,8 @@ archive.not_tar:
   it: "Non è un file tar valido: %{error}"
   pl: "To nie jest prawidłowy plik tar: %{error}"
   uk: "Недійсний файл tar: %{error}"
+  sk: "Nie je platný súbor tar: %{error}"
+  cs: "Neplatný soubor tar: %{error}"
   fa: "فایل tar معتبری نیست: %{error}"
 archive.corrupt:
   en: "The archive is damaged: %{error}"
@@ -1090,6 +1216,8 @@ archive.corrupt:
   it: "L’archivio è danneggiato: %{error}"
   pl: "Archiwum jest uszkodzone: %{error}"
   uk: "Архів пошкоджено: %{error}"
+  sk: "Archív je poškodený: %{error}"
+  cs: "Archiv je poškozený: %{error}"
   fa: "آرشیو آسیب دیده است: %{error}"
 archive.not_format:
   en: "Not a valid %{format} file: %{error}"
@@ -1107,6 +1235,8 @@ archive.not_format:
   it: "Non è un file %{format} valido: %{error}"
   pl: "To nie jest prawidłowy plik %{format}: %{error}"
   uk: "Недійсний файл %{format}: %{error}"
+  sk: "Nie je platný súbor %{format}: %{error}"
+  cs: "Neplatný soubor %{format}: %{error}"
   fa: "فایل %{format} معتبری نیست: %{error}"
 archive.encrypted:
   en: This archive is password-protected
@@ -1124,6 +1254,8 @@ archive.encrypted:
   it: Questo archivio è protetto da password
   pl: To archiwum jest chronione hasłem
   uk: Цей архів захищено паролем
+  sk: Tento archív je chránený heslom
+  cs: Tento archiv je chráněn heslem
   fa: این آرشیو با رمز عبور محافظت می‌شود
 archive.wrong_password:
   en: The password is incorrect
@@ -1141,6 +1273,8 @@ archive.wrong_password:
   it: La password non è corretta
   pl: Hasło jest nieprawidłowe
   uk: Неправильний пароль
+  sk: Heslo je nesprávne
+  cs: Heslo není správné
   fa: رمز عبور نادرست است
 archive.unsupported_method:
   en: "Compressed with %{method}, which Arke can't read"
@@ -1158,6 +1292,8 @@ archive.unsupported_method:
   it: Compresso con %{method}, che Arke non può leggere
   pl: Skompresowano metodą %{method}, której Arke nie może odczytać
   uk: Стиснуто методом %{method}, який Arke не може прочитати
+  sk: Skomprimované metódou %{method}, ktorú Arke nevie prečítať
+  cs: Zkomprimováno metodou %{method}, kterou Arke neumí přečíst
   fa: با روش %{method} فشرده شده است که Arke نمی‌تواند آن را بخواند
 archive.system_missing:
   en: "Opening %{format} files needs Windows 11 version 23H2 or later"
@@ -1175,6 +1311,8 @@ archive.system_missing:
   it: Per aprire i file %{format} serve Windows 11 versione 23H2 o successiva
   pl: Otwieranie plików %{format} wymaga systemu Windows 11 w wersji 23H2 lub nowszej
   uk: Для відкриття файлів %{format} потрібна Windows 11 версії 23H2 або новішої
+  sk: Otváranie súborov %{format} vyžaduje Windows 11 verzie 23H2 alebo novší
+  cs: Otevírání souborů %{format} vyžaduje Windows 11 verze 23H2 nebo novější
   fa: باز کردن فایل‌های %{format} به Windows 11 نسخه 23H2 یا بالاتر نیاز دارد
 archive.system_unsupported:
   en: "This version of Windows can't read this %{format} file (%{error}). The file may be damaged, or it may need Windows 11 version 23H2 or later."
@@ -1192,6 +1330,8 @@ archive.system_unsupported:
   it: Questa versione di Windows non può leggere questo file %{format} (%{error}). Il file potrebbe essere danneggiato oppure richiedere Windows 11 versione 23H2 o successiva.
   pl: Ta wersja systemu Windows nie może odczytać tego pliku %{format} (%{error}). Plik może być uszkodzony lub wymagać systemu Windows 11 w wersji 23H2 lub nowszej.
   uk: Ця версія Windows не може прочитати цей файл %{format} (%{error}). Файл може бути пошкоджений або потребувати Windows 11 версії 23H2 чи новішої.
+  sk: Táto verzia systému Windows nevie prečítať tento súbor %{format} (%{error}). Súbor môže byť poškodený alebo vyžaduje Windows 11 verzie 23H2 alebo novší.
+  cs: Tato verze Windows nemůže přečíst tento soubor %{format} (%{error}). Soubor může být poškozený nebo může vyžadovat Windows 11 verze 23H2 nebo novější.
   fa: این نسخه از Windows نمی‌تواند این فایل %{format} را بخواند (%{error}). ممکن است فایل آسیب دیده باشد یا به Windows 11 نسخه 23H2 یا بالاتر نیاز داشته باشد.
 archive.system_names:
   en: "This version of Windows can't handle some file names in this archive (characters outside the system language). Files before them were kept; Windows 11 version 23H2 or later can extract it all."
@@ -1209,6 +1349,8 @@ archive.system_names:
   it: Questa versione di Windows non può gestire alcuni nomi di file di questo archivio (caratteri al di fuori della lingua di sistema). I file precedenti sono stati mantenuti; Windows 11 versione 23H2 o successiva può estrarre tutto.
   pl: Ta wersja systemu Windows nie może obsłużyć niektórych nazw plików w tym archiwum (znaków spoza języka systemu). Pliki przed nimi zostały zachowane; system Windows 11 w wersji 23H2 lub nowszej może wypakować wszystko.
   uk: Ця версія Windows не може обробити деякі імена файлів в архіві (символи поза системною мовою). Файли до них збережено; Windows 11 версії 23H2 або новішої може видобути все.
+  sk: Táto verzia systému Windows nevie spracovať niektoré názvy súborov v tomto archíve (znaky mimo jazyka systému). Súbory pred nimi sa zachovali; Windows 11 verzie 23H2 alebo novší dokáže extrahovať všetko.
+  cs: Tato verze Windows neumí zpracovat některé názvy souborů v tomto archivu (znaky mimo jazyk systému). Soubory před nimi byly zachovány; Windows 11 verze 23H2 nebo novější umí extrahovat vše.
   fa: این نسخه از Windows نمی‌تواند برخی نام‌های فایل در این آرشیو را پردازش کند (نویسه‌های خارج از زبان سیستم). فایل‌های پیش از آن‌ها حفظ شدند؛ Windows 11 نسخه 23H2 یا بالاتر می‌تواند همه آن‌ها را استخراج کند.
 archive.tar_failed:
   en: "Windows' tar.exe failed: %{error}"
@@ -1226,6 +1368,8 @@ archive.tar_failed:
   it: "tar.exe di Windows non è riuscito: %{error}"
   pl: "Polecenie tar.exe systemu Windows nie powiodło się: %{error}"
   uk: "Не вдалося запустити tar.exe з Windows: %{error}"
+  sk: "Príkaz tar.exe systému Windows zlyhal: %{error}"
+  cs: "Příkaz tar.exe systému Windows selhal: %{error}"
   fa: "اجرای tar.exe در Windows با خطا مواجه شد: %{error}"
 archive.run_failed:
   en: "Couldn't run %{path}: %{error}"
@@ -1243,6 +1387,8 @@ archive.run_failed:
   it: "Impossibile eseguire %{path}: %{error}"
   pl: "Nie można uruchomić: %{path}: %{error}"
   uk: "Не вдалося запустити %{path}: %{error}"
+  sk: "Nepodarilo sa spustiť %{path}: %{error}"
+  cs: "Nelze spustit: %{path}: %{error}"
   fa: "اجرای %{path} انجام نشد: %{error}"
 archive.needs_file:
   en: "%{format} archives can only be read from a file on disk"
@@ -1260,6 +1406,8 @@ archive.needs_file:
   it: Gli archivi %{format} possono essere letti solo da un file su disco
   pl: Archiwa %{format} można odczytywać tylko z pliku na dysku
   uk: Архіви %{format} можна читати лише з файлу на диску
+  sk: Archívy %{format} je možné čítať iba zo súboru na disku
+  cs: Archivy %{format} lze číst pouze ze souboru na disku
   fa: آرشیوهای %{format} فقط از روی یک فایل روی دیسک قابل خواندن هستند
 archive.missing_part:
   en: "A part of this split archive is missing: %{name}"
@@ -1277,6 +1425,8 @@ archive.missing_part:
   it: "Manca una parte di questo archivio diviso: %{name}"
   pl: "Brakuje części tego archiwum wielowoluminowego: %{name}"
   uk: "У цьому багатотомному архіві бракує частини: %{name}"
+  sk: "Chýba časť tohto rozdeleného archívu: %{name}"
+  cs: "Chybí část tohoto vícedílného archivu: %{name}"
   fa: "بخشی از این آرشیو چندبخشی پیدا نشد: %{name}"
 archive.changed:
   en: "%{name} was changed after it was opened. Refresh and try again."
@@ -1294,6 +1444,8 @@ archive.changed:
   it: "%{name} è stato modificato dopo l’apertura. Aggiorna e riprova."
   pl: Element %{name} został zmieniony po otwarciu. Odśwież i spróbuj ponownie.
   uk: "%{name} змінено після відкриття. Оновіть і повторіть спробу."
+  sk: "%{name} sa po otvorení zmenil. Obnovte a skúste to znova."
+  cs: Položka %{name} byla po otevření změněna. Aktualizujte a zkuste to znovu.
   fa: "%{name} پس از باز شدن تغییر کرده است. بازخوانی کنید و دوباره تلاش کنید."
 archive.not_there:
   en: "%{name} isn't in the archive"
@@ -1311,6 +1463,8 @@ archive.not_there:
   it: "%{name} non è nell’archivio"
   pl: W archiwum nie ma elementu %{name}
   uk: "%{name} немає в архіві"
+  sk: "%{name} nie je v archíve"
+  cs: Položka %{name} v archivu není
   fa: "%{name} در آرشیو نیست"
 archive.declined:
   en: The archive's password is needed
@@ -1328,6 +1482,8 @@ archive.declined:
   it: Serve la password dell’archivio
   pl: Wymagane jest hasło archiwum
   uk: Потрібен пароль до архіву
+  sk: Je potrebné heslo archívu
+  cs: Je vyžadováno heslo archivu
   fa: رمز عبور آرشیو لازم است
 archive.into_itself:
   en: "%{name} can't be moved into itself"
@@ -1345,6 +1501,8 @@ archive.into_itself:
   it: Impossibile spostare %{name} al suo interno
   pl: Nie można przenieść elementu %{name} do niego samego
   uk: "%{name} не можна перемістити в самого себе"
+  sk: "%{name} sa nedá presunúť sám do seba"
+  cs: Položku %{name} nelze přesunout do ní samé
   fa: "%{name} نمی‌تواند به درون خودش منتقل شود"
 archive.replace_failed:
   en: "The zip file couldn't be replaced and is unchanged: %{error}"
@@ -1362,6 +1520,8 @@ archive.replace_failed:
   it: "Impossibile sostituire il file zip, che è rimasto invariato: %{error}"
   pl: "Nie można zastąpić pliku zip i pozostał bez zmian: %{error}"
   uk: "Не вдалося замінити файл zip, його не змінено: %{error}"
+  sk: "Súbor zip sa nepodarilo nahradiť a zostal nezmenený: %{error}"
+  cs: "Soubor zip se nepodařilo nahradit a zůstal beze změny: %{error}"
   fa: "جایگزینی فایل zip انجام نشد و بدون تغییر باقی مانده است: %{error}"
 archive.check_failed:
   en: The changed zip file didn't read back correctly, so the original was kept unchanged
@@ -1379,6 +1539,8 @@ archive.check_failed:
   it: Il file zip modificato non è stato riletto correttamente, quindi l’originale è stato mantenuto invariato
   pl: Zmieniony plik zip nie został poprawnie odczytany, więc oryginał pozostawiono bez zmian
   uk: Змінений файл zip неправильно прочитався назад, тому оригінал залишено без змін
+  sk: Zmenený súbor zip sa nepodarilo správne prečítať späť, preto zostal originál nezmenený
+  cs: Změněný soubor zip se nepodařilo správně přečíst zpět, proto byl originál ponechán beze změny
   fa: فایل zip تغییر یافته به‌درستی بازخوانی نشد، بنابراین فایل اصلی بدون تغییر حفظ شد
 archive.fixed_format:
   en: Only zip files can be changed. Items can still be copied out of this one.
@@ -1396,6 +1558,8 @@ archive.fixed_format:
   it: Solo i file zip possono essere modificati. Da questo si possono comunque copiare gli elementi.
   pl: Zmieniać można tylko pliki zip. Elementy nadal można z niego kopiować.
   uk: Змінювати можна лише файли zip. Елементи з цього архіву все одно можна скопіювати.
+  sk: Zmeniť sa dajú iba súbory zip. Položky z tohto archívu je stále možné kopírovať.
+  cs: Měnit lze pouze soubory zip. Položky z tohoto archivu lze stále kopírovat.
   fa: فقط فایل‌های zip قابل تغییر هستند. موارد همچنان می‌توانند از این آرشیو به بیرون کپی شوند.
 archive.fixed_split:
   en: This zip file is split into several files, so it can't be changed
@@ -1413,6 +1577,8 @@ archive.fixed_split:
   it: Questo file zip è diviso in più file, quindi non può essere modificato
   pl: Ten plik zip jest podzielony na kilka plików, więc nie można go zmienić
   uk: Цей файл zip розбито на кілька файлів, тому його не можна змінити
+  sk: Tento súbor zip je rozdelený na viac súborov, preto sa nedá zmeniť
+  cs: Tento soubor zip je rozdělen na několik souborů, proto jej nelze změnit
   fa: این فایل zip به چند فایل تقسیم شده است، بنابراین قابل تغییر نیست
 archive.fixed_program:
   en: This zip file has something else in front of it, such as a program that unpacks it, so it can't be changed
@@ -1430,6 +1596,8 @@ archive.fixed_program:
   it: Questo file zip ha qualcos’altro davanti, ad esempio un programma che lo estrae, quindi non può essere modificato
   pl: Przed tym plikiem zip znajduje się coś jeszcze, na przykład program go rozpakowujący, więc nie można go zmienić
   uk: Перед цим файлом zip є щось інше, як-от програма для розпакування, тому його не можна змінити
+  sk: Tento súbor zip má pred sebou niečo iné, napríklad program, ktorý ho rozbaľuje, preto sa nedá zmeniť
+  cs: Tento soubor zip má před sebou něco dalšího, například program, který jej rozbaluje, proto jej nelze změnit
   fa: پیش از این فایل zip محتوای دیگری مانند یک برنامه استخراج‌کننده قرار دارد، بنابراین قابل تغییر نیست
 archive.fixed_signed:
   en: This zip file is signed, and changing it would break the signature
@@ -1447,6 +1615,8 @@ archive.fixed_signed:
   it: Questo file zip è firmato e modificarlo invaliderebbe la firma
   pl: Ten plik zip jest podpisany, a jego zmiana unieważniłaby podpis
   uk: Цей файл zip підписано, і зміна порушить підпис
+  sk: Tento súbor zip je podpísaný a jeho zmena by podpis porušila
+  cs: Tento soubor zip je podepsán a jeho změna by podpis zneplatnila
   fa: این فایل zip امضا شده است و تغییر آن امضا را نامعتبر می‌کند
 archive.fixed_unknown:
   en: This zip file has something in it that Arke doesn't know and could lose, so it can't be changed
@@ -1464,6 +1634,8 @@ archive.fixed_unknown:
   it: Questo file zip contiene qualcosa che Arke non conosce e potrebbe perdere, quindi non può essere modificato
   pl: Ten plik zip zawiera coś, czego Arke nie zna i co mógłby utracić, więc nie można go zmienić
   uk: У цьому файлі zip є щось невідоме Arke, що може втратитися, тому його не можна змінити
+  sk: Tento súbor zip obsahuje niečo, čo Arke nepozná a mohol by to stratiť, preto sa nedá zmeniť
+  cs: Tento soubor zip obsahuje něco, co Arke nezná a mohl by to ztratit, proto jej nelze změnit
   fa: این فایل zip شامل محتوایی است که Arke آن را نمی‌شناسد و ممکن است از دست برود، بنابراین قابل تغییر نیست
 archive.fixed_nested:
   en: This archive is inside another one, so it can't be changed. Items can still be copied out of it.
@@ -1481,6 +1653,8 @@ archive.fixed_nested:
   it: Questo archivio si trova dentro un altro, quindi non può essere modificato. Gli elementi si possono comunque copiare.
   pl: To archiwum znajduje się w innym archiwum, więc nie można go zmienić. Elementy nadal można z niego kopiować.
   uk: Цей архів розташований усередині іншого, тому його не можна змінити. Елементи з нього все одно можна скопіювати.
+  sk: Tento archív je vo vnútri iného, preto sa nedá zmeniť. Položky z neho je stále možné kopírovať.
+  cs: Tento archiv je uvnitř jiného, proto jej nelze změnit. Položky z něj lze stále kopírovat.
   fa: این آرشیو درون آرشیو دیگری است، بنابراین قابل تغییر نیست. موارد همچنان می‌توانند از آن به بیرون کپی شوند.
 archive.fixed_passwords:
   en: The files in this zip file are protected in different ways, so nothing can be added to it
@@ -1498,6 +1672,8 @@ archive.fixed_passwords:
   it: I file di questo file zip sono protetti in modi diversi, quindi non è possibile aggiungerne altri
   pl: Pliki w tym pliku zip są chronione na różne sposoby, więc nie można do niego niczego dodać
   uk: Файли в цьому архіві zip захищено по-різному, тому нічого додати не можна
+  sk: Súbory v tomto súbore zip sú chránené rôznymi spôsobmi, preto sa do neho nedá nič pridať
+  cs: Soubory v tomto souboru zip jsou chráněny různými způsoby, proto do něj nelze nic přidat
   fa: فایل‌های داخل این فایل zip به روش‌های مختلفی محافظت شده‌اند، بنابراین نمی‌توان چیزی به آن اضافه کرد
 # ─── Date keywords for dm:… (English always works; these are the localized forms, comma-separated)
 query.dm.today:
@@ -1516,6 +1692,8 @@ query.dm.today:
   it: oggi
   pl: dzisiaj
   uk: сьогодні
+  sk: dnes
+  cs: dnes
   fa: امروز
 query.dm.yesterday:
   en: yesterday
@@ -1533,6 +1711,8 @@ query.dm.yesterday:
   it: ieri
   pl: wczoraj
   uk: учора
+  sk: vcera,včera
+  cs: vcera,včera
   fa: دیروز
 query.dm.thisweek:
   en: thisweek
@@ -1550,6 +1730,8 @@ query.dm.thisweek:
   it: questasettimana,settimana
   pl: tentydzien,tydzien
   uk: цьоготижня,цейтиждень
+  sk: tentotyzden,tyzden,týždeň
+  cs: tentotyden,tentotýden,tyden,týden
   fa: این‌هفته,این هفته
 query.dm.thismonth:
   en: thismonth
@@ -1567,6 +1749,8 @@ query.dm.thismonth:
   it: questomese,mese
   pl: tenmiesiac,miesiac
   uk: цьогомісяця,цеймісяць
+  sk: tentomesiac,mesiac
+  cs: tentomesic,tentoměsíc,mesic,měsíc
   fa: این‌ماه,این ماه
 query.dm.thisyear:
   en: thisyear
@@ -1584,7 +1768,29 @@ query.dm.thisyear:
   it: questanno,anno
   pl: tenrok,rok
   uk: цьогороку,цейрік
+  sk: tentorok,rok
+  cs: tentorok,rok
   fa: امسال,این‌سال
+# The word before the colon in `tag:work`. Commas separate several that are understood.
+query.tag:
+  en: tag,tags
+  zh-TW: 標籤
+  zh-CN: 标签
+  de: tag,tags
+  es: etiqueta,etiquetas
+  pt-BR: etiqueta,etiquetas
+  ja: タグ
+  ru: тег,теги
+  fr: étiquette,etiquette,étiquettes,etiquettes
+  ko: 태그
+  th: แท็ก
+  vi: thẻ
+  it: etichetta,etichette
+  pl: etykieta,etykiety
+  uk: тег,теги
+  sk: štítok,štítky,stitok,stitky
+  cs: stitek,štítek,stitky,štítky
+  fa: برچسب,برچسب‌ها
 # ─── Network locations (SMB)
 io.net_not_found:
   en: "Can't find the network path; check the server name and that the server is on"
@@ -1602,6 +1808,8 @@ io.net_not_found:
   it: "Impossibile trovare il percorso di rete: controlla il nome del server e che sia acceso"
   pl: Nie można znaleźć ścieżki sieciowej; sprawdź nazwę serwera i czy serwer jest włączony
   uk: Не вдалося знайти мережевий шлях; перевірте ім’я сервера й чи сервер увімкнено
+  sk: Sieťová cesta sa nenašla; skontrolujte názov servera a či je server zapnutý
+  cs: Síťovou cestu nelze najít; zkontrolujte název serveru a zda je server zapnutý
   fa: مسیر شبکه پیدا نشد؛ نام سرور و روشن بودن آن را بررسی کنید
 io.net_offline:
   en: "The server isn't responding; check your network or VPN connection"
@@ -1619,6 +1827,8 @@ io.net_offline:
   it: "Il server non risponde: controlla la connessione di rete o VPN"
   pl: Serwer nie odpowiada; sprawdź połączenie sieciowe lub VPN
   uk: Сервер не відповідає; перевірте мережу чи VPN
+  sk: Server neodpovedá; skontrolujte sieťové pripojenie alebo VPN
+  cs: Server neodpovídá; zkontrolujte síťové připojení nebo VPN
   fa: سرور پاسخ نمی‌دهد؛ اتصال شبکه یا VPN خود را بررسی کنید
 io.net_no_share:
   en: The server has no shared folder with this name
@@ -1636,6 +1846,8 @@ io.net_no_share:
   it: Il server non ha una cartella condivisa con questo nome
   pl: Serwer nie ma folderu udostępnionego o tej nazwie
   uk: На сервері немає спільної папки з таким іменем
+  sk: Server nemá zdieľaný priečinok s týmto názvom
+  cs: Server nemá sdílenou složku s tímto názvem
   fa: سرور هیچ پوشه اشتراکی با این نام ندارد
 io.net_other_account:
   en: You're already connected to this server with a different account; disconnect it first
@@ -1653,6 +1865,8 @@ io.net_other_account:
   it: "Sei già connesso a questo server con un altro account: disconnettilo prima"
   pl: Jesteś już połączony z tym serwerem za pomocą innego konta; najpierw się rozłącz
   uk: Ви вже підключені до цього сервера з іншим обліковим записом; спершу відключіть його
+  sk: K tomuto serveru ste už pripojení pod iným účtom; najprv ho odpojte
+  cs: K tomuto serveru jste již připojeni pomocí jiného účtu; nejprve se odpojte
   fa: از قبل با حساب دیگری به این سرور متصل هستید؛ ابتدا اتصال آن را قطع کنید
 io.net_login:
   en: You need to sign in to this server
@@ -1670,6 +1884,8 @@ io.net_login:
   it: Devi accedere a questo server
   pl: Musisz zalogować się do tego serwera
   uk: Потрібно увійти на цей сервер
+  sk: K tomuto serveru sa musíte prihlásiť
+  cs: K tomuto serveru se musíte přihlásit
   fa: باید به این سرور وارد شوید
 io.net_account:
   en: The server didn't accept your account (password expired, account locked, or restricted)
@@ -1687,6 +1903,8 @@ io.net_account:
   it: Il server non ha accettato il tuo account (password scaduta, account bloccato o con restrizioni)
   pl: Serwer nie zaakceptował Twojego konta (hasło wygasło, konto zablokowane lub ograniczone)
   uk: Сервер не прийняв ваш обліковий запис (термін дії пароля сплив, обліковий запис заблоковано або обмежено)
+  sk: Server neprijal váš účet (heslo vypršalo, účet je zamknutý alebo obmedzený)
+  cs: Server váš účet nepřijal (vypršelo heslo, účet je uzamčen nebo omezen)
   fa: سرور حساب شما را نپذیرفت (رمز عبور منقضی شده، حساب قفل شده یا محدود شده است)
 io.net_denied:
   en: Access denied; you may need to sign in with another account
@@ -1704,6 +1922,8 @@ io.net_denied:
   it: "Accesso negato: potrebbe essere necessario accedere con un altro account"
   pl: Odmowa dostępu; może być konieczne zalogowanie się na inne konto
   uk: Доступ заборонено; можливо, потрібно ввійти з іншим обліковим записом
+  sk: Prístup bol odmietnutý; možno sa budete musieť prihlásiť iným účtom
+  cs: Přístup byl odepřen; možná se budete muset přihlásit jiným účtem
   fa: دسترسی رد شد؛ ممکن است نیاز باشد با حساب دیگری وارد شوید
 io.net_no_host:
   en: Can't find a server named %{server}
@@ -1721,6 +1941,8 @@ io.net_no_host:
   it: Impossibile trovare un server chiamato %{server}
   pl: Nie można znaleźć serwera o nazwie %{server}
   uk: Не вдалося знайти сервер %{server}
+  sk: Server s názvom %{server} sa nenašiel
+  cs: Server s názvem %{server} nelze najít
   fa: سروری با نام %{server} پیدا نشد
 io.net_down:
   en: Can't reach %{server} (it may be off, or the network or VPN is down)
@@ -1738,4 +1960,6 @@ io.net_down:
   it: Impossibile raggiungere %{server} (potrebbe essere spento, oppure la rete o la VPN non funziona)
   pl: "Nie można połączyć się z: %{server} (może być wyłączony albo sieć lub VPN nie działa)"
   uk: Не вдалося зв’язатися з %{server} (можливо, його вимкнено, або немає мережі чи VPN)
+  sk: Server %{server} je nedostupný (môže byť vypnutý alebo nefunguje sieť či VPN)
+  cs: Server %{server} není dostupný (může být vypnutý nebo nefunguje síť či VPN)
   fa: دسترسی به %{server} امکان‌پذیر نیست (ممکن است خاموش باشد یا شبکه یا VPN قطع باشد)

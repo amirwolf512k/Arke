@@ -22,6 +22,8 @@ sidebar.this_pc:
   it: Questo PC
   pl: Ten komputer
   uk: Цей ПК
+  sk: Tento počítač
+  cs: Tento počítač
   fa: این رایانه
 sidebar.collapse:
   en: Collapse sidebar
@@ -39,6 +41,8 @@ sidebar.collapse:
   it: Comprimi barra laterale
   pl: Zwiń pasek boczny
   uk: Згорнути бічну панель
+  sk: Zbaliť bočný panel
+  cs: Sbalit boční panel
   fa: جمع کردن نوار کناری
 sidebar.peek_on:
   en: Open the sidebar when the pointer rests at the window's left edge
@@ -56,6 +60,8 @@ sidebar.peek_on:
   it: Apri la barra laterale quando il puntatore si ferma sul bordo sinistro della finestra
   pl: Otwieraj pasek boczny, gdy wskaźnik spoczywa przy lewej krawędzi okna
   uk: Розгортати бічну панель, коли вказівник зупиняється біля лівого краю вікна
+  sk: Otvárať bočný panel, keď ukazovateľ zostane pri ľavom okraji okna
+  cs: Otevřít boční panel, když ukazatel spočine u levého okraje okna
   fa: باز کردن نوار کناری هنگام قرار گرفتن نشانگر روی لبه چپ پنجره
 sidebar.peek_off:
   en: Don't open the sidebar when the pointer rests at the window's left edge
@@ -73,6 +79,8 @@ sidebar.peek_off:
   it: Non aprire la barra laterale quando il puntatore si ferma sul bordo sinistro della finestra
   pl: Nie otwieraj paska bocznego, gdy wskaźnik spoczywa przy lewej krawędzi okna
   uk: Не розгортати бічну панель, коли вказівник зупиняється біля лівого краю вікна
+  sk: Neotvárať bočný panel, keď ukazovateľ zostane pri ľavom okraji okna
+  cs: Neotevírat boční panel, když ukazatel spočine u levého okraje okna
   fa: باز نکردن نوار کناری هنگام قرار گرفتن نشانگر روی لبه چپ پنجره
 sidebar.expand:
   en: Expand sidebar
@@ -90,6 +98,8 @@ sidebar.expand:
   it: Espandi barra laterale
   pl: Rozwiń pasek boczny
   uk: Розгорнути бічну панель
+  sk: Rozbaliť bočný panel
+  cs: Rozbalit boční panel
   fa: گسترش نوار کناری
 sidebar.tabs:
   en: Tabs
@@ -107,6 +117,8 @@ sidebar.tabs:
   it: Schede
   pl: Karty
   uk: Вкладки
+  sk: Karty
+  cs: Karty
   fa: تب‌ها
 sidebar.new_tab:
   en: New tab
@@ -124,6 +136,8 @@ sidebar.new_tab:
   it: Nuova scheda
   pl: Nowa karta
   uk: Нова вкладка
+  sk: Nová karta
+  cs: Nová karta
   fa: تب جدید
 sidebar.tile_tooltip:
   en: "%{path} (middle-click opens a new tab)"
@@ -141,6 +155,8 @@ sidebar.tile_tooltip:
   it: "%{path} (il clic con il pulsante centrale apre una nuova scheda)"
   pl: "%{path} (kliknięcie środkowym przyciskiem otwiera nową kartę)"
   uk: "%{path} (клацання середньою кнопкою відкриває нову вкладку)"
+  sk: "%{path} (kliknutie stredným tlačidlom otvorí novú kartu)"
+  cs: "%{path} (kliknutí prostředním tlačítkem otevře novou kartu)"
   fa: "%{path} (کلیک وسط در تب جدید باز می‌کند)"
 sidebar.search_network:
   en: "Include in PC search"
@@ -158,6 +174,8 @@ sidebar.search_network:
   it: Includi nella ricerca nel PC
   pl: Uwzględnij w wyszukiwaniu na komputerze
   uk: Включити до пошуку на цьому ПК
+  sk: Zahrnúť do vyhľadávania v počítači
+  cs: Zahrnout do hledání v počítači
   fa: شامل شدن در جستجوی رایانه
 sidebar.unsearch_network:
   en: "Exclude from PC search"
@@ -175,6 +193,8 @@ sidebar.unsearch_network:
   it: Escludi dalla ricerca nel PC
   pl: Wyklucz z wyszukiwania na komputerze
   uk: Виключити з пошуку на цьому ПК
+  sk: Vylúčiť z vyhľadávania v počítači
+  cs: Vyloučit z hledání v počítači
   fa: مستثنی کردن از جستجوی رایانه
 sidebar.add_location:
   en: Add network location…
@@ -192,6 +212,8 @@ sidebar.add_location:
   it: Aggiungi posizione di rete…
   pl: Dodaj lokalizację sieciową…
   uk: Додати мережеве розташування…
+  sk: Pridať sieťové umiestnenie…
+  cs: Přidat síťové umístění…
   fa: افزودن مکان شبکه…
 # ─── Ctrl+T
 palette.placeholder:
@@ -210,6 +232,8 @@ palette.placeholder:
   it: Digita una cartella o un percorso, oppure > per i comandi
   pl: Wpisz folder lub ścieżkę albo > dla poleceń
   uk: Введіть папку чи шлях або > для команд
+  sk: Zadajte priečinok alebo cestu, alebo > pre príkazy
+  cs: Zadejte složku nebo cestu, nebo > pro příkazy
   fa: نام پوشه یا مسیر را تایپ کنید، یا > را برای دستورات بزنید
 palette.current:
   en: New tab here
@@ -227,6 +251,8 @@ palette.current:
   it: Nuova scheda qui
   pl: Nowa karta tutaj
   uk: Нова вкладка тут
+  sk: Nová karta tu
+  cs: Nová karta zde
   fa: تب جدید اینجا
 palette.typed:
   en: Go to this path
@@ -244,6 +270,8 @@ palette.typed:
   it: Vai a questo percorso
   pl: Przejdź do tej ścieżki
   uk: Перейти за цим шляхом
+  sk: Prejsť na túto cestu
+  cs: Přejít na tuto cestu
   fa: رفتن به این مسیر
 palette.tab:
   en: Switch to tab
@@ -261,6 +289,8 @@ palette.tab:
   it: Passa alla scheda
   pl: Przełącz na kartę
   uk: Перейти до вкладки
+  sk: Prepnúť na kartu
+  cs: Přepnout na kartu
   fa: جابه‌جایی به تب
 palette.recent:
   en: Recent
@@ -278,6 +308,8 @@ palette.recent:
   it: Recenti
   pl: Ostatnio używane
   uk: Недавні
+  sk: Nedávne
+  cs: Nedávné
   fa: اخیر
 palette.place:
   en: Place
@@ -295,6 +327,8 @@ palette.place:
   it: Posizione
   pl: Lokalizacja
   uk: Розташування
+  sk: Umiestnenie
+  cs: Umístění
   fa: مکان
 palette.no_match:
   en: "No matching places; type a full path to go there"
@@ -312,6 +346,8 @@ palette.no_match:
   it: Nessuna posizione corrispondente; digita un percorso completo per andarci
   pl: Brak pasujących lokalizacji; wpisz pełną ścieżkę, aby tam przejść
   uk: Немає відповідних розташувань; введіть повний шлях, щоб перейти до нього
+  sk: Žiadne zodpovedajúce umiestnenia; zadajte úplnú cestu, aby ste tam prešli
+  cs: Žádná odpovídající umístění; zadejte úplnou cestu, abyste tam přešli
   fa: مکان مطابقی پیدا نشد؛ برای رفتن به آنجا مسیر کامل را تایپ کنید
 palette.hint_open:
   en: Open in new tab
@@ -329,6 +365,8 @@ palette.hint_open:
   it: Apri in una nuova scheda
   pl: Otwórz w nowej karcie
   uk: Відкрити в новій вкладці
+  sk: Otvoriť na novej karte
+  cs: Otevřít na nové kartě
   fa: باز کردن در تب جدید
 palette.hint_split:
   en: "Open side by side"
@@ -346,6 +384,8 @@ palette.hint_split:
   it: Apri affiancato
   pl: Otwórz obok siebie
   uk: Відкрити поруч
+  sk: Otvoriť vedľa seba
+  cs: Otevřít vedle sebe
   fa: باز کردن در کنار هم
 palette.find_files_hint:
   en: "Find files: search box at the top right"
@@ -363,6 +403,8 @@ palette.find_files_hint:
   it: "Trova file: casella di ricerca in alto a destra"
   pl: "Znajdź pliki: pole wyszukiwania w prawym górnym rogu"
   uk: "Пошук файлів: поле пошуку вгорі праворуч"
+  sk: "Hľadanie súborov: vyhľadávacie pole vpravo hore"
+  cs: "Hledání souborů: vyhledávací pole vpravo nahoře"
   fa: "یافتن فایل‌ها: کادر جستجو در بالا سمت راست"
 palette.hint_close:
   en: Close
@@ -380,6 +422,8 @@ palette.hint_close:
   it: Chiudi
   pl: Zamknij
   uk: Закрити
+  sk: Zavrieť
+  cs: Zavřít
   fa: بستن
 # ─── Sidebar：釘選、最愛、右鍵選單
 sidebar.favorites:
@@ -398,6 +442,8 @@ sidebar.favorites:
   it: Preferiti
   pl: Ulubione
   uk: Вибране
+  sk: Obľúbené
+  cs: Oblíbené
   fa: علاقه‌مندی‌ها
 sidebar.hide_section:
   en: Hide
@@ -415,6 +461,8 @@ sidebar.hide_section:
   it: Nascondi
   pl: Ukryj
   uk: Приховати
+  sk: Skryť
+  cs: Skrýt
   fa: پنهان کردن
 # A drive or a folder of This PC taken off the sidebar on its own (#670); "Show hidden items"
 # brings it back. Home and the path bar still list it.
@@ -434,6 +482,8 @@ sidebar.hide_place:
   it: Nascondi dalla barra laterale
   pl: Ukryj na pasku bocznym
   uk: Приховати з бічної панелі
+  sk: Skryť z bočného panela
+  cs: Skrýt z bočního panelu
   fa: پنهان کردن از نوار کناری
 sidebar.pinned_hint:
   en: "Right-click a folder › Add to favorites"
@@ -451,6 +501,8 @@ sidebar.pinned_hint:
   it: Fai clic con il pulsante destro su una cartella › Aggiungi ai preferiti
   pl: Kliknij folder prawym przyciskiem › Dodaj do ulubionych
   uk: Клацніть папку правою кнопкою › Додати до вибраного
+  sk: Kliknite pravým tlačidlom na priečinok › Pridať do obľúbených
+  cs: Klikněte pravým tlačítkem na složku › Přidat do oblíbených
   fa: کلیک راست روی پوشه › افزودن به علاقه‌مندی‌ها
 sidebar.open_in_new_tab:
   en: Open in new tab
@@ -468,6 +520,8 @@ sidebar.open_in_new_tab:
   it: Apri in una nuova scheda
   pl: Otwórz w nowej karcie
   uk: Відкрити в новій вкладці
+  sk: Otvoriť na novej karte
+  cs: Otevřít na nové kartě
   fa: باز کردن در تب جدید
 sidebar.move_to_list:
   en: Move to the list below
@@ -485,7 +539,104 @@ sidebar.move_to_list:
   it: Sposta nell’elenco sottostante
   pl: Przenieś na listę poniżej
   uk: Перемістити до списку нижче
+  sk: Presunúť do zoznamu nižšie
+  cs: Přesunout do seznamu níže
   fa: انتقال به فهرست پایین
+sidebar.change_icon:
+  en: Change icon…
+  zh-TW: 變更圖示…
+  zh-CN: 更改图标…
+  de: Symbol ändern …
+  es: Elegir icono…
+  pt-BR: Escolher ícone…
+  ja: アイコンの変更…
+  ru: "Сменить значок…"
+  fr: "Changer d’icône…"
+  ko: "아이콘 변경…"
+  th: "เปลี่ยนไอคอน…"
+  vi: Đổi biểu tượng…
+  it: Cambia icona…
+  pl: Zmień ikonę…
+  uk: Змінити значок…
+  sk: Zmeniť ikonu…
+  cs: Změnit ikonu…
+  fa: تغییر آیکون…
+sidebar.reset_icon:
+  en: Restore default icon
+  zh-TW: 還原預設圖示
+  zh-CN: 还原默认图标
+  de: Standardsymbol wiederherstellen
+  es: Quitar icono personalizado
+  pt-BR: Restaurar ícone padrão
+  ja: アイコンを既定に戻す
+  ru: "Вернуть стандартный значок"
+  fr: "Rétablir l’icône par défaut"
+  ko: "기본 아이콘으로 복원"
+  th: "คืนค่าไอคอนเริ่มต้น"
+  vi: Khôi phục biểu tượng mặc định
+  it: Togli icona personalizzata
+  pl: Usuń własną ikonę
+  uk: Відновити стандартний значок
+  sk: Obnoviť predvolenú ikonu
+  cs: Obnovit výchozí ikonu
+  fa: بازگردانی آیکون پیش‌فرض
+sidebar.icon_pick_title:
+  en: Choose an icon
+  zh-TW: 選擇圖示
+  zh-CN: 选择图标
+  de: Symbol auswählen
+  es: Elegir un icono
+  pt-BR: Escolher um ícone
+  ja: アイコンを選択
+  ru: "Выберите значок"
+  fr: "Choisir une icône"
+  ko: "아이콘 선택"
+  th: "เลือกไอคอน"
+  vi: Chọn biểu tượng
+  it: Scegli un’icona
+  pl: Wybierz ikonę
+  uk: Виберіть значок
+  sk: Vyberte ikonu
+  cs: Vyberte ikonu
+  fa: انتخاب آیکون
+sidebar.icon_filter:
+  en: Icons and images
+  zh-TW: 圖示與圖片
+  zh-CN: 图标和图片
+  de: Symbole und Bilder
+  es: Iconos e imágenes
+  pt-BR: Ícones e imagens
+  ja: アイコンと画像
+  ru: "Значки и изображения"
+  fr: "Icônes et images"
+  ko: "아이콘 및 이미지"
+  th: "ไอคอนและรูปภาพ"
+  vi: Biểu tượng và hình ảnh
+  it: Icone e immagini
+  pl: Ikony i obrazy
+  uk: Значки та зображення
+  sk: Ikony a obrázky
+  cs: Ikony a obrázky
+  fa: آیکون‌ها و تصاویر
+sidebar.icon_unusable:
+  en: "That file can't be used as an icon. Choose an icon or image saved on this PC."
+  zh-TW: 這個檔案不能當圖示。請選擇存在這台電腦上的圖示或圖片。
+  zh-CN: 这个文件不能用作图标。请选择保存在这台电脑上的图标或图片。
+  de: "Diese Datei kann nicht als Symbol verwendet werden. Wählen Sie ein Symbol oder Bild, das auf diesem PC gespeichert ist."
+  es: "Ese archivo no se puede usar como icono. Elija un icono o una imagen guardados en este equipo."
+  pt-BR: "Esse arquivo não pode ser usado como ícone. Escolha um ícone ou uma imagem salvos neste computador."
+  ja: このファイルはアイコンに使えません。この PC に保存されているアイコンか画像を選んでください。
+  ru: "Этот файл нельзя использовать как значок. Выберите значок или изображение, сохранённые на этом компьютере."
+  fr: "Ce fichier ne peut pas servir d’icône. Choisissez une icône ou une image enregistrée sur ce PC."
+  ko: "이 파일은 아이콘으로 사용할 수 없습니다. 이 PC에 저장된 아이콘이나 이미지를 선택하세요."
+  th: "ใช้ไฟล์นี้เป็นไอคอนไม่ได้ เลือกไอคอนหรือรูปภาพที่บันทึกไว้ในพีซีเครื่องนี้"
+  vi: "Không thể dùng tệp này làm biểu tượng. Hãy chọn biểu tượng hoặc hình ảnh được lưu trên PC này."
+  it: "Questo file non può essere usato come icona. Scegli un’icona o un’immagine salvata in questo PC."
+  pl: "Tego pliku nie można użyć jako ikony. Wybierz ikonę lub obraz zapisany na tym komputerze."
+  uk: "Цей файл не можна використати як значок. Виберіть значок або зображення, збережені на цьому комп’ютері."
+  sk: Tento súbor nie je možné použiť ako ikonu. Vyberte ikonu alebo obrázok uložený v tomto počítači.
+  cs: Tento soubor nelze použít jako ikonu. Vyberte ikonu nebo obrázek uložený v tomto počítači.
+  fa: این فایل نمی‌تواند به‌عنوان آیکون استفاده شود. آیکون یا تصویری را انتخاب کنید که روی این رایانه ذخیره شده است.
 sidebar.move_to_tiles:
   en: Move to the tiles
   zh-TW: 移到方塊
@@ -502,7 +653,142 @@ sidebar.move_to_tiles:
   it: Sposta nelle tessere
   pl: Przenieś do kafelków
   uk: Перемістити до плиток
+  sk: Presunúť do dlaždíc
+  cs: Přesunout do dlaždic
   fa: انتقال به کاشی‌ها
+sidebar.move_to_group:
+  en: Move to group
+  zh-TW: 移到分組
+  zh-CN: 移到分组
+  de: In Gruppe verschieben
+  es: Mover al grupo
+  pt-BR: Mover para o grupo
+  ja: グループに移動
+  ru: "Переместить в группу"
+  fr: "Déplacer vers un groupe"
+  ko: "그룹으로 이동"
+  th: "ย้ายไปที่กลุ่ม"
+  vi: Chuyển vào nhóm
+  it: Sposta nel gruppo
+  pl: Przenieś do grupy
+  uk: Перемістити до групи
+  sk: Presunúť do skupiny
+  cs: Přesunout do skupiny
+  fa: انتقال به گروه
+sidebar.no_group:
+  en: No group
+  zh-TW: 不分組
+  zh-CN: 不分组
+  de: Keine Gruppe
+  es: Sin grupo
+  pt-BR: Sem grupo
+  ja: グループなし
+  ru: "Без группы"
+  fr: "Aucun groupe"
+  ko: "그룹 없음"
+  th: "ไม่มีกลุ่ม"
+  vi: Không có nhóm
+  it: Nessun gruppo
+  pl: Bez grupy
+  uk: Без групи
+  sk: Bez skupiny
+  cs: Bez skupiny
+  fa: بدون گروه
+sidebar.new_group:
+  en: New group…
+  zh-TW: 新增分組…
+  zh-CN: 新建分组…
+  de: Neue Gruppe …
+  es: Nuevo grupo…
+  pt-BR: Novo grupo…
+  ja: 新しいグループ…
+  ru: "Новая группа…"
+  fr: "Nouveau groupe…"
+  ko: "새 그룹…"
+  th: "กลุ่มใหม่…"
+  vi: Nhóm mới…
+  it: Nuovo gruppo…
+  pl: Nowa grupa…
+  uk: Нова група…
+  sk: Nová skupina…
+  cs: Nová skupina…
+  fa: گروه جدید…
+sidebar.new_group_name:
+  en: New group
+  zh-TW: 新分組
+  zh-CN: 新分组
+  de: Neue Gruppe
+  es: Nuevo grupo
+  pt-BR: Novo grupo
+  ja: 新しいグループ
+  ru: "Новая группа"
+  fr: "Nouveau groupe"
+  ko: "새 그룹"
+  th: "กลุ่มใหม่"
+  vi: Nhóm mới
+  it: Nuovo gruppo
+  pl: Nowa grupa
+  uk: Нова група
+  sk: Nová skupina
+  cs: Nová skupina
+  fa: گروه جدید
+sidebar.delete_group:
+  en: Delete group
+  zh-TW: 刪除分組
+  zh-CN: 删除分组
+  de: Gruppe löschen
+  es: Eliminar grupo
+  pt-BR: Excluir grupo
+  ja: グループを削除
+  ru: "Удалить группу"
+  fr: "Supprimer le groupe"
+  ko: "그룹 삭제"
+  th: "ลบกลุ่ม"
+  vi: Xóa nhóm
+  it: Elimina gruppo
+  pl: Usuń grupę
+  uk: Видалити групу
+  sk: Odstrániť skupinu
+  cs: Odstranit skupinu
+  fa: حذف گروه
+sidebar.group_removed:
+  en: "Group “%{name}” deleted; its favorites are still in the list"
+  zh-TW: "已刪除分組「%{name}」，裡面的最愛還在清單裡"
+  zh-CN: "已删除分组“%{name}”，其中的收藏仍在列表中"
+  de: "Gruppe „%{name}“ gelöscht; ihre Favoriten bleiben in der Liste"
+  es: "Grupo «%{name}» eliminado; sus favoritos siguen en la lista"
+  pt-BR: "Grupo “%{name}” excluído; os favoritos dele continuam na lista"
+  ja: "グループ「%{name}」を削除しました。お気に入りは一覧に残っています"
+  ru: "Группа «%{name}» удалена; её избранное осталось в списке"
+  fr: "Groupe « %{name} » supprimé ; ses favoris restent dans la liste"
+  ko: "‘%{name}’ 그룹을 삭제했습니다. 즐겨찾기는 목록에 남아 있습니다"
+  th: "ลบกลุ่ม “%{name}” แล้ว รายการโปรดในกลุ่มยังอยู่ในรายการ"
+  vi: "Đã xóa nhóm “%{name}”; các mục yêu thích trong nhóm vẫn còn trong danh sách"
+  it: "Gruppo “%{name}” eliminato: i suoi preferiti restano nell’elenco"
+  pl: "Usunięto grupę „%{name}”; jej ulubione pozostają na liście"
+  uk: "Групу «%{name}» видалено; її вибране залишилося в списку"
+  sk: "Skupina „%{name}“ bola odstránená; jej obľúbené zostali v zozname"
+  cs: "Skupina „%{name}“ byla odstraněna; její oblíbené zůstaly v seznamu"
+  fa: گروه «%{name}» حذف شد؛ علاقه‌مندی‌های آن همچنان در فهرست هستند
+sidebar.group_empty:
+  en: Drag favorites here
+  zh-TW: 把最愛拖曳到這裡
+  zh-CN: 将收藏拖到此处
+  de: Favoriten hierher ziehen
+  es: Arrastre favoritos aquí
+  pt-BR: Arraste favoritos para cá
+  ja: お気に入りをここにドラッグ
+  ru: "Перетащите сюда избранное"
+  fr: "Faites glisser des favoris ici"
+  ko: "즐겨찾기를 여기로 끌어 놓으세요"
+  th: "ลากรายการโปรดมาที่นี่"
+  vi: Kéo mục yêu thích vào đây
+  it: Trascina qui i preferiti
+  pl: Przeciągnij tu ulubione
+  uk: Перетягніть сюди вибране
+  sk: Sem presuňte obľúbené
+  cs: Sem přetáhněte oblíbené
+  fa: علاقه‌مندی‌ها را به اینجا بکشید
 sidebar.show_all_as_list:
   en: Show all as list
   zh-TW: 全部用清單顯示
@@ -519,6 +805,8 @@ sidebar.show_all_as_list:
   it: Mostra tutto come elenco
   pl: Pokaż wszystko jako listę
   uk: Показати все списком
+  sk: Zobraziť všetko ako zoznam
+  cs: Zobrazit vše jako seznam
   fa: نمایش همه به‌صورت فهرست
 sidebar.pinned_to_list:
   en: "Tiles are full; added to the list below"
@@ -536,6 +824,8 @@ sidebar.pinned_to_list:
   it: "Le tessere sono piene: aggiunto all’elenco sottostante"
   pl: Kafelki są pełne; dodano do listy poniżej
   uk: Плитки заповнені; додано до списку нижче
+  sk: Dlaždice sú plné; pridané do zoznamu nižšie
+  cs: Dlaždice jsou plné; přidáno do seznamu níže
   fa: کاشی‌ها پر شده‌اند؛ به فهرست پایین افزوده شد
 sidebar.favorite_removed:
   en: "Removed from favorites"
@@ -553,6 +843,8 @@ sidebar.favorite_removed:
   it: Rimosso dai preferiti
   pl: Usunięto z ulubionych
   uk: Вилучено з вибраного
+  sk: Odstránené z obľúbených
+  cs: Odebráno z oblíbených
   fa: از علاقه‌مندی‌ها حذف شد
 sidebar.recycle_on_home:
   en: "The Recycle Bin is on the Home page now, next to the drives."
@@ -570,6 +862,8 @@ sidebar.recycle_on_home:
   it: Il Cestino ora è nella pagina Home, accanto alle unità.
   pl: Kosz jest teraz na stronie głównej, obok dysków.
   uk: Кошик тепер на Головній, поруч із дисками.
+  sk: Kôš je teraz na domovskej stránke, vedľa jednotiek.
+  cs: Koš je nyní na úvodní stránce, vedle disků.
   fa: سطل بازیافت اکنون در صفحه خانه، کنار درایوها قرار دارد.
 sidebar.duplicate_tab:
   en: Duplicate tab
@@ -587,6 +881,8 @@ sidebar.duplicate_tab:
   it: Duplica scheda
   pl: Duplikuj kartę
   uk: Дублювати вкладку
+  sk: Duplikovať kartu
+  cs: Duplikovat kartu
   fa: تکثیر تب
 sidebar.close_other_tabs:
   en: Close other tabs
@@ -604,6 +900,8 @@ sidebar.close_other_tabs:
   it: Chiudi le altre schede
   pl: Zamknij inne karty
   uk: Закрити інші вкладки
+  sk: Zavrieť ostatné karty
+  cs: Zavřít ostatní karty
   fa: بستن سایر تب‌ها
 sidebar.close_tabs_right:
   en: Close tabs to the right
@@ -621,6 +919,8 @@ sidebar.close_tabs_right:
   it: Chiudi schede a destra
   pl: Zamknij karty po prawej
   uk: Закрити вкладки праворуч
+  sk: Zavrieť karty vpravo
+  cs: Zavřít karty vpravo
   fa: بستن تب‌های سمت راست
 sidebar.close_tabs_below:
   en: Close tabs below
@@ -638,6 +938,8 @@ sidebar.close_tabs_below:
   it: Chiudi le schede sottostanti
   pl: Zamknij karty poniżej
   uk: Закрити вкладки нижче
+  sk: Zavrieť karty nižšie
+  cs: Zavřít karty níže
   fa: بستن تب‌های پایین
 sidebar.close_duplicate_tabs:
   en: Close duplicate tabs
@@ -655,6 +957,8 @@ sidebar.close_duplicate_tabs:
   it: Chiudi le schede duplicate
   pl: Zamknij zduplikowane karty
   uk: Закрити дубльовані вкладки
+  sk: Zavrieť duplicitné karty
+  cs: Zavřít duplicitní karty
   fa: بستن تب‌های تکراری
 sidebar.reopen_closed_tab:
   en: Reopen closed tab
@@ -672,6 +976,8 @@ sidebar.reopen_closed_tab:
   it: Riapri scheda chiusa
   pl: Otwórz ponownie zamkniętą kartę
   uk: Повторно відкрити закриту вкладку
+  sk: Znova otvoriť zavretú kartu
+  cs: Znovu otevřít zavřenou kartu
   fa: بازگشایی تب بسته‌شده
 sidebar.drop_to_list:
   en: "Drop here to add to the list"
@@ -689,6 +995,8 @@ sidebar.drop_to_list:
   it: Rilascia qui per aggiungere all’elenco
   pl: Upuść tutaj, aby dodać do listy
   uk: Перетягніть сюди, щоб додати до списку
+  sk: Pustením sem pridáte do zoznamu
+  cs: Uvolněním sem přidáte do seznamu
   fa: برای افزودن به فهرست اینجا رها کنید
 sidebar.eject:
   en: Eject
@@ -706,6 +1014,8 @@ sidebar.eject:
   it: Espelli
   pl: Wysuń
   uk: Витягнути
+  sk: Vysunúť
+  cs: Vysunout
   fa: خارج کردن
 home.title:
   en: Home
@@ -723,6 +1033,8 @@ home.title:
   it: Home
   pl: Strona główna
   uk: Головна
+  sk: Domov
+  cs: Úvodní stránka
   fa: خانه
 home.move_to_sidebar_list:
   en: Move to the list in the sidebar
@@ -740,6 +1052,8 @@ home.move_to_sidebar_list:
   it: Sposta nell’elenco della barra laterale
   pl: Przenieś na listę na pasku bocznym
   uk: Перемістити до списку в бічній панелі
+  sk: Presunúť do zoznamu na bočnom paneli
+  cs: Přesunout do seznamu v bočním panelu
   fa: انتقال به فهرست در نوار کناری
 home.recent:
   en: Recent files
@@ -757,6 +1071,8 @@ home.recent:
   it: File recenti
   pl: Ostatnie pliki
   uk: Нещодавні файли
+  sk: Posledné súbory
+  cs: Nedávné soubory
   fa: فایل‌های اخیر
 home.drives:
   en: Drives
@@ -774,6 +1090,8 @@ home.drives:
   it: Dischi
   pl: Dyski
   uk: Диски
+  sk: Jednotky
+  cs: Disky
   fa: درایوها
 home.network:
   en: Network locations
@@ -791,6 +1109,8 @@ home.network:
   it: Posizioni di rete
   pl: Lokalizacje sieci
   uk: Мережеві розташування
+  sk: Sieťové umiestnenia
+  cs: Síťová umístění
   fa: مکان‌های شبکه
 home.just_now:
   en: Just now
@@ -808,6 +1128,8 @@ home.just_now:
   it: Proprio ora
   pl: Przed chwilą
   uk: Щойно
+  sk: Práve teraz
+  cs: Právě teď
   fa: همین الان
 home.minutes_ago_one:
   en: "%{count} minute ago"
@@ -825,6 +1147,8 @@ home.minutes_ago_one:
   it: "%{count} minuto fa"
   pl: "%{count} minutę temu"
   uk: "%{count} хв тому"
+  sk: pred %{count} minútou
+  cs: před %{count} minutou
   fa: "%{count} دقیقه پیش"
 home.minutes_ago_other:
   en: "%{count} minutes ago"
@@ -842,6 +1166,8 @@ home.minutes_ago_other:
   it: "%{count} minuti fa"
   pl: "%{count} min temu"
   uk: "%{count} хв тому"
+  sk: pred %{count} minútami
+  cs: před %{count} minutami
   fa: "%{count} دقیقه پیش"
 home.hours_ago_one:
   en: "%{count} hour ago"
@@ -859,6 +1185,8 @@ home.hours_ago_one:
   it: "%{count} ora fa"
   pl: "%{count} godzinę temu"
   uk: "%{count} год тому"
+  sk: pred %{count} hodinou
+  cs: před %{count} hodinou
   fa: "%{count} ساعت پیش"
 home.hours_ago_other:
   en: "%{count} hours ago"
@@ -876,6 +1204,8 @@ home.hours_ago_other:
   it: "%{count} ore fa"
   pl: "%{count} godz. temu"
   uk: "%{count} год тому"
+  sk: pred %{count} hodinami
+  cs: před %{count} hodinami
   fa: "%{count} ساعت پیش"
 home.yesterday:
   en: Yesterday
@@ -893,6 +1223,8 @@ home.yesterday:
   it: Ieri
   pl: Wczoraj
   uk: Учора
+  sk: Včera
+  cs: Včera
   fa: دیروز
 home.days_ago_one:
   en: "%{count} day ago"
@@ -910,6 +1242,8 @@ home.days_ago_one:
   it: "%{count} giorno fa"
   pl: "%{count} dzień temu"
   uk: "%{count} дн. тому"
+  sk: pred %{count} dňom
+  cs: před %{count} dnem
   fa: "%{count} روز پیش"
 home.days_ago_other:
   en: "%{count} days ago"
@@ -927,6 +1261,8 @@ home.days_ago_other:
   it: "%{count} giorni fa"
   pl: "%{count} dni temu"
   uk: "%{count} дн. тому"
+  sk: pred %{count} dňami
+  cs: před %{count} dny
   fa: "%{count} روز پیش"
 home.loading:
   en: Loading…
@@ -944,6 +1280,8 @@ home.loading:
   it: Caricamento…
   pl: Wczytywanie…
   uk: Завантаження…
+  sk: Načítava sa…
+  cs: Načítání…
   fa: در حال بارگذاری…
 home.no_recent:
   en: No recent files yet
@@ -961,6 +1299,8 @@ home.no_recent:
   it: Ancora nessun file recente
   pl: Brak ostatnio używanych plików
   uk: Недавніх файлів ще немає
+  sk: Zatiaľ žiadne posledné súbory
+  cs: Zatím žádné nedávné soubory
   fa: هنوز فایل اخیری وجود ندارد
 home.nothing_shown:
   en: Nothing is shown on Home
@@ -978,6 +1318,8 @@ home.nothing_shown:
   it: Nulla da mostrare in Home
   pl: Na stronie głównej nic nie jest pokazywane
   uk: На Головній нічого не показано
+  sk: Na domovskej stránke sa nič nezobrazuje
+  cs: Na úvodní stránce se nic nezobrazuje
   fa: چیزی در خانه نمایش داده نمی‌شود
 home.reveal:
   en: Show in folder
@@ -995,6 +1337,8 @@ home.reveal:
   it: Mostra nella cartella
   pl: Pokaż w folderze
   uk: Показати в папці
+  sk: Zobraziť v priečinku
+  cs: Zobrazit ve složce
   fa: نمایش در پوشه
 home.space:
   en: "%{free} free of %{total}"
@@ -1012,6 +1356,8 @@ home.space:
   it: "%{free} liberi su %{total}"
   pl: "Wolne: %{free} z %{total}"
   uk: Вільно %{free} із %{total}
+  sk: "Voľné: %{free} z %{total}"
+  cs: "Volné místo: %{free} z %{total}"
   fa: "%{free} آزاد از %{total}"
 sidebar.close_tab:
   en: Close tab
@@ -1029,6 +1375,8 @@ sidebar.close_tab:
   it: Chiudi scheda
   pl: Zamknij kartę
   uk: Закрити вкладку
+  sk: Zavrieť kartu
+  cs: Zavřít kartu
   fa: بستن تب
 sidebar.scroll_tabs_left:
   en: Scroll tabs left
@@ -1046,6 +1394,8 @@ sidebar.scroll_tabs_left:
   it: Scorri le schede a sinistra
   pl: Przewiń karty w lewo
   uk: Прокрутити вкладки ліворуч
+  sk: Posunúť karty doľava
+  cs: Posunout karty doleva
   fa: اسکرول تب‌ها به چپ
 sidebar.scroll_tabs_right:
   en: Scroll tabs right
@@ -1063,7 +1413,66 @@ sidebar.scroll_tabs_right:
   it: Scorri le schede a destra
   pl: Przewiń karty w prawo
   uk: Прокрутити вкладки праворуч
+  sk: Posunúť karty doprava
+  cs: Posunout karty doprava
   fa: اسکرول تب‌ها به راست
+sidebar.tab_side:
+  en: Move to the other side
+  zh-TW: 移到另一側
+  zh-CN: 移到另一侧
+  de: Auf die andere Seite verschieben
+  es: Mover al otro lado
+  pt-BR: Mover para o outro lado
+  ja: もう一方の側へ移動
+  ru: "Переместить на другую сторону"
+  fr: "Déplacer vers l'autre côté"
+  ko: "다른 쪽으로 이동"
+  th: "ย้ายไปอีกด้าน"
+  vi: Chuyển sang bên kia
+  it: Sposta sull’altro lato
+  pl: Przenieś na drugą stronę
+  uk: Перемістити на інший бік
+  sk: Presunúť na druhú stranu
+  cs: Přesunout na druhou stranu
+  fa: انتقال به سمت دیگر
+sidebar.tab_beside:
+  en: Show beside the current tab
+  zh-TW: 與目前的分頁並排
+  zh-CN: 与当前标签页并排
+  de: Neben der aktuellen Registerkarte anzeigen
+  es: Mostrar junto a la pestaña actual
+  pt-BR: Mostrar ao lado da guia atual
+  ja: 現在のタブと並べて表示
+  ru: "Показать рядом с текущей вкладкой"
+  fr: "Afficher à côté de l'onglet actuel"
+  ko: "현재 탭과 나란히 표시"
+  th: "แสดงเคียงข้างแท็บปัจจุบัน"
+  vi: Mở cạnh thẻ đang xem
+  it: Mostra accanto alla scheda attuale
+  pl: Pokaż obok bieżącej karty
+  uk: Показати поруч із поточною вкладкою
+  sk: Zobraziť vedľa aktuálnej karty
+  cs: Zobrazit vedle aktuální karty
+  fa: نمایش کنار تب فعلی
+sidebar.tab_copy_side:
+  en: Open on the other side too
+  zh-TW: 在另一側也開啟
+  zh-CN: 在另一侧也打开
+  de: Auch auf der anderen Seite öffnen
+  es: Abrir también en el otro lado
+  pt-BR: Abrir também no outro lado
+  ja: もう一方の側でも開く
+  ru: "Открыть и на другой стороне"
+  fr: "Ouvrir aussi de l'autre côté"
+  ko: "다른 쪽에서도 열기"
+  th: "เปิดที่อีกด้านด้วย"
+  vi: Cũng mở ở bên kia
+  it: Apri anche sull’altro lato
+  pl: Otwórz też po drugiej stronie
+  uk: Відкрити також на іншому боці
+  sk: Otvoriť aj na druhej strane
+  cs: Otevřít také na druhé straně
+  fa: باز کردن در سمت دیگر نیز
 sidebar.close_side:
   en: Close active side
   zh-TW: 關閉目前這一側
@@ -1080,6 +1489,8 @@ sidebar.close_side:
   it: Chiudi il lato attivo
   pl: Zamknij aktywną stronę
   uk: Закрити активну сторону
+  sk: Zavrieť aktívnu stranu
+  cs: Zavřít aktivní stranu
   fa: بستن سمت فعال
 sidebar.unsplit:
   en: "Back to one pane"
@@ -1097,6 +1508,8 @@ sidebar.unsplit:
   it: Torna a un solo riquadro
   pl: Wróć do jednego okienka
   uk: Повернутися до однієї панелі
+  sk: Späť na jeden panel
+  cs: Zpět na jeden panel
   fa: بازگشت به یک پنل
 # ─── Tab placement
 sidebar.tabs_to_top:
@@ -1115,6 +1528,8 @@ sidebar.tabs_to_top:
   it: Sposta le schede in alto
   pl: Przenieś karty na górę
   uk: Перемістити вкладки вгору
+  sk: Presunúť karty nahor
+  cs: Přesunout karty nahoru
   fa: انتقال تب‌ها به بالا
 sidebar.tabs_to_side:
   en: Move tabs to the sidebar
@@ -1132,6 +1547,8 @@ sidebar.tabs_to_side:
   it: Sposta le schede nella barra laterale
   pl: Przenieś karty na pasek boczny
   uk: Перемістити вкладки до бічної панелі
+  sk: Presunúť karty na bočný panel
+  cs: Přesunout karty do bočního panelu
   fa: انتقال تب‌ها به نوار کناری
 sidebar.network:
   en: Network
@@ -1149,6 +1566,8 @@ sidebar.network:
   it: Rete
   pl: Sieć
   uk: Мережа
+  sk: Sieť
+  cs: Síť
   fa: شبکه
 sidebar.network_hint:
   en: Shared folders you open show up here
@@ -1166,6 +1585,8 @@ sidebar.network_hint:
   it: Le cartelle condivise che apri compaiono qui
   pl: Otwarte foldery udostępnione pojawią się tutaj
   uk: Спільні папки, які ви відкриваєте, з’являться тут
+  sk: Tu sa zobrazia zdieľané priečinky, ktoré otvoríte
+  cs: Sdílené složky, které otevřete, se zobrazí zde
   fa: پوشه‌های اشتراکی که باز می‌کنید اینجا نمایش داده می‌شوند
 sidebar.share_label:
   en: "%{share} (%{server})"
@@ -1183,6 +1604,8 @@ sidebar.share_label:
   it: "%{share} (%{server})"
   pl: "%{share} (%{server})"
   uk: "%{share} (%{server})"
+  sk: "%{share} (%{server})"
+  cs: "%{share} (%{server})"
   fa: "%{share} (%{server})"
 sidebar.map_drive:
   en: Map network drive…
@@ -1200,6 +1623,8 @@ sidebar.map_drive:
   it: Connetti unità di rete…
   pl: Mapuj dysk sieciowy…
   uk: Підключити мережевий диск…
+  sk: Pripojiť sieťovú jednotku…
+  cs: Připojit síťovou jednotku…
   fa: اتصال درایو شبکه…
 sidebar.disconnect_drive:
   en: Disconnect network drive
@@ -1217,7 +1642,28 @@ sidebar.disconnect_drive:
   it: Disconnetti unità di rete
   pl: Odłącz dysk sieciowy
   uk: Відключити мережевий диск
+  sk: Odpojiť sieťovú jednotku
+  cs: Odpojit síťovou jednotku
   fa: قطع اتصال درایو شبکه
+sidebar.drive_unconnected:
+  en: Not connected
+  zh-TW: "未連線"
+  zh-CN: 未连接
+  de: Nicht verbunden
+  es: Sin conectar
+  pt-BR: Não conectada
+  ja: 未接続
+  ru: "Не подключён"
+  fr: "Non connecté"
+  ko: "연결되지 않음"
+  th: "ไม่ได้เชื่อมต่อ"
+  vi: Chưa kết nối
+  it: Non connessa
+  pl: Niepołączony
+  uk: Не підключено
+  sk: Nepripojená
+  cs: Nepřipojeno
+  fa: متصل نیست
 sidebar.require_secure:
   en: "Require a secure connection"
   zh-TW: "改回只用加密連線"
@@ -1234,6 +1680,8 @@ sidebar.require_secure:
   it: Richiedi una connessione sicura
   pl: Wymagaj bezpiecznego połączenia
   uk: Вимагати захищене підключення
+  sk: Vyžadovať zabezpečené pripojenie
+  cs: Vyžadovat zabezpečené připojení
   fa: نیاز به اتصال امن
 sidebar.forget_share:
   en: Remove from this list
@@ -1251,6 +1699,8 @@ sidebar.forget_share:
   it: Rimuovi da questo elenco
   pl: Usuń z tej listy
   uk: Вилучити з цього списку
+  sk: Odstrániť z tohto zoznamu
+  cs: Odebrat z tohoto seznamu
   fa: حذف از این فهرست
 palette.workspace:
   en: Workspace
@@ -1268,6 +1718,8 @@ palette.workspace:
   it: Area di lavoro
   pl: Obszar roboczy
   uk: Робоча область
+  sk: Pracovný priestor
+  cs: Pracovní prostor
   fa: فضای کاری
 sidebar.pin_tab:
   en: Pin tab
@@ -1285,6 +1737,8 @@ sidebar.pin_tab:
   it: Fissa scheda
   pl: Przypnij kartę
   uk: Закріпити вкладку
+  sk: Pripnúť kartu
+  cs: Připnout kartu
   fa: سنجاق کردن تب
 sidebar.unpin_tab:
   en: Unpin tab
@@ -1302,6 +1756,8 @@ sidebar.unpin_tab:
   it: Rimuovi scheda fissata
   pl: Odepnij kartę
   uk: Відкріпити вкладку
+  sk: Odopnúť kartu
+  cs: Odepnout kartu
   fa: برداشتن سنجاق تب
 sidebar.tab_pinned:
   en: Pinned
@@ -1319,6 +1775,8 @@ sidebar.tab_pinned:
   it: Fissato
   pl: Przypięte
   uk: Закріплені
+  sk: Pripnuté
+  cs: Připnuto
   fa: سنجاق‌شده
 sidebar.add_favorite:
   en: Add to favorites
@@ -1336,6 +1794,8 @@ sidebar.add_favorite:
   it: Aggiungi ai preferiti
   pl: Dodaj do ulubionych
   uk: Додати до вибраного
+  sk: Pridať do obľúbených
+  cs: Přidat do oblíbených
   fa: افزودن به علاقه‌مندی‌ها
 sidebar.follow_folder:
   en: Expand to open folder
@@ -1353,6 +1813,8 @@ sidebar.follow_folder:
   it: Espandi fino alla cartella aperta
   pl: Rozwiń do otwartego folderu
   uk: Розгорнути до відкритої папки
+  sk: Rozbaliť na otvorený priečinok
+  cs: Rozbalit až k otevřené složce
   fa: گسترش تا پوشه باز
 # The section of the Windows folders that aren't favorites: Desktop, Downloads, Documents,
 # Pictures, Music, Videos (#1081).
@@ -1372,6 +1834,8 @@ sidebar.add_back_defaults:
   it: Aggiungi di nuovo le cartelle predefinite
   pl: Dodaj z powrotem foldery domyślne
   uk: Повернути типові папки
+  sk: Pridať späť predvolené priečinky
+  cs: Přidat zpět výchozí složky
   fa: افزودن دوباره پوشه‌های پیش‌فرض
 sidebar.remove_favorite:
   en: Remove from favorites
@@ -1389,6 +1853,8 @@ sidebar.remove_favorite:
   it: Rimuovi dai preferiti
   pl: Usuń z ulubionych
   uk: Вилучити з вибраного
+  sk: Odstrániť z obľúbených
+  cs: Odebrat z oblíbených
   fa: حذف از علاقه‌مندی‌ها
 sidebar.drop_to_pin_tab:
   en: Drop here to pin
@@ -1406,6 +1872,8 @@ sidebar.drop_to_pin_tab:
   it: Rilascia qui per fissare
   pl: Upuść tutaj, aby przypiąć
   uk: Перетягніть сюди, щоб закріпити
+  sk: Pustením sem pripnete
+  cs: Uvolněním sem připnete
   fa: برای سنجاق کردن اینجا رها کنید
 sidebar.close_all_tabs:
   en: Close all tabs
@@ -1423,7 +1891,427 @@ sidebar.close_all_tabs:
   it: Chiudi tutte le schede
   pl: Zamknij wszystkie karty
   uk: Закрити всі вкладки
+  sk: Zavrieť všetky karty
+  cs: Zavřít všechny karty
   fa: بستن همه تب‌ها
+workspaces.unsaved:
+  en: "Unsaved tabs"
+  zh-TW: "未儲存的分頁"
+  zh-CN: "未保存的标签页"
+  de: "Nicht gespeicherte Registerkarten"
+  es: "Pestañas sin guardar"
+  pt-BR: "Guias não salvas"
+  ja: "保存していないタブ"
+  ru: "Несохранённые вкладки"
+  fr: "Onglets non enregistrés"
+  ko: "저장하지 않은 탭"
+  th: "แท็บที่ยังไม่ได้บันทึก"
+  vi: "Thẻ chưa lưu"
+  it: "Schede non salvate"
+  pl: "Niezapisane karty"
+  uk: "Незбережені вкладки"
+  sk: "Neuložené karty"
+  cs: "Neuložené karty"
+  fa: تب‌های ذخیره‌نشده
+workspaces.delete_unsaved:
+  en: "Delete unsaved tabs"
+  zh-TW: "刪除未儲存的分頁"
+  zh-CN: "删除未保存的标签页"
+  de: "Nicht gespeicherte Registerkarten löschen"
+  es: "Eliminar las pestañas sin guardar"
+  pt-BR: "Excluir guias não salvas"
+  ja: "保存していないタブを削除"
+  ru: "Удалить несохранённые вкладки"
+  fr: "Supprimer les onglets non enregistrés"
+  ko: "저장하지 않은 탭 삭제"
+  th: "ลบแท็บที่ยังไม่ได้บันทึก"
+  vi: "Xóa thẻ chưa lưu"
+  it: "Elimina le schede non salvate"
+  pl: "Usuń niezapisane karty"
+  uk: "Видалити незбережені вкладки"
+  sk: "Odstrániť neuložené karty"
+  cs: "Odstranit neuložené karty"
+  fa: حذف تب‌های ذخیره‌نشده
+workspaces.unsaved_deleted:
+  en: "Deleted the unsaved tabs"
+  zh-TW: "已刪除未儲存的分頁"
+  zh-CN: "已删除未保存的标签页"
+  de: "Nicht gespeicherte Registerkarten gelöscht"
+  es: "Pestañas sin guardar eliminadas"
+  pt-BR: "Guias não salvas excluídas"
+  ja: "保存していないタブを削除しました"
+  ru: "Несохранённые вкладки удалены"
+  fr: "Onglets non enregistrés supprimés"
+  ko: "저장하지 않은 탭을 삭제했습니다"
+  th: "ลบแท็บที่ยังไม่ได้บันทึกแล้ว"
+  vi: "Đã xóa thẻ chưa lưu"
+  it: "Schede non salvate eliminate"
+  pl: "Usunięto niezapisane karty"
+  uk: "Незбережені вкладки видалено"
+  sk: "Neuložené karty boli odstránené"
+  cs: "Neuložené karty byly odstraněny"
+  fa: تب‌های ذخیره‌نشده حذف شدند
+workspaces.save_these:
+  en: "Save the open tabs as a workspace"
+  zh-TW: "把目前的分頁存成工作區"
+  zh-CN: "把当前的标签页存为工作区"
+  de: "Geöffnete Registerkarten als Arbeitsbereich speichern"
+  es: "Guardar las pestañas abiertas como espacio de trabajo"
+  pt-BR: "Salvar as guias abertas como espaço de trabalho"
+  ja: "開いているタブをワークスペースとして保存"
+  ru: "Сохранить открытые вкладки как рабочую область"
+  fr: "Enregistrer les onglets ouverts comme espace de travail"
+  ko: "열린 탭을 작업 영역으로 저장"
+  th: "บันทึกแท็บที่เปิดอยู่เป็นพื้นที่ทำงาน"
+  vi: "Lưu các thẻ đang mở thành không gian làm việc"
+  it: "Salva le schede aperte come area di lavoro"
+  pl: "Zapisz otwarte karty jako obszar roboczy"
+  uk: "Зберегти відкриті вкладки як робочу область"
+  sk: "Uložiť otvorené karty ako pracovný priestor"
+  cs: "Uložit otevřené karty jako pracovní prostor"
+  fa: ذخیرهٔ تب‌های باز به‌عنوان فضای کاری
+workspaces.auto:
+  en: "Remember tabs automatically"
+  zh-TW: "自動記住分頁"
+  zh-CN: "自动记住标签页"
+  de: "Registerkarten automatisch merken"
+  es: "Recordar las pestañas automáticamente"
+  pt-BR: "Lembrar as guias automaticamente"
+  ja: "タブを自動的に記憶する"
+  ru: "Запоминать вкладки автоматически"
+  fr: "Mémoriser les onglets automatiquement"
+  ko: "탭 자동 기억"
+  th: "จดจำแท็บโดยอัตโนมัติ"
+  vi: "Tự động nhớ các thẻ"
+  it: "Ricorda le schede automaticamente"
+  pl: "Zapamiętuj karty automatycznie"
+  uk: "Запам’ятовувати вкладки автоматично"
+  sk: "Automaticky si pamätať karty"
+  cs: "Automaticky si pamatovat karty"
+  fa: به‌خاطر سپردن خودکار تب‌ها
+workspaces.open_first:
+  en: "Open first when Arke starts"
+  zh-TW: "開啟 Arke 時先開這個"
+  zh-CN: "打开 Arke 时先开这个"
+  de: "Beim Start von Arke zuerst öffnen"
+  es: "Abrir primero al iniciar Arke"
+  pt-BR: "Abrir primeiro ao iniciar o Arke"
+  ja: "Arke の起動時に最初に開く"
+  ru: "Открывать первой при запуске Arke"
+  fr: "Ouvrir en premier au démarrage d’Arke"
+  ko: "Arke 시작 시 먼저 열기"
+  th: "เปิดก่อนเมื่อ Arke เริ่มทำงาน"
+  vi: "Mở đầu tiên khi Arke khởi động"
+  it: "Apri per prima all’avvio di Arke"
+  pl: "Otwieraj jako pierwszy po uruchomieniu Arke"
+  uk: "Відкривати першою під час запуску Arke"
+  sk: "Otvoriť ako prvý pri spustení Arke"
+  cs: "Otevřít jako první při spuštění Arke"
+  fa: در شروع Arke ابتدا باز شود
+workspaces.delete_this:
+  en: "Delete workspace"
+  zh-TW: "刪除工作區"
+  zh-CN: "删除工作区"
+  de: "Arbeitsbereich löschen"
+  es: "Eliminar el espacio de trabajo"
+  pt-BR: "Excluir espaço de trabalho"
+  ja: "ワークスペースを削除"
+  ru: "Удалить рабочую область"
+  fr: "Supprimer l’espace de travail"
+  ko: "작업 영역 삭제"
+  th: "ลบพื้นที่ทำงาน"
+  vi: "Xóa không gian làm việc"
+  it: "Elimina area di lavoro"
+  pl: "Usuń obszar roboczy"
+  uk: "Видалити робочу область"
+  sk: "Odstrániť pracovný priestor"
+  cs: "Odstranit pracovní prostor"
+  fa: حذف فضای کاری
+workspaces.icon_letter:
+  en: "First letter of the name"
+  zh-TW: "名稱的第一個字"
+  zh-CN: "名称的第一个字"
+  de: "Erster Buchstabe des Namens"
+  es: "Primera letra del nombre"
+  pt-BR: "Primeira letra do nome"
+  ja: "名前の最初の文字"
+  ru: "Первая буква названия"
+  fr: "Première lettre du nom"
+  ko: "이름의 첫 글자"
+  th: "อักษรตัวแรกของชื่อ"
+  vi: "Chữ cái đầu của tên"
+  it: "Prima lettera del nome"
+  pl: "Pierwsza litera nazwy"
+  uk: "Перша літера назви"
+  sk: "Prvé písmeno názvu"
+  cs: "První písmeno názvu"
+  fa: حرف اول نام
+glyph.cloud:
+  en: "Cloud"
+  zh-TW: "雲"
+  zh-CN: "云"
+  de: "Wolke"
+  es: "Nube"
+  pt-BR: "Nuvem"
+  ja: "雲"
+  ru: "Облако"
+  fr: "Nuage"
+  ko: "구름"
+  th: "เมฆ"
+  vi: "Đám mây"
+  it: "Nuvola"
+  pl: "Chmura"
+  uk: "Хмара"
+  sk: "Oblak"
+  cs: "Mrak"
+  fa: ابر
+glyph.globe:
+  en: "Globe"
+  zh-TW: "地球"
+  zh-CN: "地球"
+  de: "Globus"
+  es: "Globo terráqueo"
+  pt-BR: "Globo"
+  ja: "地球"
+  ru: "Глобус"
+  fr: "Globe"
+  ko: "지구"
+  th: "ลูกโลก"
+  vi: "Quả địa cầu"
+  it: "Globo"
+  pl: "Globus"
+  uk: "Глобус"
+  sk: "Glóbus"
+  cs: "Glóbus"
+  fa: کرهٔ زمین
+glyph.terminal:
+  en: "Terminal"
+  zh-TW: "終端機"
+  zh-CN: "终端"
+  de: "Terminal"
+  es: "Terminal"
+  pt-BR: "Terminal"
+  ja: "ターミナル"
+  ru: "Терминал"
+  fr: "Terminal"
+  ko: "터미널"
+  th: "เทอร์มินัล"
+  vi: "Terminal"
+  it: "Terminale"
+  pl: "Terminal"
+  uk: "Термінал"
+  sk: "Terminál"
+  cs: "Terminál"
+  fa: Terminal
+glyph.phone:
+  en: "Phone"
+  zh-TW: "手機"
+  zh-CN: "手机"
+  de: "Telefon"
+  es: "Teléfono"
+  pt-BR: "Telefone"
+  ja: "電話"
+  ru: "Телефон"
+  fr: "Téléphone"
+  ko: "휴대폰"
+  th: "โทรศัพท์"
+  vi: "Điện thoại"
+  it: "Telefono"
+  pl: "Telefon"
+  uk: "Телефон"
+  sk: "Telefón"
+  cs: "Telefon"
+  fa: تلفن
+glyph.link:
+  en: "Link"
+  zh-TW: "連結"
+  zh-CN: "链接"
+  de: "Link"
+  es: "Enlace"
+  pt-BR: "Link"
+  ja: "リンク"
+  ru: "Ссылка"
+  fr: "Lien"
+  ko: "링크"
+  th: "ลิงก์"
+  vi: "Liên kết"
+  it: "Collegamento"
+  pl: "Łącze"
+  uk: "Посилання"
+  sk: "Odkaz"
+  cs: "Odkaz"
+  fa: پیوند
+glyph.calendar:
+  en: "Calendar"
+  zh-TW: "行事曆"
+  zh-CN: "日历"
+  de: "Kalender"
+  es: "Calendario"
+  pt-BR: "Calendário"
+  ja: "カレンダー"
+  ru: "Календарь"
+  fr: "Calendrier"
+  ko: "달력"
+  th: "ปฏิทิน"
+  vi: "Lịch"
+  it: "Calendario"
+  pl: "Kalendarz"
+  uk: "Календар"
+  sk: "Kalendár"
+  cs: "Kalendář"
+  fa: تقویم
+glyph.clock:
+  en: "Clock"
+  zh-TW: "時鐘"
+  zh-CN: "时钟"
+  de: "Uhr"
+  es: "Reloj"
+  pt-BR: "Relógio"
+  ja: "時計"
+  ru: "Часы"
+  fr: "Horloge"
+  ko: "시계"
+  th: "นาฬิกา"
+  vi: "Đồng hồ"
+  it: "Orologio"
+  pl: "Zegar"
+  uk: "Годинник"
+  sk: "Hodiny"
+  cs: "Hodiny"
+  fa: ساعت
+glyph.tag:
+  en: "Tag"
+  zh-TW: "標籤"
+  zh-CN: "标签"
+  de: "Etikett"
+  es: "Etiqueta"
+  pt-BR: "Etiqueta"
+  ja: "タグ"
+  ru: "Метка"
+  fr: "Étiquette"
+  ko: "태그"
+  th: "แท็ก"
+  vi: "Thẻ"
+  it: "Etichetta"
+  pl: "Etykieta"
+  uk: "Мітка"
+  sk: "Štítok"
+  cs: "Štítek"
+  fa: برچسب
+glyph.brush:
+  en: "Brush"
+  zh-TW: "筆刷"
+  zh-CN: "画笔"
+  de: "Pinsel"
+  es: "Pincel"
+  pt-BR: "Pincel"
+  ja: "ブラシ"
+  ru: "Кисть"
+  fr: "Pinceau"
+  ko: "붓"
+  th: "แปรง"
+  vi: "Cọ vẽ"
+  it: "Pennello"
+  pl: "Pędzel"
+  uk: "Пензель"
+  sk: "Štetec"
+  cs: "Štětec"
+  fa: قلم‌مو
+glyph.bolt:
+  en: "Lightning"
+  zh-TW: "閃電"
+  zh-CN: "闪电"
+  de: "Blitz"
+  es: "Rayo"
+  pt-BR: "Raio"
+  ja: "稲妻"
+  ru: "Молния"
+  fr: "Éclair"
+  ko: "번개"
+  th: "สายฟ้า"
+  vi: "Tia chớp"
+  it: "Fulmine"
+  pl: "Błyskawica"
+  uk: "Блискавка"
+  sk: "Blesk"
+  cs: "Blesk"
+  fa: صاعقه
+glyph.sun:
+  en: "Sun"
+  zh-TW: "太陽"
+  zh-CN: "太阳"
+  de: "Sonne"
+  es: "Sol"
+  pt-BR: "Sol"
+  ja: "太陽"
+  ru: "Солнце"
+  fr: "Soleil"
+  ko: "태양"
+  th: "ดวงอาทิตย์"
+  vi: "Mặt trời"
+  it: "Sole"
+  pl: "Słońce"
+  uk: "Сонце"
+  sk: "Slnko"
+  cs: "Slunce"
+  fa: خورشید
+glyph.lock:
+  en: "Lock"
+  zh-TW: "鎖頭"
+  zh-CN: "锁"
+  de: "Schloss"
+  es: "Candado"
+  pt-BR: "Cadeado"
+  ja: "錠"
+  ru: "Замок"
+  fr: "Cadenas"
+  ko: "자물쇠"
+  th: "แม่กุญแจ"
+  vi: "Ổ khóa"
+  it: "Lucchetto"
+  pl: "Kłódka"
+  uk: "Замок"
+  sk: "Zámok"
+  cs: "Zámek"
+  fa: قفل
+workspaces.icon_file:
+  en: "Choose a file…"
+  zh-TW: "選擇檔案…"
+  zh-CN: "选择文件…"
+  de: "Datei auswählen…"
+  es: "Elegir un archivo…"
+  pt-BR: "Escolher um arquivo…"
+  ja: "ファイルを選択…"
+  ru: "Выбрать файл…"
+  fr: "Choisir un fichier…"
+  ko: "파일 선택…"
+  th: "เลือกไฟล์…"
+  vi: "Chọn tệp…"
+  it: "Scegli un file…"
+  pl: "Wybierz plik…"
+  uk: "Вибрати файл…"
+  sk: "Vybrať súbor…"
+  cs: "Vybrat soubor…"
+  fa: انتخاب فایل…
+workspaces.icon_changed:
+  en: "Changed the icon of “%{name}”"
+  zh-TW: "已更換「%{name}」的圖示"
+  zh-CN: "已更换“%{name}”的图标"
+  de: "Symbol von „%{name}“ geändert"
+  es: "Icono de “%{name}” cambiado"
+  pt-BR: "Ícone de “%{name}” alterado"
+  ja: "「%{name}」のアイコンを変更しました"
+  ru: "Значок «%{name}» изменён"
+  fr: "Icône de « %{name} » modifiée"
+  ko: "“%{name}”의 아이콘을 변경했습니다"
+  th: "เปลี่ยนไอคอนของ “%{name}” แล้ว"
+  vi: "Đã đổi biểu tượng của “%{name}”"
+  it: "Icona di “%{name}” cambiata"
+  pl: "Zmieniono ikonę „%{name}”"
+  uk: "Піктограму «%{name}» змінено"
+  sk: "Ikona „%{name}“ bola zmenená"
+  cs: "Ikona „%{name}“ byla změněna"
+  fa: آیکون «%{name}» تغییر یافت
 workspaces.title:
   en: Workspaces
   zh-TW: 工作區
@@ -1440,24 +2328,9 @@ workspaces.title:
   it: Aree di lavoro
   pl: Obszary robocze
   uk: Робочі області
+  sk: Pracovné priestory
+  cs: Pracovní prostory
   fa: فضاهای کاری
-workspaces.intro:
-  en: Save these tabs to come back to them later. Opening a workspace replaces the open tabs; pinned tabs stay.
-  zh-TW: 儲存目前的分頁，之後隨時回來。開啟工作區會取代目前的分頁，釘選的分頁會保留。
-  zh-CN: 保存当前的标签页，之后随时回来。打开工作区会替换当前的标签页，固定的标签页会保留。
-  de: Speichern Sie diese Registerkarten, um später zu ihnen zurückzukehren. Beim Öffnen eines Arbeitsbereichs werden die geöffneten Registerkarten ersetzt; angeheftete bleiben.
-  es: Guarde estas pestañas para volver a ellas más tarde. Abrir un espacio de trabajo reemplaza las pestañas abiertas; las ancladas se conservan.
-  pt-BR: Salve estas guias para voltar a elas depois. Abrir um espaço de trabalho substitui as guias abertas; as fixadas permanecem.
-  ja: 現在のタブを保存して、後で戻れるようにします。ワークスペースを開くと、開いているタブが置き換わります。ピン留めしたタブは残ります。
-  ru: "Сохраните эти вкладки, чтобы вернуться к ним позже. Открытие рабочей области заменяет открытые вкладки; закрепленные остаются."
-  fr: "Enregistrez ces onglets pour y revenir plus tard. Ouvrir un espace de travail remplace les onglets ouverts ; les onglets épinglés restent."
-  ko: "현재 탭을 저장하여 나중에 다시 사용할 수 있습니다. 작업 영역을 열면 열려 있는 탭이 바뀌며, 고정된 탭은 유지됩니다."
-  th: "บันทึกแท็บเหล่านี้เพื่อกลับมาเปิดใหม่ภายหลัง การเปิดพื้นที่ทำงานจะแทนที่แท็บที่เปิดอยู่ แท็บที่ปักหมุดจะยังคงอยู่"
-  vi: Lưu các thẻ này để quay lại sau. Mở một không gian làm việc sẽ thay thế các thẻ đang mở; các thẻ đã ghim được giữ lại.
-  it: Salva queste schede per tornarci più tardi. Aprire un’area di lavoro sostituisce le schede aperte; quelle fissate restano.
-  pl: Zapisz te karty, aby później do nich wrócić. Otwarcie obszaru roboczego zastępuje otwarte karty; przypięte karty pozostają.
-  uk: Збережіть ці вкладки, щоб повернутися до них пізніше. Відкриття робочої області замінює відкриті вкладки; закріплені вкладки лишаються.
-  fa: این تب‌ها را ذخیره کنید تا بعداً به آن‌ها برگردید. باز کردن یک فضای کاری جایگزین تب‌های باز می‌شود؛ تب‌های سنجاق‌شده باقی می‌مانند.
 workspaces.name_hint:
   en: Name
   zh-TW: 名稱
@@ -1474,6 +2347,8 @@ workspaces.name_hint:
   it: Nome
   pl: Nazwa
   uk: Ім’я
+  sk: Názov
+  cs: Název
   fa: نام
 workspaces.default_name:
   en: Workspace
@@ -1491,75 +2366,9 @@ workspaces.default_name:
   it: Area di lavoro
   pl: Obszar roboczy
   uk: Робоча область
+  sk: Pracovný priestor
+  cs: Pracovní prostor
   fa: فضای کاری
-workspaces.save:
-  en: Save
-  zh-TW: 儲存
-  zh-CN: 保存
-  de: Speichern
-  es: Guardar
-  pt-BR: Salvar
-  ja: 保存
-  ru: "Сохранить"
-  fr: "Enregistrer"
-  ko: "저장"
-  th: "บันทึก"
-  vi: Lưu
-  it: Salva
-  pl: Zapisz
-  uk: Зберегти
-  fa: ذخیره
-workspaces.replace:
-  en: Replace
-  zh-TW: 取代
-  zh-CN: 替换
-  de: Ersetzen
-  es: Reemplazar
-  pt-BR: Substituir
-  ja: 置き換え
-  ru: "Заменить"
-  fr: "Remplacer"
-  ko: "바꾸기"
-  th: "แทนที่"
-  vi: Thay thế
-  it: Sostituisci
-  pl: Zamień
-  uk: Замінити
-  fa: جایگزینی
-workspaces.saved:
-  en: Saved
-  zh-TW: 已儲存
-  zh-CN: 已保存
-  de: Gespeichert
-  es: Guardado
-  pt-BR: Salvo
-  ja: 保存済み
-  ru: "Сохранено"
-  fr: "Enregistré"
-  ko: "저장됨"
-  th: "บันทึกแล้ว"
-  vi: Đã lưu
-  it: Salvata
-  pl: Zapisano
-  uk: Збережено
-  fa: ذخیره شد
-workspaces.none:
-  en: No saved workspaces yet
-  zh-TW: 還沒有儲存的工作區
-  zh-CN: 还没有保存的工作区
-  de: Noch keine gespeicherten Arbeitsbereiche
-  es: Aún no hay espacios de trabajo guardados
-  pt-BR: Nenhum espaço de trabalho salvo ainda
-  ja: 保存されたワークスペースはまだありません
-  ru: "Сохраненных рабочих областей пока нет"
-  fr: "Aucun espace de travail enregistré pour l'instant"
-  ko: "저장된 작업 영역이 아직 없습니다"
-  th: "ยังไม่มีพื้นที่ทำงานที่บันทึกไว้"
-  vi: Chưa có không gian làm việc nào được lưu
-  it: Ancora nessuna area di lavoro salvata
-  pl: Brak zapisanych obszarów roboczych
-  uk: Збережених робочих областей ще немає
-  fa: هنوز فضای کاری ذخیره‌شده‌ای وجود ندارد
 workspaces.rename:
   en: Rename
   zh-TW: 重新命名
@@ -1576,24 +2385,9 @@ workspaces.rename:
   it: Rinomina
   pl: Zmień nazwę
   uk: Перейменувати
+  sk: Premenovať
+  cs: Přejmenovat
   fa: تغییر نام
-workspaces.delete:
-  en: Delete
-  zh-TW: 刪除
-  zh-CN: 删除
-  de: Löschen
-  es: Eliminar
-  pt-BR: Excluir
-  ja: 削除
-  ru: "Удалить"
-  fr: "Supprimer"
-  ko: "삭제"
-  th: "ลบ"
-  vi: Xóa bỏ
-  it: Elimina
-  pl: Usuń
-  uk: Видалити
-  fa: حذف
 workspaces.deleted:
   en: Deleted workspace “%{name}”
   zh-TW: 已刪除工作區「%{name}」
@@ -1610,6 +2404,8 @@ workspaces.deleted:
   it: Area di lavoro “%{name}” eliminata
   pl: Usunięto obszar roboczy „%{name}”
   uk: Видалено робочу область «%{name}»
+  sk: Pracovný priestor „%{name}“ bol odstránený
+  cs: Pracovní prostor „%{name}“ byl odstraněn
   fa: فضای کاری «%{name}» حذف شد
 workspaces.name_empty:
   en: Type a name
@@ -1627,6 +2423,8 @@ workspaces.name_empty:
   it: Digita un nome
   pl: Wpisz nazwę
   uk: Введіть ім’я
+  sk: Zadajte názov
+  cs: Zadejte název
   fa: یک نام تایپ کنید
 workspaces.name_taken:
   en: Another workspace has this name
@@ -1644,6 +2442,8 @@ workspaces.name_taken:
   it: Un’altra area di lavoro ha questo nome
   pl: Inny obszar roboczy ma tę nazwę
   uk: Робоча область з таким іменем уже є
+  sk: Iný pracovný priestor má tento názov
+  cs: Jiný pracovní prostor má tento název
   fa: فضای کاری دیگری با این نام وجود دارد
 workspaces.tabs_one:
   en: 1 tab
@@ -1661,6 +2461,8 @@ workspaces.tabs_one:
   it: 1 scheda
   pl: 1 karta
   uk: 1 вкладка
+  sk: 1 karta
+  cs: 1 karta
   fa: "%{count} تب"
 workspaces.tabs_other:
   en: "%{count} tabs"
@@ -1678,41 +2480,66 @@ workspaces.tabs_other:
   it: "%{count} schede"
   pl: "Karty: %{count}"
   uk: "Вкладки: %{count}"
+  sk: "Karty: %{count}"
+  cs: "Karty: %{count}"
   fa: "%{count} تب"
-workspaces.tabs_split_one:
-  en: "1 tab, %{panes} panes"
-  zh-TW: "%{count} 個分頁，%{panes} 個窗格"
-  zh-CN: "%{count} 个标签页，%{panes} 个窗格"
-  de: 1 Registerkarte, %{panes} Bereiche
-  es: 1 pestaña, %{panes} paneles
-  pt-BR: 1 guia, %{panes} painéis
-  ja: 1 個のタブ、%{panes} ペイン
-  ru: "1 вкладка, панелей: %{panes}"
-  fr: "1 onglet, %{panes} volets"
-  ko: "탭 1개, 창 %{panes}개"
-  th: "1 แท็บ, %{panes} บานหน้าต่าง"
-  vi: "%{count} thẻ, %{panes} ngăn"
-  it: 1 scheda, %{panes} riquadri
-  pl: "1 karta, okienka: %{panes}"
-  uk: "1 вкладка, панелі: %{panes}"
-  fa: "%{count} تب، %{panes} پنل"
-workspaces.tabs_split_other:
-  en: "%{count} tabs, %{panes} panes"
-  zh-TW: "%{count} 個分頁，%{panes} 個窗格"
-  zh-CN: "%{count} 个标签页，%{panes} 个窗格"
-  de: "%{count} Registerkarten, %{panes} Bereiche"
-  es: "%{count} pestañas, %{panes} paneles"
-  pt-BR: "%{count} guias, %{panes} painéis"
-  ja: "%{count} 個のタブ、%{panes} ペイン"
-  ru: "Вкладок: %{count}, панелей: %{panes}"
-  fr: "%{count} onglets, %{panes} volets"
-  ko: "탭 %{count}개, 창 %{panes}개"
-  th: "%{count} แท็บ, %{panes} บานหน้าต่าง"
-  vi: "%{count} thẻ, %{panes} ngăn"
-  it: "%{count} schede, %{panes} riquadri"
-  pl: "Karty: %{count}, okienka: %{panes}"
-  uk: "Вкладки: %{count}, панелі: %{panes}"
-  fa: "%{count} تب، %{panes} پنل"
+workspaces.keeps_tabs_one:
+  en: Saves the tab open now
+  zh-TW: "會存下現在開著的 %{count} 個分頁"
+  zh-CN: "会保存现在打开的 %{count} 个标签页"
+  de: Speichert die geöffnete Registerkarte
+  es: Guarda la pestaña abierta
+  pt-BR: Salva a guia aberta
+  ja: "開いている %{count} 個のタブを保存します"
+  ru: Сохранит открытую вкладку
+  fr: "Enregistre l'onglet ouvert"
+  ko: "열려 있는 탭 %{count}개를 저장합니다"
+  th: "บันทึก %{count} แท็บที่เปิดอยู่"
+  vi: "Lưu %{count} thẻ đang mở"
+  it: Salva la scheda aperta
+  pl: Zapisze otwartą kartę
+  uk: Збереже відкриту вкладку
+  sk: Uloží otvorenú kartu
+  cs: Uloží otevřenou kartu
+  fa: "%{count} تب باز فعلی را ذخیره می‌کند"
+workspaces.keeps_tabs_other:
+  en: "Saves the %{count} tabs open now"
+  zh-TW: "會存下現在開著的 %{count} 個分頁"
+  zh-CN: "会保存现在打开的 %{count} 个标签页"
+  de: "Speichert die %{count} geöffneten Registerkarten"
+  es: "Guarda las %{count} pestañas abiertas"
+  pt-BR: "Salva as %{count} guias abertas"
+  ja: "開いている %{count} 個のタブを保存します"
+  ru: "Сохранит открытые вкладки: %{count}"
+  fr: "Enregistre les %{count} onglets ouverts"
+  ko: "열려 있는 탭 %{count}개를 저장합니다"
+  th: "บันทึก %{count} แท็บที่เปิดอยู่"
+  vi: "Lưu %{count} thẻ đang mở"
+  it: "Salva le %{count} schede aperte"
+  pl: "Zapisze otwarte karty: %{count}"
+  uk: "Збереже відкриті вкладки: %{count}"
+  sk: "Uloží otvorené karty: %{count}"
+  cs: "Uloží otevřené karty: %{count}"
+  fa: "%{count} تب باز فعلی را ذخیره می‌کند"
+workspaces.create:
+  en: Create
+  zh-TW: 建立
+  zh-CN: 创建
+  de: Erstellen
+  es: Crear
+  pt-BR: Criar
+  ja: 作成
+  ru: Создать
+  fr: Créer
+  ko: 만들기
+  th: สร้าง
+  vi: Tạo
+  it: Crea
+  pl: Utwórz
+  uk: Створити
+  sk: Vytvoriť
+  cs: Vytvořit
+  fa: ایجاد
 workspaces.save_tabs:
   en: "Save tabs as workspace…"
   zh-TW: "將分頁儲存為工作區…"
@@ -1729,6 +2556,8 @@ workspaces.save_tabs:
   it: Salva schede come area di lavoro…
   pl: Zapisz karty jako obszar roboczy…
   uk: Зберегти вкладки як робочу область…
+  sk: Uložiť karty ako pracovný priestor…
+  cs: Uložit karty jako pracovní prostor…
   fa: ذخیره تب‌ها به‌عنوان فضای کاری…
 workspaces.more:
   en: "More workspaces…"
@@ -1746,6 +2575,8 @@ workspaces.more:
   it: Altre aree di lavoro…
   pl: Więcej obszarów roboczych…
   uk: Інші робочі області…
+  sk: Ďalšie pracovné priestory…
+  cs: Další pracovní prostory…
   fa: فضاهای کاری بیشتر…
 workspaces.update:
   en: "Update with current tabs"
@@ -1763,6 +2594,8 @@ workspaces.update:
   it: Aggiorna con le schede correnti
   pl: Aktualizuj za pomocą bieżących kart
   uk: Оновити за поточними вкладками
+  sk: Aktualizovať aktuálnymi kartami
+  cs: Aktualizovat aktuálními kartami
   fa: به‌روزرسانی با تب‌های فعلی
 workspaces.updated:
   en: "Updated workspace “%{name}” with the current tabs"
@@ -1780,6 +2613,8 @@ workspaces.updated:
   it: Area di lavoro “%{name}” aggiornata con le schede correnti
   pl: Zaktualizowano obszar roboczy „%{name}” za pomocą bieżących kart
   uk: Робочу область «%{name}» оновлено за поточними вкладками
+  sk: Pracovný priestor „%{name}“ bol aktualizovaný aktuálnymi kartami
+  cs: Pracovní prostor „%{name}“ byl aktualizován aktuálními kartami
   fa: فضای کاری «%{name}» با تب‌های فعلی به‌روزرسانی شد
 # The name offered for the open tabs: the first tab's folder and how many tabs come with it
 # ("Downloads + 2").
@@ -1799,6 +2634,8 @@ workspaces.name_more:
   it: "%{name} + %{count}"
   pl: "%{name} + %{count}"
   uk: "%{name} + %{count}"
+  sk: "%{name} + %{count}"
+  cs: "%{name} + %{count}"
   fa: "%{name} + %{count}"
 # ─── Screen reader names (read out, never shown)
 a11y.sidebar:
@@ -1817,6 +2654,8 @@ a11y.sidebar:
   it: Riquadro di spostamento
   pl: Okienko nawigacji
   uk: Область переходів
+  sk: Navigačný panel
+  cs: Navigační panel
   fa: پنل ناوبری
 a11y.address:
   en: Address
@@ -1834,6 +2673,8 @@ a11y.address:
   it: Indirizzo
   pl: Adres
   uk: Адреса
+  sk: Adresa
+  cs: Adresa
   fa: آدرس
 a11y.toolbar:
   en: Command bar
@@ -1851,6 +2692,8 @@ a11y.toolbar:
   it: Barra dei comandi
   pl: Pasek poleceń
   uk: Панель команд
+  sk: Panel príkazov
+  cs: Panel příkazů
   fa: نوار فرمان
 a11y.context_menu:
   en: Context menu
@@ -1868,6 +2711,8 @@ a11y.context_menu:
   it: Menu di scelta rapida
   pl: Menu kontekstowe
   uk: Контекстне меню
+  sk: Kontextová ponuka
+  cs: Místní nabídka
   fa: منوی زمینه
 a11y.results:
   en: Results
@@ -1885,6 +2730,8 @@ a11y.results:
   it: Risultati
   pl: Wyniki
   uk: Результати
+  sk: Výsledky
+  cs: Výsledky
   fa: نتایج
 a11y.subfolders_of:
   en: "Subfolders of %{name}"
@@ -1902,6 +2749,8 @@ a11y.subfolders_of:
   it: Sottocartelle di %{name}
   pl: "Podfoldery: %{name}"
   uk: Вкладені папки «%{name}»
+  sk: "Podpriečinky: %{name}"
+  cs: "Podsložky: %{name}"
   fa: زیرپوشه‌های %{name}
 a11y.subfolders:
   en: Subfolders
@@ -1919,6 +2768,8 @@ a11y.subfolders:
   it: Sottocartelle
   pl: Podfoldery
   uk: Вкладені папки
+  sk: Podpriečinky
+  cs: Podsložky
   fa: زیرپوشه‌ها
 a11y.roots:
   en: Drives and places
@@ -1936,6 +2787,8 @@ a11y.roots:
   it: Unità e percorsi
   pl: Dyski i lokalizacje
   uk: Диски та розташування
+  sk: Jednotky a umiestnenia
+  cs: Disky a umístění
   fa: درایوها و مکان‌ها
 a11y.more_folders:
   en: Hidden levels
@@ -1953,6 +2806,8 @@ a11y.more_folders:
   it: Livelli nascosti
   pl: Ukryte poziomy
   uk: Приховані рівні
+  sk: Skryté úrovne
+  cs: Skryté úrovně
   fa: سطوح پنهان
 a11y.position:
   en: "%{position} of %{count}"
@@ -1970,6 +2825,8 @@ a11y.position:
   it: "%{position} di %{count}"
   pl: "%{position} z %{count}"
   uk: "%{position} із %{count}"
+  sk: "%{position} z %{count}"
+  cs: "%{position} z %{count}"
   fa: "%{position} از %{count}"
 a11y.clear_filter:
   en: Clear
@@ -1987,6 +2844,8 @@ a11y.clear_filter:
   it: Cancella
   pl: Wyczyść
   uk: Очистити
+  sk: Vymazať
+  cs: Vymazat
   fa: پاک کردن
 a11y.select_item:
   en: Select
@@ -2004,6 +2863,8 @@ a11y.select_item:
   it: Seleziona
   pl: Wybierz
   uk: Виділити
+  sk: Vybrať
+  cs: Vybrat
   fa: انتخاب
 # ─── Command palette (Ctrl+Shift+P) and Settings > Keyboard shortcuts
 palette.hint_run:
@@ -2022,6 +2883,8 @@ palette.hint_run:
   it: Esegui
   pl: Uruchom
   uk: Запустити
+  sk: Spustiť
+  cs: Spustit
   fa: اجرا
 cmd.command_palette:
   en: Show all commands
@@ -2039,41 +2902,47 @@ cmd.command_palette:
   it: Mostra tutti i comandi
   pl: Pokaż wszystkie polecenia
   uk: Показати всі команди
+  sk: Zobraziť všetky príkazy
+  cs: Zobrazit všechny příkazy
   fa: نمایش همه دستورات
 cmd.go_to_folder:
-  en: Go to folder
-  zh-TW: 前往資料夾
-  zh-CN: 前往文件夹
-  de: Zu Ordner wechseln
-  es: Ir a la carpeta
-  pt-BR: Ir para a pasta
-  ja: フォルダーへ移動
-  ru: "Перейти к папке"
-  fr: "Aller au dossier"
-  ko: "폴더로 이동"
-  th: "ไปที่โฟลเดอร์"
-  vi: Đi đến thư mục
-  it: Vai alla cartella
-  pl: Przejdź do folderu
-  uk: Перейти до папки
-  fa: رفتن به پوشه
+  en: "New tab: go to folder"
+  zh-TW: 新分頁：前往資料夾
+  zh-CN: 新建标签页：前往文件夹
+  de: "Neue Registerkarte: zu Ordner wechseln"
+  es: "Nueva pestaña: ir a la carpeta"
+  pt-BR: "Nova guia: ir para a pasta"
+  ja: 新しいタブ：フォルダーへ移動
+  ru: "Новая вкладка: перейти к папке"
+  fr: "Nouvel onglet : aller au dossier"
+  ko: "새 탭: 폴더로 이동"
+  th: "แท็บใหม่: ไปที่โฟลเดอร์"
+  vi: "Thẻ mới: đi đến thư mục"
+  it: "Nuova scheda: vai alla cartella"
+  pl: "Nowa karta: przejdź do folderu"
+  uk: "Нова вкладка: перейти до папки"
+  sk: "Nová karta: prejsť do priečinka"
+  cs: "Nová karta: přejít do složky"
+  fa: "تب جدید: رفتن به پوشه"
 cmd.new_tab:
-  en: New tab
-  zh-TW: 新增分頁
-  zh-CN: 新建标签页
-  de: Neue Registerkarte
-  es: Nueva pestaña
-  pt-BR: Nova guia
-  ja: 新しいタブ
-  ru: "Новая вкладка"
-  fr: "Nouvel onglet"
-  ko: "새 탭"
-  th: "แท็บใหม่"
-  vi: Thẻ mới
-  it: Nuova scheda
-  pl: Nowa karta
-  uk: Нова вкладка
-  fa: تب جدید
+  en: New tab here
+  zh-TW: 在目前的資料夾開新分頁
+  zh-CN: 在当前文件夹打开新标签页
+  de: Neue Registerkarte hier
+  es: Nueva pestaña aquí
+  pt-BR: Nova guia aqui
+  ja: ここで新しいタブ
+  ru: "Новая вкладка здесь"
+  fr: "Nouvel onglet ici"
+  ko: "여기서 새 탭 열기"
+  th: "แท็บใหม่ที่นี่"
+  vi: Thẻ mới tại đây
+  it: Nuova scheda qui
+  pl: Nowa karta tutaj
+  uk: Нова вкладка тут
+  sk: Nová karta tu
+  cs: Nová karta zde
+  fa: تب جدید در اینجا
 cmd.duplicate_tab:
   en: Duplicate tab
   zh-TW: 複製分頁
@@ -2090,6 +2959,8 @@ cmd.duplicate_tab:
   it: Duplica scheda
   pl: Duplikuj kartę
   uk: Дублювати вкладку
+  sk: Duplikovať kartu
+  cs: Duplikovat kartu
   fa: تکثیر تب
 cmd.open_terminal:
   en: Open in Terminal
@@ -2107,6 +2978,8 @@ cmd.open_terminal:
   it: Apri nel Terminale
   pl: Otwórz w terminalu
   uk: Відкрити в терміналі
+  sk: Otvoriť v termináli
+  cs: Otevřít v terminálu
   fa: باز کردن در ترمینال
 cmd.new_window:
   en: New window
@@ -2124,6 +2997,8 @@ cmd.new_window:
   it: Nuova finestra
   pl: Nowe okno
   uk: Створити вікно
+  sk: Nové okno
+  cs: Nové okno
   fa: پنجره جدید
 cmd.close_tab:
   en: Close tab
@@ -2141,6 +3016,8 @@ cmd.close_tab:
   it: Chiudi scheda
   pl: Zamknij kartę
   uk: Закрити вкладку
+  sk: Zavrieť kartu
+  cs: Zavřít kartu
   fa: بستن تب
 cmd.reopen_closed_tab:
   en: Reopen closed tab
@@ -2158,6 +3035,8 @@ cmd.reopen_closed_tab:
   it: Riapri scheda chiusa
   pl: Otwórz ponownie zamkniętą kartę
   uk: Повторно відкрити закриту вкладку
+  sk: Znova otvoriť zavretú kartu
+  cs: Znovu otevřít zavřenou kartu
   fa: بازگشایی تب بسته‌شده
 cmd.next_tab:
   en: Next tab
@@ -2175,6 +3054,8 @@ cmd.next_tab:
   it: Scheda successiva
   pl: Następna zakładka
   uk: Наступна вкладка
+  sk: Nasledujúca karta
+  cs: Další karta
   fa: تب بعدی
 cmd.prev_tab:
   en: Previous tab
@@ -2192,7 +3073,66 @@ cmd.prev_tab:
   it: Scheda precedente
   pl: Poprzednia karta
   uk: Попередня вкладка
+  sk: Predchádzajúca karta
+  cs: Předchozí karta
   fa: تب قبلی
+cmd.toggle_split:
+  en: Split into two panes, or back to one
+  zh-TW: 分割成兩個窗格／取消分割
+  zh-CN: 拆分为两个窗格／取消拆分
+  de: In zwei Bereiche teilen oder zurück zu einem
+  es: Dividir en dos paneles o volver a uno
+  pt-BR: Dividir em dois painéis ou voltar a um
+  ja: 2 つのペインに分割／1 つに戻す
+  ru: "Разделить на две панели или вернуться к одной"
+  fr: "Diviser en deux volets ou revenir à un seul"
+  ko: "창 2개로 나누기/1개로 되돌리기"
+  th: "แยกเป็นสองบานหน้าต่าง หรือกลับเป็นบานเดียว"
+  vi: Chia thành hai ngăn hoặc quay lại một ngăn
+  it: Dividi in due riquadri o torna a uno
+  pl: Podziel na dwa okienka lub wróć do jednego
+  uk: Розділити на дві панелі або повернутися до однієї
+  sk: Rozdeliť na dva panely alebo späť na jeden
+  cs: Rozdělit na dva panely nebo zpět na jeden
+  fa: تقسیم به دو پنل یا بازگشت به یک پنل
+cmd.swap_panes:
+  en: Swap the two panes
+  zh-TW: 交換兩側窗格
+  zh-CN: 交换两侧窗格
+  de: Die beiden Bereiche tauschen
+  es: Intercambiar los dos paneles
+  pt-BR: Trocar os dois painéis
+  ja: 2 つのペインを入れ替え
+  ru: "Поменять панели местами"
+  fr: "Échanger les deux volets"
+  ko: "두 창 서로 바꾸기"
+  th: "สลับสองบานหน้าต่าง"
+  vi: Đổi chỗ hai ngăn
+  it: Scambia i due riquadri
+  pl: Zamień okienka miejscami
+  uk: Поміняти панелі місцями
+  sk: Vymeniť oba panely
+  cs: Prohodit oba panely
+  fa: جابه‌جایی دو پنل
+cmd.same_folder_in_other_pane:
+  en: Open this folder in the other pane
+  zh-TW: 在另一側窗格開啟目前的資料夾
+  zh-CN: 在另一侧窗格打开当前文件夹
+  de: Diesen Ordner im anderen Bereich öffnen
+  es: Abrir esta carpeta en el otro panel
+  pt-BR: Abrir esta pasta no outro painel
+  ja: 現在のフォルダーをもう一方のペインで開く
+  ru: "Открыть эту папку в другой панели"
+  fr: "Ouvrir ce dossier dans l'autre volet"
+  ko: "현재 폴더를 다른 창에서 열기"
+  th: "เปิดโฟลเดอร์นี้ในบานหน้าต่างอีกด้าน"
+  vi: Mở thư mục này trong ngăn kia
+  it: Apri questa cartella nell’altro riquadro
+  pl: Otwórz ten folder w drugim okienku
+  uk: Відкрити цю папку в іншій панелі
+  sk: Otvoriť tento priečinok v druhom paneli
+  cs: Otevřít tuto složku ve druhém panelu
+  fa: باز کردن این پوشه در پنل دیگر
 cmd.toggle_sync_browsing:
   en: Synchronized browsing
   zh-TW: 同步瀏覽
@@ -2209,6 +3149,8 @@ cmd.toggle_sync_browsing:
   it: Esplorazione sincronizzata
   pl: Przeglądanie synchroniczne
   uk: Синхронний перегляд
+  sk: Synchronizované prehliadanie
+  cs: Synchronizované procházení
   fa: مرور همگام
 cmd.compare_folders:
   en: Compare folders
@@ -2226,6 +3168,8 @@ cmd.compare_folders:
   it: Confronta cartelle
   pl: Porównaj foldery
   uk: Порівняти папки
+  sk: Porovnať priečinky
+  cs: Porovnat složky
   fa: مقایسه پوشه‌ها
 cmd.toggle_sidebar:
   en: Collapse or expand the sidebar
@@ -2243,6 +3187,8 @@ cmd.toggle_sidebar:
   it: Comprimi o espandi la barra laterale
   pl: Zwiń lub rozwiń pasek boczny
   uk: Згорнути або розгорнути бічну панель
+  sk: Zbaliť alebo rozbaliť bočný panel
+  cs: Sbalit nebo rozbalit boční panel
   fa: جمع یا گسترده کردن نوار کناری
 cmd.focus_next_region:
   en: Move to the next part of the window
@@ -2260,6 +3206,8 @@ cmd.focus_next_region:
   it: Vai alla parte successiva della finestra
   pl: Przejdź do następnej części okna
   uk: Перейти до наступної частини вікна
+  sk: Prejsť na ďalšiu časť okna
+  cs: Přejít na další část okna
   fa: انتقال به بخش بعدی پنجره
 cmd.focus_prev_region:
   en: Move to the previous part of the window
@@ -2277,6 +3225,8 @@ cmd.focus_prev_region:
   it: Vai alla parte precedente della finestra
   pl: Przejdź do poprzedniej części okna
   uk: Перейти до попередньої частини вікна
+  sk: Prejsť na predchádzajúcu časť okna
+  cs: Přejít na předchozí část okna
   fa: انتقال به بخش قبلی پنجره
 cmd.open_workspaces:
   en: Workspaces
@@ -2294,6 +3244,8 @@ cmd.open_workspaces:
   it: Aree di lavoro
   pl: Obszary robocze
   uk: Робочі області
+  sk: Pracovné priestory
+  cs: Pracovní prostory
   fa: فضاهای کاری
 cmd.open_settings:
   en: Settings
@@ -2311,6 +3263,8 @@ cmd.open_settings:
   it: Impostazioni
   pl: Ustawienia
   uk: Налаштування
+  sk: Nastavenia
+  cs: Nastavení
   fa: تنظیمات
 cmd.open_setup_guide:
   en: Welcome page
@@ -2328,7 +3282,66 @@ cmd.open_setup_guide:
   it: Pagina di benvenuto
   pl: Strona powitalna
   uk: Вітальна сторінка
+  sk: Uvítacia stránka
+  cs: Uvítací stránka
   fa: صفحه خوش‌آمدگویی
+cmd.toggle_takeover:
+  en: Turn “Open folders in Arke” on or off
+  zh-TW: 開啟或關閉「用 Arke 開啟資料夾」
+  zh-CN: 开启或关闭“用 Arke 打开文件夹”
+  de: „Ordner in Arke öffnen“ ein- oder ausschalten
+  es: Activar o desactivar «Abrir carpetas en Arke»
+  pt-BR: Ativar ou desativar “Abrir pastas no Arke”
+  ja: 「フォルダーを Arke で開く」のオン/オフを切り替え
+  ru: Включить или выключить «Открывать папки в Arke»
+  fr: Activer ou désactiver « Ouvrir les dossiers dans Arke »
+  ko: "\"Arke에서 폴더 열기\" 켜기/끄기"
+  th: เปิดหรือปิด “เปิดโฟลเดอร์ใน Arke”
+  vi: Bật hoặc tắt “Mở thư mục bằng Arke”
+  it: Attiva o disattiva «Apri le cartelle in Arke»
+  pl: Włącz lub wyłącz „Otwieraj foldery w Arke”
+  uk: Увімкнути або вимкнути «Відкривати папки в Arke»
+  sk: Zapnúť alebo vypnúť „Otvárať priečinky v Arke“
+  cs: Zapnout nebo vypnout „Otevírat složky v Arke“
+  fa: روشن یا خاموش کردن «باز کردن پوشه‌ها در Arke»
+takeover.now:
+  en: "Open folders in Arke: %{state}"
+  zh-TW: "用 Arke 開啟資料夾：%{state}"
+  zh-CN: "用 Arke 打开文件夹：%{state}"
+  de: "Ordner in Arke öffnen: %{state}"
+  es: "Abrir carpetas en Arke: %{state}"
+  pt-BR: "Abrir pastas no Arke: %{state}"
+  ja: "フォルダーを Arke で開く: %{state}"
+  ru: "Открывать папки в Arke: %{state}"
+  fr: "Ouvrir les dossiers dans Arke : %{state}"
+  ko: "Arke에서 폴더 열기: %{state}"
+  th: "เปิดโฟลเดอร์ใน Arke: %{state}"
+  vi: "Mở thư mục bằng Arke: %{state}"
+  it: "Apri le cartelle in Arke: %{state}"
+  pl: "Otwieraj foldery w Arke: %{state}"
+  uk: "Відкривати папки в Arke: %{state}"
+  sk: "Otvárať priečinky v Arke: %{state}"
+  cs: "Otevírat složky v Arke: %{state}"
+  fa: "باز کردن پوشه‌ها در Arke: %{state}"
+cmd.quit:
+  en: Quit Arke
+  zh-TW: 結束 Arke
+  zh-CN: 退出 Arke
+  de: Arke beenden
+  es: Salir de Arke
+  pt-BR: Sair do Arke
+  ja: Arke を終了
+  ru: Выйти из Arke
+  fr: Quitter Arke
+  ko: Arke 종료
+  th: ออกจาก Arke
+  vi: Thoát Arke
+  it: Esci da Arke
+  pl: Zakończ Arke
+  uk: Вийти з Arke
+  sk: Ukončiť Arke
+  cs: Ukončit Arke
+  fa: خروج از Arke
 cmd.edit_layout:
   en: Edit layout
   zh-TW: 編輯版面
@@ -2345,7 +3358,85 @@ cmd.edit_layout:
   it: Modifica layout
   pl: Edytuj układ
   uk: Редагувати макет
+  sk: Upraviť rozloženie
+  cs: Upravit rozložení
   fa: ویرایش چیدمان
+cmd.show_shelf:
+  en: Show shelf
+  zh-TW: 顯示暫存架
+  zh-CN: 显示暂存架
+  de: Ablage anzeigen
+  es: Mostrar bandeja
+  pt-BR: Mostrar prateleira
+  ja: シェルフを表示
+  ru: "Показать полку"
+  fr: "Afficher l'étagère"
+  ko: "임시 보관함 표시"
+  th: "แสดงชั้นวาง"
+  vi: Hiện ngăn tạm
+  it: Mostra scaffale
+  pl: Pokaż półkę
+  uk: Показати полицю
+  sk: Zobraziť odkladaciu políciu
+  cs: Zobrazit odkládací polici
+  fa: نمایش قفسه
+cmd.shelf_copy_here:
+  en: "Shelf: copy items here"
+  zh-TW: "暫存架：複製項目到這裡"
+  zh-CN: "暂存架：将项目复制到此处"
+  de: "Ablage: Elemente hierher kopieren"
+  es: "Bandeja: copiar los elementos aquí"
+  pt-BR: "Prateleira: copiar os itens para cá"
+  ja: "シェルフ: 項目をここにコピー"
+  ru: "Полка: копировать элементы сюда"
+  fr: "Étagère : copier les éléments ici"
+  ko: "임시 보관함: 항목을 여기에 복사"
+  th: "ชั้นวาง: คัดลอกรายการมาที่นี่"
+  vi: "Ngăn tạm: sao chép các mục vào đây"
+  it: "Scaffale: copia qui gli elementi"
+  pl: "Półka: kopiuj elementy tutaj"
+  uk: "Полиця: копіювати елементи сюди"
+  sk: "Odkladacia polica: kopírovať položky sem"
+  cs: "Odkládací police: kopírovat položky sem"
+  fa: "قفسه: کپی موارد در اینجا"
+cmd.shelf_move_here:
+  en: "Shelf: move items here"
+  zh-TW: "暫存架：移動項目到這裡"
+  zh-CN: "暂存架：将项目移动到此处"
+  de: "Ablage: Elemente hierher verschieben"
+  es: "Bandeja: mover los elementos aquí"
+  pt-BR: "Prateleira: mover os itens para cá"
+  ja: "シェルフ: 項目をここに移動"
+  ru: "Полка: переместить элементы сюда"
+  fr: "Étagère : déplacer les éléments ici"
+  ko: "임시 보관함: 항목을 여기로 이동"
+  th: "ชั้นวาง: ย้ายรายการมาที่นี่"
+  vi: "Ngăn tạm: di chuyển các mục đến đây"
+  it: "Scaffale: sposta qui gli elementi"
+  pl: "Półka: przenieś elementy tutaj"
+  uk: "Полиця: перемістити елементи сюди"
+  sk: "Odkladacia polica: presunúť položky sem"
+  cs: "Odkládací police: přesunout položky sem"
+  fa: "قفسه: انتقال موارد به اینجا"
+cmd.clear_shelf:
+  en: Clear shelf
+  zh-TW: 清空暫存架
+  zh-CN: 清空暂存架
+  de: Ablage leeren
+  es: Vaciar bandeja
+  pt-BR: Limpar prateleira
+  ja: シェルフをクリア
+  ru: "Очистить полку"
+  fr: "Vider l'étagère"
+  ko: "임시 보관함 비우기"
+  th: "ล้างชั้นวาง"
+  vi: Xóa ngăn tạm
+  it: Svuota scaffale
+  pl: Wyczyść półkę
+  uk: Очистити полицю
+  sk: Vyprázdniť odkladaciu políciu
+  cs: Vyprázdnit odkládací polici
+  fa: پاک کردن قفسه
 cmd.read_status_line:
   en: Read status line
   zh-TW: 朗讀狀態列
@@ -2362,6 +3453,8 @@ cmd.read_status_line:
   it: Leggi la barra di stato
   pl: Odczytaj pasek stanu
   uk: Прочитати рядок стану
+  sk: Prečítať stavový riadok
+  cs: Přečíst stavový řádek
   fa: خواندن نوار وضعیت
 status.nothing_to_read:
   en: Nothing to read here
@@ -2379,6 +3472,8 @@ status.nothing_to_read:
   it: Niente da leggere qui
   pl: Nie ma tu nic do odczytania
   uk: Тут нічого читати
+  sk: Tu nie je čo čítať
+  cs: Není zde co číst
   fa: چیزی برای خواندن اینجا نیست
 cmd.go_up:
   en: Up one level
@@ -2396,6 +3491,8 @@ cmd.go_up:
   it: Livello superiore
   pl: W górę o jeden poziom
   uk: На рівень вище
+  sk: O úroveň vyššie
+  cs: O úroveň výš
   fa: یک سطح بالاتر
 cmd.go_home:
   en: Go to Home
@@ -2413,6 +3510,8 @@ cmd.go_home:
   it: Vai a Home
   pl: Przejdź do strony głównej
   uk: Перейти на Головну
+  sk: Prejsť na domovskú stránku
+  cs: Přejít na úvodní stránku
   fa: رفتن به خانه
 cmd.go_back:
   en: Back
@@ -2430,6 +3529,8 @@ cmd.go_back:
   it: Indietro
   pl: Wstecz
   uk: Назад
+  sk: Späť
+  cs: Zpět
   fa: عقب
 cmd.go_forward:
   en: Forward
@@ -2447,6 +3548,8 @@ cmd.go_forward:
   it: Avanti
   pl: Naprzód
   uk: Вперед
+  sk: Dopredu
+  cs: Vpřed
   fa: جلو
 cmd.focus_path_bar:
   en: Edit the path
@@ -2464,6 +3567,8 @@ cmd.focus_path_bar:
   it: Modifica percorso
   pl: Edytuj ścieżkę
   uk: Редагувати шлях
+  sk: Upraviť cestu
+  cs: Upravit cestu
   fa: ویرایش مسیر
 cmd.focus_filter:
   en: Filter this folder
@@ -2481,6 +3586,8 @@ cmd.focus_filter:
   it: Filtra questa cartella
   pl: Filtruj ten folder
   uk: Фільтрувати цю папку
+  sk: Filtrovať tento priečinok
+  cs: Filtrovat tuto složku
   fa: فیلتر کردن این پوشه
 cmd.focus_search:
   en: Search subfolders
@@ -2498,6 +3605,8 @@ cmd.focus_search:
   it: Cerca nelle sottocartelle
   pl: Szukaj w podfolderach
   uk: Пошук у вкладених папках
+  sk: Hľadať v podpriečinkoch
+  cs: Hledat v podsložkách
   fa: جستجو در زیرپوشه‌ها
 cmd.focus_computer_search:
   en: Search this PC
@@ -2515,6 +3624,8 @@ cmd.focus_computer_search:
   it: Cerca in Questo PC
   pl: Szukaj na tym komputerze
   uk: Пошук на цьому ПК
+  sk: Hľadať v tomto počítači
+  cs: Hledat v tomto počítači
   fa: جستجو در این رایانه
 cmd.global_search:
   en: Bring Arke forward and search this PC
@@ -2532,6 +3643,8 @@ cmd.global_search:
   it: Porta Arke in primo piano e cerca in Questo PC
   pl: Przywołaj Arke i szukaj na tym komputerze
   uk: Показати Arke й шукати на цьому ПК
+  sk: Preniesť Arke do popredia a hľadať v tomto počítači
+  cs: Přenést Arke do popředí a hledat v tomto počítači
   fa: نمایش Arke و جستجو در این رایانه
 cmd.refresh:
   en: Refresh
@@ -2549,6 +3662,8 @@ cmd.refresh:
   it: Aggiorna
   pl: Odśwież
   uk: Оновити
+  sk: Obnoviť
+  cs: Aktualizovat
   fa: تازه‌سازی
 cmd.toggle_search_mode:
   en: Switch search mode
@@ -2566,6 +3681,8 @@ cmd.toggle_search_mode:
   it: Cambia modalità di ricerca
   pl: Przełącz tryb wyszukiwania
   uk: Перемкнути режим пошуку
+  sk: Prepnúť režim vyhľadávania
+  cs: Přepnout režim hledání
   fa: تغییر حالت جستجو
 cmd.toggle_hidden:
   en: Show or hide hidden files
@@ -2583,6 +3700,8 @@ cmd.toggle_hidden:
   it: Mostra o nascondi i file nascosti
   pl: Pokaż lub ukryj ukryte pliki
   uk: Показати або сховати приховані файли
+  sk: Zobraziť alebo skryť skryté súbory
+  cs: Zobrazit nebo skrýt skryté soubory
   fa: نمایش یا پنهان کردن فایل‌های مخفی
 cmd.toggle_extensions:
   en: Show or hide file name extensions
@@ -2600,6 +3719,8 @@ cmd.toggle_extensions:
   it: Mostra o nascondi le estensioni dei nomi file
   pl: Pokaż lub ukryj rozszerzenia nazw plików
   uk: Показати або сховати розширення імен файлів
+  sk: Zobraziť alebo skryť prípony názvov súborov
+  cs: Zobrazit nebo skrýt přípony názvů souborů
   fa: نمایش یا پنهان کردن پسوند نام فایل‌ها
 cmd.collapse_all_groups:
   en: Collapse all groups
@@ -2617,6 +3738,8 @@ cmd.collapse_all_groups:
   it: Comprimi tutti i gruppi
   pl: Zwiń wszystkie grupy
   uk: Згорнути всі групи
+  sk: Zbaliť všetky skupiny
+  cs: Sbalit všechny skupiny
   fa: جمع کردن همه گروه‌ها
 cmd.expand_all_groups:
   en: Expand all groups
@@ -2634,6 +3757,8 @@ cmd.expand_all_groups:
   it: Espandi tutti i gruppi
   pl: Rozwiń wszystkie grupy
   uk: Розгорнути всі групи
+  sk: Rozbaliť všetky skupiny
+  cs: Rozbalit všechny skupiny
   fa: گسترش همه گروه‌ها
 cmd.toggle_preview_details:
   en: Show or hide the preview's details
@@ -2651,6 +3776,8 @@ cmd.toggle_preview_details:
   it: Mostra o nascondi i dettagli dell’anteprima
   pl: Pokaż lub ukryj szczegóły podglądu
   uk: Показати або сховати подробиці попереднього перегляду
+  sk: Zobraziť alebo skryť podrobnosti ukážky
+  cs: Zobrazit nebo skrýt podrobnosti náhledu
   fa: نمایش یا پنهان کردن جزئیات پیش‌نمایش
 cmd.copy_as_path:
   en: Copy as path
@@ -2668,6 +3795,8 @@ cmd.copy_as_path:
   it: Copia come percorso
   pl: Kopiuj jako ścieżkę
   uk: Копіювати як шлях
+  sk: Kopírovať ako cestu
+  cs: Kopírovat jako cestu
   fa: کپی به‌عنوان مسیر
 cmd.add_to_shelf:
   en: Add to shelf
@@ -2685,6 +3814,8 @@ cmd.add_to_shelf:
   it: Aggiungi allo scaffale
   pl: Dodaj do półki
   uk: Додати на полицю
+  sk: Pridať na odkladaciu políciu
+  cs: Přidat do odkládací police
   fa: افزودن به قفسه
 cmd.copy:
   en: Copy
@@ -2702,6 +3833,8 @@ cmd.copy:
   it: Copia
   pl: Kopiuj
   uk: Копіювати
+  sk: Kopírovať
+  cs: Kopírovat
   fa: کپی
 cmd.cut:
   en: Cut
@@ -2719,7 +3852,28 @@ cmd.cut:
   it: Taglia
   pl: Wytnij
   uk: Вирізати
+  sk: Vystrihnúť
+  cs: Vyjmout
   fa: برش
+cmd.paste_shortcut:
+  en: Paste shortcut
+  zh-TW: 貼上捷徑
+  zh-CN: 粘贴快捷方式
+  de: Verknüpfung einfügen
+  es: Pegar acceso directo
+  pt-BR: Colar atalho
+  ja: ショートカットの貼り付け
+  ru: "Вставить ярлык"
+  fr: "Coller le raccourci"
+  ko: "바로 가기 붙여넣기"
+  th: "วางทางลัด"
+  vi: Dán lối tắt
+  it: Incolla collegamento
+  pl: Wklej skrót
+  uk: Вставити ярлик
+  sk: Prilepiť odkaz
+  cs: Vložit zástupce
+  fa: چسباندن میانبر
 cmd.paste:
   en: Paste
   zh-TW: 貼上
@@ -2736,6 +3890,8 @@ cmd.paste:
   it: Incolla
   pl: Wklej
   uk: Вставити
+  sk: Prilepiť
+  cs: Vložit
   fa: چسباندن
 cmd.delete:
   en: Delete
@@ -2753,6 +3909,8 @@ cmd.delete:
   it: Elimina
   pl: Usuń
   uk: Видалити
+  sk: Odstrániť
+  cs: Odstranit
   fa: حذف
 cmd.delete_permanently:
   en: Delete permanently
@@ -2770,6 +3928,8 @@ cmd.delete_permanently:
   it: Elimina permanentemente
   pl: Usuń na stałe
   uk: Видалити безповоротно
+  sk: Odstrániť natrvalo
+  cs: Odstranit trvale
   fa: حذف دائمی
 cmd.rename:
   en: Rename
@@ -2787,7 +3947,28 @@ cmd.rename:
   it: Rinomina
   pl: Zmień nazwę
   uk: Перейменувати
+  sk: Premenovať
+  cs: Přejmenovat
   fa: تغییر نام
+cmd.properties:
+  en: Properties
+  zh-TW: 內容
+  zh-CN: 属性
+  de: Eigenschaften
+  es: Propiedades
+  pt-BR: Propriedades
+  ja: プロパティ
+  ru: "Свойства"
+  fr: "Propriétés"
+  ko: "속성"
+  th: "คุณสมบัติ"
+  vi: Thuộc tính
+  it: Proprietà
+  pl: Właściwości
+  uk: Властивості
+  sk: Vlastnosti
+  cs: Vlastnosti
+  fa: ویژگی‌ها
 cmd.new_folder:
   en: New folder
   zh-TW: 新增資料夾
@@ -2804,6 +3985,8 @@ cmd.new_folder:
   it: Nuova cartella
   pl: Nowy folder
   uk: Нова папка
+  sk: Nový priečinok
+  cs: Nová složka
   fa: پوشه جدید
 cmd.undo:
   en: Undo
@@ -2821,6 +4004,8 @@ cmd.undo:
   it: Annulla
   pl: Cofnij
   uk: Скасувати
+  sk: Vrátiť späť
+  cs: Zpět
   fa: واگرد
 cmd.redo:
   en: Redo
@@ -2838,6 +4023,8 @@ cmd.redo:
   it: Ripeti
   pl: Przywróć
   uk: Повторити
+  sk: Opakovať
+  cs: Znovu
   fa: ازنو
 cmd.view_details:
   en: Details view
@@ -2855,6 +4042,8 @@ cmd.view_details:
   it: Visualizzazione Dettagli
   pl: Widok szczegółów
   uk: Докладне подання
+  sk: Zobrazenie podrobností
+  cs: Zobrazení Podrobnosti
   fa: نمای جزئیات
 cmd.view_icons_extra_large:
   en: Extra large icons view
@@ -2872,6 +4061,8 @@ cmd.view_icons_extra_large:
   it: Visualizzazione Icone molto grandi
   pl: Widok bardzo dużych ikon
   uk: Подання «Дуже великі значки»
+  sk: Zobrazenie extra veľkých ikon
+  cs: Zobrazení Extra velké ikony
   fa: نمای آیکون‌های بسیار بزرگ
 cmd.view_icons:
   en: Large icons view
@@ -2889,6 +4080,8 @@ cmd.view_icons:
   it: Visualizzazione Icone grandi
   pl: Widok dużych ikon
   uk: Подання «Великі значки»
+  sk: Zobrazenie veľkých ikon
+  cs: Zobrazení Velké ikony
   fa: نمای آیکون‌های بزرگ
 cmd.view_icons_medium:
   en: Medium icons view
@@ -2906,6 +4099,8 @@ cmd.view_icons_medium:
   it: Visualizzazione Icone medie
   pl: Widok średnich ikon
   uk: Подання «Середні значки»
+  sk: Zobrazenie stredných ikon
+  cs: Zobrazení Střední ikony
   fa: نمای آیکون‌های متوسط
 cmd.view_icons_small:
   en: Small icons view
@@ -2923,6 +4118,8 @@ cmd.view_icons_small:
   it: Visualizzazione Icone piccole
   pl: Widok małych ikon
   uk: Подання «Дрібні значки»
+  sk: Zobrazenie malých ikon
+  cs: Zobrazení Malé ikony
   fa: نمای آیکون‌های کوچک
 cmd.view_list:
   en: "List view"
@@ -2940,6 +4137,8 @@ cmd.view_list:
   it: Visualizzazione Elenco
   pl: Widok listy
   uk: Подання «Список»
+  sk: Zobrazenie zoznamu
+  cs: Zobrazení Seznam
   fa: نمای فهرست
 cmd.view_columns:
   en: Columns view
@@ -2957,6 +4156,8 @@ cmd.view_columns:
   it: Visualizzazione Colonne
   pl: Widok kolumn
   uk: Подання «Стовпці»
+  sk: Zobrazenie stĺpcov
+  cs: Zobrazení Sloupce
   fa: نمای ستون‌ها
 cmd.view_photos:
   en: "Photos view"
@@ -2974,6 +4175,8 @@ cmd.view_photos:
   it: Visualizzazione Foto
   pl: Widok zdjęć
   uk: Подання «Фотографії»
+  sk: Zobrazenie fotografií
+  cs: Zobrazení Fotografie
   fa: نمای تصاویر
 cmd.toggle_tree:
   en: Expand folders in the list
@@ -2991,6 +4194,8 @@ cmd.toggle_tree:
   it: Espandi le cartelle nell’elenco
   pl: Rozwijaj foldery na liście
   uk: Розгортати папки в списку
+  sk: Rozbaľovať priečinky v zozname
+  cs: Rozbalovat složky v seznamu
   fa: گسترش پوشه‌ها در فهرست
 cmd.quick_look:
   en: Quick Look
@@ -3008,6 +4213,8 @@ cmd.quick_look:
   it: Anteprima rapida
   pl: Szybki podgląd
   uk: Швидкий перегляд
+  sk: Rýchla ukážka
+  cs: Rychlý náhled
   fa: پیش‌نمایش سریع
 cmd.select_all:
   en: Select all
@@ -3025,6 +4232,8 @@ cmd.select_all:
   it: Seleziona tutti
   pl: Zaznacz wszystko
   uk: Вибрати все
+  sk: Vybrať všetko
+  cs: Vybrat vše
   fa: انتخاب همه
 cmd.fit_columns:
   en: Size all columns to fit
@@ -3042,6 +4251,8 @@ cmd.fit_columns:
   it: Adatta tutte le colonne
   pl: Dopasuj rozmiar wszystkich kolumn
   uk: Стовпці по розміру вмісту
+  sk: Prispôsobiť šírku všetkých stĺpcov
+  cs: Přizpůsobit šířku všech sloupců
   fa: اندازه‌گذاری همه ستون‌ها برای جا شدن
 cmd.invert_selection:
   en: Invert selection
@@ -3059,6 +4270,8 @@ cmd.invert_selection:
   it: Inverti selezione
   pl: Odwróć zaznaczenie
   uk: Інвертувати виділення
+  sk: Invertovať výber
+  cs: Invertovat výběr
   fa: معکوس کردن انتخاب
 cmd.open_in_split:
   en: Open folder in split pane
@@ -3076,6 +4289,8 @@ cmd.open_in_split:
   it: Apri cartella nel riquadro diviso
   pl: Otwórz folder w podzielonym okienku
   uk: Відкрити папку в розділеній панелі
+  sk: Otvoriť priečinok v rozdelenom paneli
+  cs: Otevřít složku v rozděleném panelu
   fa: باز کردن پوشه در نمای تقسیم‌شده
 cmd.open_in_new_tab:
   en: Open in new tab
@@ -3093,6 +4308,8 @@ cmd.open_in_new_tab:
   it: Apri in una nuova scheda
   pl: Otwórz w nowej karcie
   uk: Відкрити в новій вкладці
+  sk: Otvoriť na novej karte
+  cs: Otevřít na nové kartě
   fa: باز کردن در تب جدید
 cmd.open_location:
   en: Open file location
@@ -3110,6 +4327,8 @@ cmd.open_location:
   it: Apri percorso file
   pl: Otwórz lokalizację pliku
   uk: Відкрити розташування файлу
+  sk: Otvoriť umiestnenie súboru
+  cs: Otevřít umístění souboru
   fa: باز کردن مکان فایل
 cmd.focus_next_stop:
   en: Move to the next control
@@ -3127,6 +4346,8 @@ cmd.focus_next_stop:
   it: Vai al controllo successivo
   pl: Przejdź do następnej kontrolki
   uk: Перейти до наступного елемента керування
+  sk: Prejsť na ďalší ovládací prvok
+  cs: Přejít na další ovládací prvek
   fa: انتقال به کنترل بعدی
 cmd.focus_prev_stop:
   en: Move to the previous control
@@ -3144,6 +4365,8 @@ cmd.focus_prev_stop:
   it: Vai al controllo precedente
   pl: Przejdź do poprzedniej kontrolki
   uk: Перейти до попереднього елемента керування
+  sk: Prejsť na predchádzajúci ovládací prvok
+  cs: Přejít na předchozí ovládací prvek
   fa: انتقال به کنترل قبلی
 cmd.focus_other_pane:
   en: Switch to the other pane
@@ -3161,6 +4384,8 @@ cmd.focus_other_pane:
   it: Passa all’altro riquadro
   pl: Przełącz na drugie okienko
   uk: Перемкнутися на іншу панель
+  sk: Prepnúť na druhý panel
+  cs: Přepnout na druhý panel
   fa: جابه‌جایی به پنل دیگر
 cmd.copy_to_peer:
   en: Copy to the other pane
@@ -3178,6 +4403,8 @@ cmd.copy_to_peer:
   it: Copia nell’altro riquadro
   pl: Kopiuj do drugiego okienka
   uk: Копіювати до іншої панелі
+  sk: Kopírovať do druhého panela
+  cs: Kopírovat do druhého panelu
   fa: کپی به پنل دیگر
 cmd.move_to_peer:
   en: Move to the other pane
@@ -3195,6 +4422,8 @@ cmd.move_to_peer:
   it: Sposta nell’altro riquadro
   pl: Przenieś do drugiego okienka
   uk: Перемістити до іншої панелі
+  sk: Presunúť do druhého panela
+  cs: Přesunout do druhého panelu
   fa: انتقال به پنل دیگر
 # ─── Arranging the window's regions (layout.rs): the navigation group, the pane bar, the sidebar
 layout.back:
@@ -3213,6 +4442,8 @@ layout.back:
   it: Indietro
   pl: Wstecz
   uk: Назад
+  sk: Späť
+  cs: Zpět
   fa: عقب
 layout.forward:
   en: "Forward"
@@ -3230,6 +4461,8 @@ layout.forward:
   it: Avanti
   pl: Naprzód
   uk: Вперед
+  sk: Dopredu
+  cs: Vpřed
   fa: جلو
 layout.refresh:
   en: "Refresh"
@@ -3247,6 +4480,8 @@ layout.refresh:
   it: Aggiorna
   pl: Odśwież
   uk: Оновити
+  sk: Obnoviť
+  cs: Aktualizovat
   fa: تازه‌سازی
 layout.edit:
   en: "Edit layout"
@@ -3264,6 +4499,8 @@ layout.edit:
   it: Modifica layout
   pl: Edytuj układ
   uk: Редагувати макет
+  sk: Upraviť rozloženie
+  cs: Upravit rozložení
   fa: ویرایش چیدمان
 # The button that collapses and expands the sidebar, as the layout's menus name it (#948).
 layout.sidebar_toggle:
@@ -3282,6 +4519,8 @@ layout.sidebar_toggle:
   it: Pulsante della barra laterale
   pl: Przycisk paska bocznego
   uk: Кнопка бічної панелі
+  sk: Tlačidlo bočného panela
+  cs: Tlačítko bočního panelu
   fa: دکمه نوار کناری
 layout.edit_menu:
   en: "Edit layout…"
@@ -3299,6 +4538,8 @@ layout.edit_menu:
   it: Modifica layout…
   pl: Edytuj układ…
   uk: Редагувати макет…
+  sk: Upraviť rozloženie…
+  cs: Upravit rozložení…
   fa: ویرایش چیدمان…
 layout.done:
   en: "Done"
@@ -3316,6 +4557,8 @@ layout.done:
   it: Fine
   pl: Gotowe
   uk: Готово
+  sk: Hotovo
+  cs: Hotovo
   fa: انجام شد
 layout.tip:
   en: "Drag the buttons to move them; Esc cancels."
@@ -3333,6 +4576,8 @@ layout.tip:
   it: Trascina i pulsanti per spostarli; Esc annulla.
   pl: Przeciągaj przyciski, aby je przenosić; Esc anuluje.
   uk: Перетягніть кнопки, щоб перемістити їх; Esc — скасувати.
+  sk: Presúvaním tlačidiel ich premiestnite; Esc zruší.
+  cs: Tlačítka přesunete přetažením; Esc zruší.
   fa: دکمه‌ها را بکشید تا جابه‌جا شوند؛ Esc لغو می‌کند.
 layout.keys:
   en: "Shift+Alt with an arrow key moves the item, Delete hides it, Enter shows it again; Esc cancels."
@@ -3350,6 +4595,8 @@ layout.keys:
   it: Maiusc+Alt con un tasto freccia sposta l’elemento, Canc lo nasconde, Invio lo mostra di nuovo; Esc annulla.
   pl: Shift+Alt ze strzałką przesuwa element, Delete ukrywa go, Enter pokazuje go ponownie; Esc anuluje.
   uk: Shift+Alt зі стрілкою переміщує елемент, Delete ховає його, Enter показує знову; Esc — скасувати.
+  sk: Shift+Alt so šípkou presunie položku, Delete ju skryje, Enter ju znova zobrazí; Esc zruší.
+  cs: Shift+Alt se šipkou přesune položku, Delete ji skryje, Enter ji znovu zobrazí; Esc zruší.
   fa: Shift+Alt همراه با کلیدهای جهت‌نما مورد را جابه‌جا می‌کند، Delete آن را پنهان می‌کند، Enter دوباره نمایش می‌دهد؛ Esc لغو می‌کند.
 layout.unshown:
   en: "Not shown here now"
@@ -3367,6 +4614,8 @@ layout.unshown:
   it: Non mostrati ora
   pl: Obecnie nie pokazano tutaj
   uk: Зараз тут не показано
+  sk: Momentálne tu nie je zobrazené
+  cs: Zde momentálně nezobrazeno
   fa: در حال حاضر اینجا نمایش داده نمی‌شود
 layout.tag_selection:
   en: "With a selection"
@@ -3384,6 +4633,8 @@ layout.tag_selection:
   it: Con una selezione
   pl: Przy zaznaczeniu
   uk: З виділенням
+  sk: S výberom
+  cs: S výběrem
   fa: هنگام انتخاب مورد
 layout.tag_split:
   en: "In split view"
@@ -3401,6 +4652,8 @@ layout.tag_split:
   it: Nella visualizzazione divisa
   pl: W widoku podzielonym
   uk: У розділеному поданні
+  sk: V rozdelenom zobrazení
+  cs: V rozděleném zobrazení
   fa: در نمای تقسیم‌شده
 layout.tag_paste:
   en: "With something to paste"
@@ -3418,6 +4671,8 @@ layout.tag_paste:
   it: Con qualcosa da incollare
   pl: Gdy jest coś do wklejenia
   uk: Коли є що вставити
+  sk: S niečím na prilepenie
+  cs: Když je co vložit
   fa: هنگام وجود مورد برای چسباندن
 layout.tag_more:
   en: "In “⋯” now"
@@ -3435,6 +4690,8 @@ layout.tag_more:
   it: Ora in “⋯”
   pl: Teraz w „⋯”
   uk: Зараз у «⋯»
+  sk: Teraz v ponuke „⋯“
+  cs: Nyní pod „⋯“
   fa: در «⋯» در حال حاضر
 layout.tray:
   en: "Hidden items"
@@ -3452,6 +4709,8 @@ layout.tray:
   it: Elementi nascosti
   pl: Ukryte elementy
   uk: Приховані елементи
+  sk: Skryté položky
+  cs: Skryté položky
   fa: موارد پنهان
 layout.tray_empty:
   en: "Drag an item here to hide it"
@@ -3469,6 +4728,8 @@ layout.tray_empty:
   it: Trascina qui un elemento per nasconderlo
   pl: Przeciągnij tu element, aby go ukryć
   uk: Перетягніть елемент сюди, щоб сховати
+  sk: Presuňte sem položku, aby sa skryla
+  cs: Přetažením sem položku skryjete
   fa: موردی را برای پنهان کردن اینجا بکشید
 layout.scene:
   en: "Preview the pane bar"
@@ -3486,6 +4747,8 @@ layout.scene:
   it: Anteprima della barra dei riquadri
   pl: Podgląd paska okienka
   uk: Попередній перегляд панелі
+  sk: Ukážka lišty panela
+  cs: Náhled lišty panelu
   fa: پیش‌نمایش نوار پنل
 layout.scene_all:
   en: "All buttons"
@@ -3503,6 +4766,8 @@ layout.scene_all:
   it: Tutti i pulsanti
   pl: Wszystkie przyciski
   uk: Усі кнопки
+  sk: Všetky tlačidlá
+  cs: Všechna tlačítka
   fa: همه دکمه‌ها
 layout.scene_plain:
   en: "Nothing selected"
@@ -3520,6 +4785,8 @@ layout.scene_plain:
   it: Nulla di selezionato
   pl: Nic nie zaznaczono
   uk: Нічого не вибрано
+  sk: Nič nie je vybraté
+  cs: Nic nevybráno
   fa: بدون انتخاب
 layout.scene_selected:
   en: "Files selected"
@@ -3537,6 +4804,8 @@ layout.scene_selected:
   it: File selezionati
   pl: Zaznaczone pliki
   uk: Вибрано файли
+  sk: Vybraté súbory
+  cs: Vybrané soubory
   fa: فایل‌های انتخاب‌شده
 layout.scene_split:
   en: "Selected in split view"
@@ -3554,6 +4823,8 @@ layout.scene_split:
   it: Selezione nella visualizzazione divisa
   pl: Zaznaczenie w widoku podzielonym
   uk: Вибрано в розділеному поданні
+  sk: Výber v rozdelenom zobrazení
+  cs: Výběr v rozděleném zobrazení
   fa: انتخاب‌شده در نمای تقسیم‌شده
 layout.hidden_tag:
   en: "Hidden, click to show"
@@ -3571,6 +4842,8 @@ layout.hidden_tag:
   it: "Nascosto: fai clic per mostrare"
   pl: Ukryte, kliknij, aby pokazać
   uk: Приховано, клацніть, щоб показати
+  sk: Skryté, kliknutím zobrazíte
+  cs: Skryto, kliknutím zobrazíte
   fa: پنهان، برای نمایش کلیک کنید
 layout.path_box:
   en: "Path"
@@ -3588,6 +4861,8 @@ layout.path_box:
   it: Percorso
   pl: Ścieżka
   uk: Шлях
+  sk: Cesta
+  cs: Cesta
   fa: مسیر
 layout.drop_here:
   en: "Drop here"
@@ -3605,6 +4880,8 @@ layout.drop_here:
   it: Rilascia qui
   pl: Upuść tutaj
   uk: Перетягніть сюди
+  sk: Pustite sem
+  cs: Uvolněte sem
   fa: اینجا رها کنید
 layout.cant_hide:
   en: "%{name} can't be hidden"
@@ -3622,6 +4899,8 @@ layout.cant_hide:
   it: Impossibile nascondere %{name}
   pl: "Nie można ukryć: %{name}"
   uk: "Не можна сховати: %{name}"
+  sk: "%{name} sa nedá skryť"
+  cs: "%{name} nelze skrýt"
   fa: "%{name} را نمی‌توان پنهان کرد"
 layout.reset_all:
   en: "Reset all"
@@ -3639,6 +4918,8 @@ layout.reset_all:
   it: Ripristina tutto
   pl: Resetuj wszystko
   uk: Скинути все
+  sk: Obnoviť všetko
+  cs: Obnovit vše
   fa: بازنشانی همه
 layout.reset_all_done:
   en: "Layout reset"
@@ -3656,6 +4937,8 @@ layout.reset_all_done:
   it: Layout reimpostato
   pl: Zresetowano układ
   uk: Макет скинуто
+  sk: Rozloženie obnovené
+  cs: Rozložení obnoveno
   fa: چیدمان بازنشانی شد
 layout.strip_place:
   en: "Tabs"
@@ -3673,6 +4956,8 @@ layout.strip_place:
   it: Schede
   pl: Karty
   uk: Вкладки
+  sk: Karty
+  cs: Karty
   fa: تب‌ها
 layout.bin:
   en: "Drop here to hide"
@@ -3690,6 +4975,8 @@ layout.bin:
   it: Rilascia qui per nascondere
   pl: Upuść tutaj, aby ukryć
   uk: Перетягніть сюди, щоб сховати
+  sk: Pustením sem skryjete
+  cs: Uvolněním sem skryjete
   fa: برای پنهان کردن اینجا رها کنید
 layout.nav_group:
   en: "Navigation buttons"
@@ -3707,6 +4994,8 @@ layout.nav_group:
   it: Pulsanti di navigazione
   pl: Przyciski nawigacji
   uk: Кнопки навігації
+  sk: Navigačné tlačidlá
+  cs: Navigační tlačítka
   fa: دکمه‌های ناوبری
 layout.region_sidebar:
   en: "Sidebar sections"
@@ -3724,6 +5013,8 @@ layout.region_sidebar:
   it: Sezioni della barra laterale
   pl: Sekcje paska bocznego
   uk: Розділи бічної панелі
+  sk: Sekcie bočného panela
+  cs: Oddíly bočního panelu
   fa: بخش‌های نوار کناری
 layout.region_actions:
   en: "Pane bar buttons"
@@ -3741,6 +5032,8 @@ layout.region_actions:
   it: Pulsanti della barra dei riquadri
   pl: Przyciski paska okienka
   uk: Кнопки панелі
+  sk: Tlačidlá lišty panela
+  cs: Tlačítka lišty panelu
   fa: دکمه‌های نوار پنل
 layout.region_tools:
   en: "View tools"
@@ -3758,6 +5051,8 @@ layout.region_tools:
   it: Strumenti di visualizzazione
   pl: Narzędzia widoku
   uk: Інструменти подання
+  sk: Nástroje zobrazenia
+  cs: Nástroje zobrazení
   fa: ابزارهای نما
 layout.place_sidebar_top:
   en: "Sidebar's top row"
@@ -3775,6 +5070,8 @@ layout.place_sidebar_top:
   it: Riga superiore della barra laterale
   pl: Górny wiersz paska bocznego
   uk: Верхній рядок бічної панелі
+  sk: Horný riadok bočného panela
+  cs: Horní řádek bočního panelu
   fa: ردیف بالای نوار کناری
 layout.place_pane_bar:
   en: "Pane bar"
@@ -3792,6 +5089,8 @@ layout.place_pane_bar:
   it: Barra dei riquadri
   pl: Pasek okienka
   uk: Панель
+  sk: Lišta panela
+  cs: Lišta panelu
   fa: نوار پنل
 layout.place_title_bar:
   en: "Title bar"
@@ -3809,6 +5108,8 @@ layout.place_title_bar:
   it: Barra del titolo
   pl: Pasek tytułu
   uk: Рядок заголовка
+  sk: Záhlavie
+  cs: Záhlaví okna
   fa: نوار عنوان
 layout.place_own_row:
   en: "Row of their own"
@@ -3826,6 +5127,8 @@ layout.place_own_row:
   it: Riga propria
   pl: Osobny wiersz
   uk: Окремий рядок
+  sk: Vlastný riadok
+  cs: Samostatný řádek
   fa: ردیف جداگانه
 layout.peer:
   en: "Copy to and Move to the other side"
@@ -3843,6 +5146,8 @@ layout.peer:
   it: Copia nell’altro lato e Sposta nell’altro lato
   pl: Kopiuj do i Przenieś do drugiej strony
   uk: Копіювати до та Перемістити до іншої сторони
+  sk: Kopírovať do a Presunúť do druhej strany
+  cs: Kopírovat do a Přesunout do na druhé straně
   fa: کپی و انتقال به سمت دیگر
 layout.view:
   en: "View switcher"
@@ -3860,6 +5165,8 @@ layout.view:
   it: Selettore di visualizzazione
   pl: Przełącznik widoku
   uk: Перемикач подання
+  sk: Prepínač zobrazenia
+  cs: Přepínač zobrazení
   fa: تغییردهنده نما
 layout.preview:
   en: "Preview pane"
@@ -3877,6 +5184,8 @@ layout.preview:
   it: Riquadro di anteprima
   pl: Okienko podglądu
   uk: Область перегляду
+  sk: Panel ukážky
+  cs: Panel náhledu
   fa: پنل پیش‌نمایش
 layout.split:
   en: "Split view"
@@ -3894,6 +5203,8 @@ layout.split:
   it: Visualizzazione divisa
   pl: Widok podzielony
   uk: Розділене подання
+  sk: Rozdelené zobrazenie
+  cs: Rozdělené zobrazení
   fa: نمای تقسیم‌شده
 layout.move_up:
   en: "Move up"
@@ -3911,6 +5222,8 @@ layout.move_up:
   it: Sposta su
   pl: Przenieś w górę
   uk: Перемістити вгору
+  sk: Presunúť nahor
+  cs: Přesunout nahoru
   fa: انتقال به بالا
 layout.move_down:
   en: "Move down"
@@ -3928,6 +5241,8 @@ layout.move_down:
   it: Sposta giù
   pl: Przenieś w dół
   uk: Перемістити вниз
+  sk: Presunúť nadol
+  cs: Přesunout dolů
   fa: انتقال به پایین
 layout.move_left:
   en: "Move left"
@@ -3945,6 +5260,8 @@ layout.move_left:
   it: Sposta a sinistra
   pl: Przenieś w lewo
   uk: Перемістити ліворуч
+  sk: Presunúť doľava
+  cs: Přesunout doleva
   fa: انتقال به چپ
 layout.move_right:
   en: "Move right"
@@ -3962,6 +5279,8 @@ layout.move_right:
   it: Sposta a destra
   pl: Przenieś w prawo
   uk: Перемістити праворуч
+  sk: Presunúť doprava
+  cs: Přesunout doprava
   fa: انتقال به راست
 layout.hide_item:
   en: "Hide “%{name}”"
@@ -3979,6 +5298,8 @@ layout.hide_item:
   it: Nascondi “%{name}”
   pl: Ukryj „%{name}”
   uk: Сховати «%{name}»
+  sk: Skryť „%{name}“
+  cs: Skrýt „%{name}“
   fa: پنهان کردن «%{name}»
 layout.show_hidden:
   en: "Show hidden items"
@@ -3996,6 +5317,8 @@ layout.show_hidden:
   it: Mostra elementi nascosti
   pl: Pokaż ukryte elementy
   uk: Показати приховані елементи
+  sk: Zobraziť skryté položky
+  cs: Zobrazit skryté položky
   fa: نمایش موارد پنهان
 layout.reset_nav:
   en: "Reset navigation buttons"
@@ -4013,6 +5336,8 @@ layout.reset_nav:
   it: Ripristina pulsanti di navigazione
   pl: Zresetuj przyciski nawigacji
   uk: Скинути кнопки навігації
+  sk: Obnoviť navigačné tlačidlá
+  cs: Obnovit navigační tlačítka
   fa: بازنشانی دکمه‌های ناوبری
 layout.reset_pane_bar:
   en: "Reset pane bar"
@@ -4030,6 +5355,8 @@ layout.reset_pane_bar:
   it: Ripristina barra dei riquadri
   pl: Zresetuj pasek okienka
   uk: Скинути панель
+  sk: Obnoviť lištu panela
+  cs: Obnovit lištu panelu
   fa: بازنشانی نوار پنل
 layout.reset_sidebar:
   en: "Reset sidebar sections"
@@ -4047,6 +5374,8 @@ layout.reset_sidebar:
   it: Ripristina sezioni della barra laterale
   pl: Zresetuj sekcje paska bocznego
   uk: Скинути розділи бічної панелі
+  sk: Obnoviť sekcie bočného panela
+  cs: Obnovit oddíly bočního panelu
   fa: بازنشانی بخش‌های نوار کناری
 layout.nav_reset:
   en: "Navigation buttons reset"
@@ -4064,6 +5393,8 @@ layout.nav_reset:
   it: Pulsanti di navigazione ripristinati
   pl: Zresetowano przyciski nawigacji
   uk: Кнопки навігації скинуто
+  sk: Navigačné tlačidlá obnovené
+  cs: Navigační tlačítka obnovena
   fa: دکمه‌های ناوبری بازنشانی شدند
 layout.pane_bar_reset:
   en: "Pane bar reset"
@@ -4081,6 +5412,8 @@ layout.pane_bar_reset:
   it: Barra dei riquadri ripristinata
   pl: Zresetowano pasek okienka
   uk: Панель скинуто
+  sk: Lišta panela obnovená
+  cs: Lišta panelu obnovena
   fa: نوار پنل بازنشانی شد
 layout.sidebar_reset:
   en: "Sidebar sections reset"
@@ -4098,6 +5431,8 @@ layout.sidebar_reset:
   it: Sezioni della barra laterale ripristinate
   pl: Zresetowano sekcje paska bocznego
   uk: Розділи бічної панелі скинуто
+  sk: Sekcie bočného panela obnovené
+  cs: Oddíly bočního panelu obnoveny
   fa: بخش‌های نوار کناری بازنشانی شدند
 layout.to_pane_bar:
   en: "Move to pane bar"
@@ -4115,7 +5450,66 @@ layout.to_pane_bar:
   it: Sposta nella barra dei riquadri
   pl: Przenieś do paska okienka
   uk: Перемістити на панель
+  sk: Presunúť na lištu panela
+  cs: Přesunout do lišty panelu
   fa: انتقال به نوار پنل
+layout.region_foot:
+  en: "Sidebar bottom row"
+  zh-TW: "側邊欄底部"
+  zh-CN: "侧边栏底部"
+  de: "Untere Zeile der Seitenleiste"
+  es: "Fila inferior de la barra lateral"
+  pt-BR: "Linha inferior da barra lateral"
+  ja: "サイドバーの一番下の行"
+  ru: "Нижняя строка боковой панели"
+  fr: "Ligne du bas de la barre latérale"
+  ko: "사이드바 맨 아래 줄"
+  th: "แถวล่างสุดของแถบด้านข้าง"
+  vi: "Hàng dưới cùng của thanh bên"
+  it: "Riga inferiore della barra laterale"
+  pl: "Dolny wiersz paska bocznego"
+  uk: "Нижній рядок бічної панелі"
+  sk: "Spodný riadok bočného panela"
+  cs: "Spodní řádek bočního panelu"
+  fa: ردیف پایین نوار کناری
+layout.to_foot:
+  en: "Move to the bottom row"
+  zh-TW: "移到底部"
+  zh-CN: "移到底部"
+  de: "In die untere Zeile verschieben"
+  es: "Mover a la fila inferior"
+  pt-BR: "Mover para a linha inferior"
+  ja: "一番下の行へ移動"
+  ru: "Переместить в нижнюю строку"
+  fr: "Déplacer vers la ligne du bas"
+  ko: "맨 아래 줄로 이동"
+  th: "ย้ายไปแถวล่างสุด"
+  vi: "Chuyển xuống hàng dưới cùng"
+  it: "Sposta nella riga inferiore"
+  pl: "Przenieś do dolnego wiersza"
+  uk: "Перемістити в нижній рядок"
+  sk: "Presunúť do spodného riadka"
+  cs: "Přesunout do spodního řádku"
+  fa: انتقال به ردیف پایین
+layout.to_list:
+  en: "Move to the list above"
+  zh-TW: "移到上面的清單"
+  zh-CN: "移到上面的列表"
+  de: "In die Liste darüber verschieben"
+  es: "Mover a la lista de arriba"
+  pt-BR: "Mover para a lista acima"
+  ja: "上のリストへ移動"
+  ru: "Переместить в список выше"
+  fr: "Déplacer vers la liste au-dessus"
+  ko: "위 목록으로 이동"
+  th: "ย้ายไปที่รายการด้านบน"
+  vi: "Chuyển lên danh sách bên trên"
+  it: "Sposta nell’elenco sopra"
+  pl: "Przenieś na listę powyżej"
+  uk: "Перемістити до списку вище"
+  sk: "Presunúť do zoznamu vyššie"
+  cs: "Přesunout do seznamu výše"
+  fa: انتقال به فهرست بالا
 layout.to_sidebar:
   en: "Move to sidebar"
   zh-TW: "移回側邊欄頂端"
@@ -4132,6 +5526,8 @@ layout.to_sidebar:
   it: Sposta nella barra laterale
   pl: Przenieś na pasek boczny
   uk: Перемістити до бічної панелі
+  sk: Presunúť na bočný panel
+  cs: Přesunout do bočního panelu
   fa: انتقال به نوار کناری
 layout.moved:
   en: "%{name}, %{position}"
@@ -4149,6 +5545,8 @@ layout.moved:
   it: "%{name}, %{position}"
   pl: "%{name}, %{position}"
   uk: "%{name}, %{position}"
+  sk: "%{name}, %{position}"
+  cs: "%{name}, %{position}"
   fa: "%{name}، %{position}"
 layout.hidden_done:
   en: "%{name} hidden"
@@ -4166,6 +5564,8 @@ layout.hidden_done:
   it: "Nascosto: %{name}"
   pl: "Ukryto: %{name}"
   uk: "Сховано: %{name}"
+  sk: "Skryté: %{name}"
+  cs: "Skryto: %{name}"
   fa: "%{name} پنهان شد"
 layout.shown_done:
   en: "%{name} shown"
@@ -4183,4 +5583,6 @@ layout.shown_done:
   it: "Mostrato: %{name}"
   pl: "Pokazano: %{name}"
   uk: "Показано: %{name}"
+  sk: "Zobrazené: %{name}"
+  cs: "Zobrazeno: %{name}"
   fa: "%{name} نمایش داده شد"
